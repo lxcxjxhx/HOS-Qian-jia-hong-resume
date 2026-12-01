@@ -5,7 +5,7 @@ Merged Pull Requests across open source projects.
 ## Summary
 
 - **Total Merged PRs**: 100
-- **Projects**: 18
+- **Projects**: 19
 
 ## PR List
 
@@ -83,13 +83,6 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#192](https://github.com/lxcxjxhx/HOS-ARES/pull/192) | B183 控制台按资产筛：前端早就备好了，缺一个入口 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#191](https://github.com/lxcxjxhx/HOS-ARES/pull/191) | B182 平台合计账本第一次在真浏览器里被看到 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#190](https://github.com/lxcxjxhx/HOS-ARES/pull/190) | B181 控制台页面第一次被真浏览器执行；README 数字修正 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#189](https://github.com/lxcxjxhx/HOS-ARES/pull/189) | B180 --help 说自检 19 项，实际跑 20 项 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#188](https://github.com/lxcxjxhx/HOS-ARES/pull/188) | B179 默认排除表写错一个字母：压力类从来没被关掉 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#187](https://github.com/lxcxjxhx/HOS-ARES/pull/187) | B178 账本检查器补两条：重复批次号与过期文件指针 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#186](https://github.com/lxcxjxhx/HOS-ARES/pull/186) | B177 探针逼出真缺陷：压缩把小输入放大（3 token 进 7 token 出） | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#185](https://github.com/lxcxjxhx/HOS-ARES/pull/185) | B176 parity 三条永远绿的探针：只验 import 与文件存在 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#184](https://github.com/lxcxjxhx/HOS-ARES/pull/184) | B175 doctor 的插件锁快照永远绿：它验的是空字典能算哈希 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#183](https://github.com/lxcxjxhx/HOS-ARES/pull/183) | B174 按档跑永远缺契约；代签把签字人写成 operator | 2026-11-09 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -103,9 +96,16 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/lxcxjxhx](https://github.com/lxcxjxhx/lxcxjxhx) | [#9](https://github.com/lxcxjxhx/lxcxjxhx/pull/9) | docs: reference the counts instead of restating them | 2026-11-24 |
 | [lxcxjxhx/lxcxjxhx](https://github.com/lxcxjxhx/lxcxjxhx) | [#8](https://github.com/lxcxjxhx/lxcxjxhx/pull/8) | fix(workflow): hand the stats across the step boundary again | 2026-11-24 |
 | [lxcxjxhx/lxcxjxhx](https://github.com/lxcxjxhx/lxcxjxhx) | [#7](https://github.com/lxcxjxhx/lxcxjxhx/pull/7) | docs: rewrite the front page against links that resolve | 2026-11-24 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10239](https://github.com/microsoft/agent-framework/pull/10239) | Python: chore(observability): remove OTEL_METRICS, an unused local sentinel | 2026-11-11 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10233](https://github.com/microsoft/agent-framework/pull/10233) | Python: Remove a stale Args block from a samples docstring | 2026-11-11 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10203](https://github.com/microsoft/agent-framework/pull/10203) | Python: drop a Returns section from a method that returns None | 2026-11-11 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10201](https://github.com/microsoft/agent-framework/pull/10201) | Python: declare the two integration exports the runtime already serves | 2026-11-11 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10236](https://github.com/microsoft/agent-framework/pull/10236) | CI: Drop the path filter that matches no directory | 2026-11-10 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6759](https://github.com/pipecat-ai/pipecat/pull/6759) | fix(evals): state the encoding on the remaining text-mode opens | 2026-11-24 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6690](https://github.com/pipecat-ai/pipecat/pull/6690) | fix(context): read SUMMARY_TOKEN_BUFFER instead of repeating 0.8 | 2026-11-10 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 2026-11-30 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3573](https://github.com/vllm-project/llm-compressor/pull/3573) | style(typing): use PEP 585 generics for the remaining annotations | 2026-11-30 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3526](https://github.com/vllm-project/llm-compressor/pull/3526) | docs(autoround): drop the extra cell that breaks the support matrix row | 2026-11-26 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3564](https://github.com/vllm-project/llm-compressor/pull/3564) | test: write the recipe file through tmp_path, not an open NamedTemporaryFile | 2026-11-26 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3557](https://github.com/vllm-project/llm-compressor/pull/3557) | fix: infer the router score function of GLM MoE models from model_type | 2026-11-21 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-11-30 05:59:55 UTC
+Last updated: 2026-12-01 14:06:48 UTC
 
 ---
 
