@@ -21,6 +21,7 @@ Merged Pull Requests across open source projects.
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [#11550](https://github.com/agno-agi/agno/pull/11550) | chore: correct two docstrings that promise a returned tuple | 2026-11-16 |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9297](https://github.com/crewAIInc/crewAI/pull/9297) | fix(experimental): read the experiment baseline as UTF-8 | 2026-11-16 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2692](https://github.com/intel/auto-round/pull/2692) | docs: name the parameters three docstrings actually take | 2026-11-27 |
+| [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 2026-12-02 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2652](https://github.com/intel/neural-compressor/pull/2652) | fix: report auto-tune relative loss against `abs(baseline)` | 2026-11-24 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2648](https://github.com/intel/neural-compressor/pull/2648) | docs: name the parameters the smooth_quant docstrings actually take | 2026-11-24 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2650](https://github.com/intel/neural-compressor/pull/2650) | docs: name the parameters three docstrings actually take | 2026-11-24 |
@@ -81,8 +82,6 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#194](https://github.com/lxcxjxhx/HOS-ARES/pull/194) | B185 一个 token 发给所有资产 = 把 A 的凭据递给 B 和 C | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#193](https://github.com/lxcxjxhx/HOS-ARES/pull/193) | B184 筛选后数字还是全局口径：一句话里两个数 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#192](https://github.com/lxcxjxhx/HOS-ARES/pull/192) | B183 控制台按资产筛：前端早就备好了，缺一个入口 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#191](https://github.com/lxcxjxhx/HOS-ARES/pull/191) | B182 平台合计账本第一次在真浏览器里被看到 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#190](https://github.com/lxcxjxhx/HOS-ARES/pull/190) | B181 控制台页面第一次被真浏览器执行；README 数字修正 | 2026-11-09 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -104,6 +103,7 @@ Merged Pull Requests across open source projects.
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6759](https://github.com/pipecat-ai/pipecat/pull/6759) | fix(evals): state the encoding on the remaining text-mode opens | 2026-11-24 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6690](https://github.com/pipecat-ai/pipecat/pull/6690) | fix(context): read SUMMARY_TOKEN_BUFFER instead of repeating 0.8 | 2026-11-10 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 2026-12-01 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 2026-11-30 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3573](https://github.com/vllm-project/llm-compressor/pull/3573) | style(typing): use PEP 585 generics for the remaining annotations | 2026-11-30 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3526](https://github.com/vllm-project/llm-compressor/pull/3526) | docs(autoround): drop the extra cell that breaks the support matrix row | 2026-11-26 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-01 14:06:48 UTC
+Last updated: 2026-12-02 19:58:04 UTC
 
 ---
 
