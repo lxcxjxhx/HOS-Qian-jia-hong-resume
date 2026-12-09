@@ -298,12 +298,10 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 
 ## 🏆 荣誉与认证
 
-| 类别 | 内容 |
-| --- | --- |
-| 🥇 竞赛 | 中美青年创客大赛**特等奖**、Intel AI 竞赛、多项国家级 / 省级创新大赛 |
-| 📜 认证 | 阿里云专家博主、华为云专家博主、腾讯云创作之星、Intel AI 系列、携程技术系列、CET-4 / CET-6、网络安全应急响应（中级） |
-| ✍️ 分享 | CSDN 1,467 篇原创、12+ 系统化专栏，记录 AI × Security 的实战与踩坑 |
-| 🔓 开源 | PyPI {pypi_stats['total_packages']} 个包、年度 {github_stats['total_commits']} 次 GitHub 贡献、Hugging Face 微调模型 |
+- 🥇 **竞赛** — 中美青年创客大赛**特等奖**、Intel AI 竞赛、多项国家级 / 省级创新大赛
+- 📜 **认证** — 阿里云专家博主 · 华为云专家博主 · 腾讯云创作之星 · Intel AI 系列 · 携程技术系列 · CET-4 / CET-6 · 网络安全应急响应（中级）
+- ✍️ **分享** — CSDN 1,467 篇原创、12+ 系统化专栏，记录 AI × Security 的实战与踩坑
+- 🔓 **开源** — PyPI {pypi_stats['total_packages']} 个包 · 年度 {github_stats['total_commits']} 次 GitHub 贡献 · Hugging Face 微调模型
 
 **在做的方向**
 
