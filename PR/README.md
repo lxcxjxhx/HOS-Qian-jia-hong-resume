@@ -5,7 +5,7 @@ Merged Pull Requests across open source projects.
 ## Summary
 
 - **Total Merged PRs**: 100
-- **Projects**: 20
+- **Projects**: 21
 
 ## PR List
 
@@ -78,9 +78,6 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#198](https://github.com/lxcxjxhx/HOS-ARES/pull/198) | B189 报告里的复现命令是操作员的绝对路径 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#197](https://github.com/lxcxjxhx/HOS-ARES/pull/197) | B188 抬顶棚就能跑写类，审批门是假的 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#196](https://github.com/lxcxjxhx/HOS-ARES/pull/196) | B187 闸门自己给自己发通行证：deny/顶棚/时间窗全是摆设 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#195](https://github.com/lxcxjxhx/HOS-ARES/pull/195) | B186 档里写 20 qps，实际一直跑 1 qps | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#194](https://github.com/lxcxjxhx/HOS-ARES/pull/194) | B185 一个 token 发给所有资产 = 把 A 的凭据递给 B 和 C | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#193](https://github.com/lxcxjxhx/HOS-ARES/pull/193) | B184 筛选后数字还是全局口径：一句话里两个数 | 2026-11-09 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -100,6 +97,9 @@ Merged Pull Requests across open source projects.
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10201](https://github.com/microsoft/agent-framework/pull/10201) | Python: declare the two integration exports the runtime already serves | 2026-11-11 |
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10236](https://github.com/microsoft/agent-framework/pull/10236) | CI: Drop the path filter that matches no directory | 2026-11-10 |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 2026-12-08 |
+| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#5](https://github.com/morningD/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
+| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#4](https://github.com/morningD/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
+| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#2](https://github.com/morningD/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6759](https://github.com/pipecat-ai/pipecat/pull/6759) | fix(evals): state the encoding on the remaining text-mode opens | 2026-11-24 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6690](https://github.com/pipecat-ai/pipecat/pull/6690) | fix(context): read SUMMARY_TOKEN_BUFFER instead of repeating 0.8 | 2026-11-10 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-09 08:54:11 UTC
+Last updated: 2026-12-09 09:28:19 UTC
 
 ---
 
