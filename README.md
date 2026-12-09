@@ -40,7 +40,7 @@
 
 | 已合并 PR | 触达仓库 | 年度 GitHub 贡献 | PyPI 发布包 |
 | :---: | :---: | :---: | :---: |
-| **539** | **59** | **3900** | **7** |
+| **534** | **56** | **3900** | **7** |
 
 <sub>PR 数字取自 GitHub 搜索（`author:lxcxjxhx is:pr is:merged`），每次自动更新；逐条记录见 [PR/README.md](./PR/README.md)。</sub>
 
@@ -75,7 +75,7 @@
 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 3 | 训练脚本静态检查基线、未使用全局声明 |
 
 <p align="center">
-  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-539_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
+  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-534_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
 </p>
 
 <sub>另有 trivy、zaproxy、bearer、DefectDojo、checksec、NVIDIA TransformerEngine、oneDNN、OpenVINO、Isaac Lab、LlamaFactory、ms-swift 等上游合并记录，均为可点开的 PR 链接。</sub>
@@ -177,6 +177,6 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 ---
 
 <p align="center">
-  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 16:44 UTC</sub><br/>
+  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 08:45 UTC</sub><br/>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views" />
 </p>
