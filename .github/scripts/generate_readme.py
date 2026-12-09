@@ -223,7 +223,7 @@ def generate_readme():
 
 在别人的仓库里改代码，比在自己仓库里堆 feature 难：要读上下文、守风格、过 review。以下都已在主干合并。
 
-| 上游仓库 | 合并 PR | 改的是哪一层 |
+| 上游仓库 | PR 数 | 改的是哪一层 |
 | --- | :---: | --- |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 15 | 实时语音 Agent 框架：ASR 后处理、flow 事件与 await 语义、可选依赖边界 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 11 | 量化 recipe 流水线、MoE 路由打分函数推断、配置与编码健壮性 |
@@ -242,10 +242,10 @@ def generate_readme():
 
 ## 📌 项目
 
-| 项目 | 一句话 | 关键点 |
-| --- | --- | --- |
-| **[HOS-LS](https://github.com/{GITHUB_USERNAME}/HOS-LS)** | AI 驱动的代码安全分析与攻击链推理 | 静态规则先筛 → 多 Agent 语义复核 → AST 证据固定；已提交公司工程交付工具平台 |
-| **[HOS_SKILL_WORKFLOW](https://github.com/{GITHUB_USERNAME}/HOS_SKILL_WORKFLOW)** | HOS 工作流提示词工厂 | LLM 任务编排、Prompt 资产化、可复跑的工作流模板 |
+| 项目 | 在做什么 |
+| --- | --- |
+| **[HOS-LS](https://github.com/{GITHUB_USERNAME}/HOS-LS)** | AI 驱动的代码安全分析与攻击链推理：静态规则先筛 → 多 Agent 语义复核 → AST 证据固定；已提交公司工程交付工具平台 |
+| **[HOS_SKILL_WORKFLOW](https://github.com/{GITHUB_USERNAME}/HOS_SKILL_WORKFLOW)** | HOS 工作流提示词工厂：LLM 任务编排、Prompt 资产化、可复跑的工作流模板 |
 
 | 其他仓库 | 说明 |
 | --- | --- |
@@ -307,7 +307,7 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 
 | 领域 | 具体在做什么 |
 | --- | --- |
-| 🧠 LLM Applications | Qwen2.5 / LLaMA 微调与本地部署、多 Agent 系统、Prompt 工程、vLLM 生产部署、MCP |
+| 🧠 LLM Apps | Qwen2.5 / LLaMA 微调与本地部署、多 Agent 系统、Prompt 工程、vLLM 生产部署、MCP |
 | 🛡️ Cybersecurity | CTF 国赛级实战、红队自动化工具、AI 驱动代码安全分析、攻击链推理 |
 | ⚙️ AI Infra | 量化与蒸馏、算子数值正确性、推理服务调优、CUDA / WSL2 环境治理 |
 | 🌐 Full-Stack | React + Taro 前端、FastAPI 后端，中小型 Web 与小程序 |
