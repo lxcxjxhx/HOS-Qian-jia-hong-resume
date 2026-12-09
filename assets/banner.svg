@@ -1,53 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="钱佳宏 · 信息安全 × AI 双域实践者">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="钱佳宏 · 信息安全 × AI">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1020"/>
-      <stop offset="55%" stop-color="#151a35"/>
-      <stop offset="100%" stop-color="#1d2440"/>
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="55%" stop-color="#141b33"/>
+      <stop offset="100%" stop-color="#1b2340"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#a78bfa"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity="0.06"/>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
     </pattern>
+    <radialGradient id="g1" cx="950" cy="40" r="420" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="120" cy="320" r="460" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.20"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
   </defs>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#dots)"/>
-  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+  <rect width="1200" height="330" fill="url(#bg)"/>
+  <rect width="1200" height="330" fill="url(#grid)"/>
+  <rect width="1200" height="330" fill="url(#g1)"/>
+  <rect width="1200" height="330" fill="url(#g2)"/>
+  <rect width="1200" height="3" fill="url(#line)"/>
 
-  <!-- 左侧身份 -->
-  <text x="72" y="112" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif"
-        font-size="58" font-weight="700" fill="#f8fafc">钱佳宏</text>
-  <text x="76" y="150" font-family="Helvetica,Arial,sans-serif"
-        font-size="21" letter-spacing="3" fill="#94a3b8">QIAN JIAHONG · SHANGHAI</text>
+  <!-- 左侧：身份 -->
+  <text x="72" y="88" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="4"
+        fill="#64748b">SECURITY × AI · SHANGHAI</text>
 
-  <rect x="74" y="176" width="86" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="68" y="170" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="66" font-weight="800"
+        letter-spacing="-1" fill="#f8fafc">钱佳宏</text>
 
-  <text x="74" y="214" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif"
-        font-size="22" fill="#cbd5e1">信息安全 × AI 双域实践者</text>
+  <text x="72" y="206" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="16" letter-spacing="6"
+        fill="#94a3b8">QIAN JIAHONG</text>
 
-  <!-- 右侧三个方向 chip -->
-  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="17" fill="#e2e8f0">
-    <rect x="700" y="72" width="192" height="42" rx="21" fill="#ffffff" opacity="0.06"/>
-    <rect x="700" y="72" width="192" height="42" rx="21" fill="none" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="796" y="99" text-anchor="middle">Agent Security</text>
+  <rect x="72" y="228" width="64" height="3" rx="1.5" fill="url(#line)"/>
 
-    <rect x="908" y="72" width="192" height="42" rx="21" fill="#ffffff" opacity="0.06"/>
-    <rect x="908" y="72" width="192" height="42" rx="21" fill="none" stroke="#a78bfa" stroke-opacity="0.45"/>
-    <text x="1004" y="99" text-anchor="middle">Embodied AI</text>
+  <text x="72" y="268" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="19" fill="#94a3b8">
+    在真实上游仓库里定位缺陷并修掉<tspan fill="#38bdf8"> · </tspan>Agent / 多模态 / 训推三线
+  </text>
 
-    <rect x="700" y="130" width="192" height="42" rx="21" fill="#ffffff" opacity="0.06"/>
-    <rect x="700" y="130" width="192" height="42" rx="21" fill="none" stroke="#34d399" stroke-opacity="0.45"/>
-    <text x="796" y="157" text-anchor="middle">AI Infra</text>
+  <!-- 右侧：实时数字 -->
+  <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif">
+    <text x="742" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="3" fill="#64748b">MERGED PULL REQUESTS</text>
+    <text x="738" y="152" font-size="52" font-weight="800" fill="#f8fafc">542</text>
+    <text x="738" y="176" font-size="13" fill="#94a3b8">合计 · 其中上游 104 条 / 46 个仓库</text>
 
-    <rect x="908" y="130" width="192" height="42" rx="21" fill="#ffffff" opacity="0.06"/>
-    <rect x="908" y="130" width="192" height="42" rx="21" fill="none" stroke="#fbbf24" stroke-opacity="0.45"/>
-    <text x="1004" y="157" text-anchor="middle">LLM Security</text>
+    <line x1="738" y1="200" x2="1132" y2="200" stroke="#ffffff" stroke-opacity="0.05"/>
+
+    <text x="742" y="232" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="3" fill="#64748b">TECHNICAL POSTS</text>
+    <text x="738" y="286" font-size="40" font-weight="700" fill="#f8fafc">1467</text>
+    <text x="880" y="286" font-size="13" fill="#94a3b8">篇原创 · 12+ 系统化专栏</text>
   </g>
-
-  <text x="700" y="216" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif"
-        font-size="15" fill="#8b95ab">能写工具，也能定位工具自己的缺陷</text>
 </svg>
