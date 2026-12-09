@@ -196,9 +196,9 @@ def generate_readme():
 
 ## 📊 数字
 
-| 已合并 PR | 触达仓库 | 上游项目 | 年度 GitHub 贡献 | PyPI 发布包 |
-| :---: | :---: | :---: | :---: | :---: |
-| **{pr_count}** | **{repo_count}** | **40+** | **{github_stats['total_commits']}** | **{pypi_stats['total_packages']}** |
+| 已合并 PR | 触达仓库 | 年度 GitHub 贡献 | PyPI 发布包 |
+| :---: | :---: | :---: | :---: |
+| **{pr_count}** | **{repo_count}** | **{github_stats['total_commits']}** | **{pypi_stats['total_packages']}** |
 
 <sub>PR 数字取自 GitHub 搜索（`author:{GITHUB_USERNAME} is:pr is:merged`），每次自动更新；逐条记录见 [PR/README.md](./PR/README.md)。</sub>
 
@@ -210,7 +210,7 @@ def generate_readme():
 
 | 版本 | 叙事重心 | HTML | PDF |
 | --- | --- | --- | :---: |
-| 通用版 | 安全 × AI 全景 | [resume.html](./resume.html) | [中文](./简历%20钱佳宏.pdf) |
+| 通用版 | 安全 × AI 全景 | [resume.html](./resume.html) | [PDF](./简历%20钱佳宏.pdf) |
 | AI 安全 / 智能体安全 | Agent 运行时边界、SAST+LLM 级联、漏洞管理 | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
 | 具身智能 / 实时多模态 Agent | 实时语音链路、多 Agent 编排、Isaac Lab | [embodied-ai](./directions/embodied-ai/resume.html) | [PDF](./directions/embodied-ai/resume.pdf) |
 | AI Infra | 量化压缩、算子数值、vLLM 训推 | [ai-infra](./directions/ai-infra/resume.html) | [PDF](./directions/ai-infra/resume.pdf) |
@@ -319,12 +319,11 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 
 ## 📬 联系
 
-| | |
-| --- | --- |
-| 城市 | 上海，中国 |
-| 电话 | +86 199 2105 7118 |
-| 邮箱 | [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) |
-| 常用 | [GitHub](https://github.com/{GITHUB_USERNAME}) · [CSDN](https://security-hyacinth.blog.csdn.net/) · [PyPI](https://pypi.org/user/security_hyacinth/) · [Hugging Face](https://huggingface.co/{GITHUB_USERNAME}) |
+| 城市 | 上海，中国 | 电话 | +86 199 2105 7118 |
+| --- | --- | --- | --- |
+| 邮箱 | [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) | 简历 | [中文](./简历%20钱佳宏.pdf) · [English](./Resume%20Qian%20Jiahong.pdf) |
+| GitHub | [lxcxjxhx](https://github.com/{GITHUB_USERNAME}) | CSDN | [Security Hyacinth](https://security-hyacinth.blog.csdn.net/) |
+| PyPI | [security_hyacinth](https://pypi.org/user/security_hyacinth/) | Hugging Face | [{GITHUB_USERNAME}](https://huggingface.co/{GITHUB_USERNAME}) |
 
 <p align="center">
   <a href="https://github.com/{GITHUB_USERNAME}"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>

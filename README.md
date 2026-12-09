@@ -38,9 +38,9 @@
 
 ## 📊 数字
 
-| 已合并 PR | 触达仓库 | 上游项目 | 年度 GitHub 贡献 | PyPI 发布包 |
-| :---: | :---: | :---: | :---: | :---: |
-| **534** | **56** | **40+** | **3900** | **7** |
+| 已合并 PR | 触达仓库 | 年度 GitHub 贡献 | PyPI 发布包 |
+| :---: | :---: | :---: | :---: |
+| **539** | **59** | **3900** | **7** |
 
 <sub>PR 数字取自 GitHub 搜索（`author:lxcxjxhx is:pr is:merged`），每次自动更新；逐条记录见 [PR/README.md](./PR/README.md)。</sub>
 
@@ -52,7 +52,7 @@
 
 | 版本 | 叙事重心 | HTML | PDF |
 | --- | --- | --- | :---: |
-| 通用版 | 安全 × AI 全景 | [resume.html](./resume.html) | [中文](./简历%20钱佳宏.pdf) |
+| 通用版 | 安全 × AI 全景 | [resume.html](./resume.html) | [PDF](./简历%20钱佳宏.pdf) |
 | AI 安全 / 智能体安全 | Agent 运行时边界、SAST+LLM 级联、漏洞管理 | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
 | 具身智能 / 实时多模态 Agent | 实时语音链路、多 Agent 编排、Isaac Lab | [embodied-ai](./directions/embodied-ai/resume.html) | [PDF](./directions/embodied-ai/resume.pdf) |
 | AI Infra | 量化压缩、算子数值、vLLM 训推 | [ai-infra](./directions/ai-infra/resume.html) | [PDF](./directions/ai-infra/resume.pdf) |
@@ -75,7 +75,7 @@
 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 3 | 训练脚本静态检查基线、未使用全局声明 |
 
 <p align="center">
-  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-534_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
+  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-539_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
 </p>
 
 <sub>另有 trivy、zaproxy、bearer、DefectDojo、checksec、NVIDIA TransformerEngine、oneDNN、OpenVINO、Isaac Lab、LlamaFactory、ms-swift 等上游合并记录，均为可点开的 PR 链接。</sub>
@@ -161,12 +161,11 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 
 ## 📬 联系
 
-| | |
-| --- | --- |
-| 城市 | 上海，中国 |
-| 电话 | +86 199 2105 7118 |
-| 邮箱 | [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) |
-| 常用 | [GitHub](https://github.com/lxcxjxhx) · [CSDN](https://security-hyacinth.blog.csdn.net/) · [PyPI](https://pypi.org/user/security_hyacinth/) · [Hugging Face](https://huggingface.co/lxcxjxhx) |
+| 城市 | 上海，中国 | 电话 | +86 199 2105 7118 |
+| --- | --- | --- | --- |
+| 邮箱 | [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) | 简历 | [中文](./简历%20钱佳宏.pdf) · [English](./Resume%20Qian%20Jiahong.pdf) |
+| GitHub | [lxcxjxhx](https://github.com/lxcxjxhx) | CSDN | [Security Hyacinth](https://security-hyacinth.blog.csdn.net/) |
+| PyPI | [security_hyacinth](https://pypi.org/user/security_hyacinth/) | Hugging Face | [lxcxjxhx](https://huggingface.co/lxcxjxhx) |
 
 <p align="center">
   <a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -178,6 +177,6 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 ---
 
 <p align="center">
-  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 08:23 UTC</sub><br/>
+  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 16:44 UTC</sub><br/>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views" />
 </p>
