@@ -91,7 +91,7 @@
 </p>
 
 <p align="center">
-  <sub>542 条已合并 PR · 其中上游 104 条 / 46 个仓库 · 数字由 Actions 每日从 GitHub API 重算</sub><br>
+  <sub>537 条已合并 PR · 其中上游 57 条 / 22 个仓库 · 数字由 Actions 每日从 GitHub API 重算</sub><br>
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_逐条_PR_记录-全部可点开-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>
 </p>
 
@@ -164,6 +164,6 @@ CSDN **[Security Hyacinth](https://security-hyacinth.blog.csdn.net/)** — AI �
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-09 18:06 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-09 10:14 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
