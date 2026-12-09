@@ -4,3 +4,4 @@
 .deepseek-harness/
 server.pid
 .github/scripts/__pycache__/
+.tmp2/

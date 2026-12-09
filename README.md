@@ -1,535 +1,183 @@
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     安全风信子 | 信息安全×AI 双域实践者 — Personal Achievement Portfolio
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<p align="center">
+  <img src="./assets/banner.svg" alt="钱佳宏 · 信息安全 × AI 双域实践者" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="#s-now"><kbd>现在</kbd></a>
+  <a href="#s-stats"><kbd>数字</kbd></a>
+  <a href="#s-resume"><kbd>简历</kbd></a>
+  <a href="#s-upstream"><kbd>开源上游</kbd></a>
+  <a href="#s-projects"><kbd>项目</kbd></a>
+  <a href="#s-stack"><kbd>技术栈</kbd></a>
+  <a href="#s-writing"><kbd>写作</kbd></a>
+  <a href="#s-honors"><kbd>荣誉</kbd></a>
+  <a href="#s-contact"><kbd>联系</kbd></a>
+  &nbsp;│&nbsp;
+  <a href="README.en.md">English</a>
+</p>
 
-🌐 **语言 / Language:** [🇨🇳 中文](README.md) &nbsp;|&nbsp; [🇬🇧 English](README.en.md)
+<a id="s-now"></a>
 
-</div>
+## 🧭 现在
 
----
+**钱佳宏 / Qian Jiahong** · 上海 · 本科 · 随时到岗
 
-<div align="center">
+信息安全起手，这两年把重心压在 AI 系统的工程侧：在真实上游仓库里定位缺陷并提交修复，而不是只在自己项目里跑通。
 
-<!-- Banner -->
-<table align="center" width="90%" style="margin: 0 auto; border-collapse: collapse;">
-<tr><td align="center" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); padding: 40px 20px; border-radius: 16px;">
+同一套能力，按三个方向投递：**Agent Security**（Agent 运行时与工具边界）· **Embodied AI**（实时语音 / 多模态链路）· **AI Infra**（量化压缩 / 算子数值 / 推理服务）。
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=500&color=00D4FF&center=true&vCenter=true&width=700&lines=%F0%9F%9B%A1%EF%B8%8F+%E5%AE%89%E5%85%A8%E9%A3%8E%E4%BF%A1%E5%AD%90+%7C+%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%C3%97AI+%E5%8F%8C%E5%9F%9F%E5%AE%9E%E8%B7%B5%E8%80%85;%F0%9F%94%A5+%E7%94%A8%E4%BB%A3%E7%A0%81%E9%94%BB%E9%80%A0%E6%99%BA%E8%83%BD%E6%97%B6%E4%BB%A3%E7%9A%84%E5%9D%9A%E7%9B%BE%E4%B8%8E%E5%88%A9%E7%9B%BE" alt="Typing SVG" />
+<p align="center">
+  <img src="https://img.shields.io/badge/阿里云-专家博主-FF6A00?style=flat-square&logo=alibabacloud&logoColor=white" alt="阿里云专家博主" />
+  <img src="https://img.shields.io/badge/华为云-专家博主-C7000B?style=flat-square&logo=huawei&logoColor=white" alt="华为云专家博主" />
+  <img src="https://img.shields.io/badge/腾讯云-创作之星-0052D9?style=flat-square&logo=tencentqq&logoColor=white" alt="腾讯云创作之星" />
+  <img src="https://img.shields.io/badge/中美创客大赛-特等奖-FFD700?style=flat-square&logo=award&logoColor=white" alt="中美创客特等奖" />
+</p>
 
-<br/>
+<a id="s-stats"></a>
 
-<img src="https://img.shields.io/badge/阿里云-专家博主-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white" alt="阿里云专家博主" />
-<img src="https://img.shields.io/badge/华为云-专家博主-C7000B?style=for-the-badge&logo=huawei&logoColor=white" alt="华为云专家博主" />
-<img src="https://img.shields.io/badge/腾讯云-创作之星-0052D9?style=for-the-badge&logo=tencentqq&logoColor=white" alt="腾讯云创作之星" />
-<img src="https://img.shields.io/badge/中美创客-特等奖-FFD700?style=for-the-badge&logo=award&logoColor=white" alt="中美创客特等奖" />
+## 📊 数字
 
-<br/><br/>
+| 已合并 PR | 触达仓库 | 上游项目 | 年度 GitHub 贡献 | PyPI 发布包 |
+| :---: | :---: | :---: | :---: | :---: |
+| **539** | **59** | **40+** | **3900** | **7** |
 
-<img src="https://img.shields.io/badge/December_2026-0f0c29?style=flat-square&logo=github&logoColor=white" alt="December 2026" />
+<sub>PR 数字取自 GitHub 搜索（`author:lxcxjxhx is:pr is:merged`），每次自动更新；逐条记录见 [PR/README.md](./PR/README.md)。</sub>
 
-</td></tr>
-</table>
+<a id="s-resume"></a>
 
-<br/>
+## 📄 简历中心
 
-<!-- ════════ Highlights ════════ -->
-
-## ✨ Highlights
-
-<table align="center" width="90%" style="margin: 0 auto;">
-<tr>
-<td width="20%" align="center">
-<br/><img src="https://img.shields.io/badge/AI_Driven-0A84FF?style=for-the-badge&logo=robot&logoColor=white&labelColor=0A84FF" width="120"/><br/><br/>
-<b>HOS-LS</b><br/>
-<sub>AI 驱动安全分析<br/>攻击链推理引擎</sub>
-</td>
-<td width="20%" align="center">
-<br/><img src="https://img.shields.io/badge/1,400+-7C3AED?style=for-the-badge&logo=mdbook&logoColor=white&labelColor=7C3AED" width="120"/><br/><br/>
-<b>技术博文</b><br/>
-<sub>1,467 篇原创<br/>12+ 系统专栏</sub>
-</td>
-<td width="20%" align="center">
-<br/><img src="https://img.shields.io/badge/7_Pkgs-10B981?style=for-the-badge&logo=pypi&logoColor=white&labelColor=10B981" width="120"/><br/><br/>
-<b>PyPI 开源包</b><br/>
-<sub>7 个发布包<br/>安全工具集</sub>
-</td>
-<td width="20%" align="center">
-<br/><img src="https://img.shields.io/badge/Award-FFD700?style=for-the-badge&logo=trophy&logoColor=white&labelColor=FFD700" width="120"/><br/><br/>
-<b>中美创客特等奖</b><br/>
-<sub>国家级竞赛荣誉<br/>AI×安全创新</sub>
-</td>
-<td width="20%" align="center">
-<br/><img src="https://img.shields.io/badge/3900-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=22D3EE" width="120"/><br/><br/>
-<b>GitHub 贡献</b><br/>
-<sub>年度 3900 commits<br/>持续开源</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<!-- ════════ About Me ════════ -->
-
-<div align="center">
-
-## 👋 About Me
-
-**Qian Jiahong (钱佳宏) · 上海，中国**
-
-信息安全 × AI 双域实践者，以代码为武器深耕大模型攻防与系统安全。
-CSDN **1,467** 篇原创文章、**534** 个已合并 Pull Request、
-**7** 个 PyPI 开源包、年度 **3900** 次 GitHub 贡献，
-持续用工程实践探索 AI 时代的安全边界。
-
-</div>
-
----
-
-<!-- ════════ Quick Links ════════ -->
-
-## 🔗 Quick Links
-
-<div align="center">
-
-<a href="https://security-hyacinth.blog.csdn.net/"><img src="https://img.shields.io/badge/CSDN_博客-1,467_篇原创-FC5531?style=for-the-badge&logo=c&logoColor=white" alt="CSDN Blog"/></a>
-<a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/GitHub-lxcxjxhx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://pypi.org/user/security_hyacinth/"><img src="https://img.shields.io/badge/PyPI-7_Packages-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"/></a>
-<a href="https://huggingface.co/lxcxjxhx"><img src="https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
-<a href="mailto:aqfxz_zh@qq.com"><img src="https://img.shields.io/badge/Email-aqfxz_zh@qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
-
----
-
-<!-- ════════ Resumes ════════ -->
-
-## 📄 简历 · Resume Center
-
-同一份事实口径（GitHub 已合并 PR 记录），四份不同叙事重心的简历；方向版按 JD 直接取用，通用版留给不挑方向的投递。
-
-<div align="center">
+同一份事实口径，四份不同叙事重心的一页纸。方向版按 JD 直接取用。
 
 | 版本 | 叙事重心 | HTML | PDF |
-| --- | --- | --- | --- |
-| 通用版（单页） | 安全 × AI 全景 | [resume.html](./resume.html) | — |
-| AI 安全 / 智能体安全 | Agent 安全、SAST+LLM 级联、漏洞管理 | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
+| --- | --- | --- | :---: |
+| 通用版 | 安全 × AI 全景 | [resume.html](./resume.html) | [中文](./简历%20钱佳宏.pdf) |
+| AI 安全 / 智能体安全 | Agent 运行时边界、SAST+LLM 级联、漏洞管理 | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
 | 具身智能 / 实时多模态 Agent | 实时语音链路、多 Agent 编排、Isaac Lab | [embodied-ai](./directions/embodied-ai/resume.html) | [PDF](./directions/embodied-ai/resume.pdf) |
 | AI Infra | 量化压缩、算子数值、vLLM 训推 | [ai-infra](./directions/ai-infra/resume.html) | [PDF](./directions/ai-infra/resume.pdf) |
 
-</div>
+<sub>目录结构、事实口径与「加一个新方向」的流程：[directions/README.md](./directions/README.md)。</sub>
 
-<sub>目录结构、维护流程与「加一个新方向」的做法见 [directions/README.md](./directions/README.md)。</sub>
+<a id="s-upstream"></a>
 
----
+## 🔓 开源上游
 
-<!-- ════════ Open Source Contributions ════════ -->
+在别人的仓库里改代码，比在自己仓库里堆 feature 难：要读上下文、守风格、过 review。以下都已在主干合并。
 
-<div align="center">
-
-## 🔓 Open Source Contributions
-
-<br/>
-
-<a href="./PR/README.md">
-<img src="https://img.shields.io/badge/📊_查看_PR_记录-534_merged-10B981?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>已合并 Pull Request: <b>534</b> | 涉及项目: <b>56</b></sub>
-
-</div>
-
----
-
-<!-- ════════ Pinned Repositories ════════ -->
-
-<div align="center">
-
-## 📌 Pinned Repositories
-
-</div>
-
-<!-- ★ Featured: HOS-LS -->
-<div align="center">
-<table align="center" width="90%" style="margin: 0 auto;">
-<tr><td>
-
-### 🛡️ [HOS-LS](https://github.com/lxcxjxhx/HOS-LS) — AI 驱动的代码安全分析与攻击链推理系统
-
-> *用 AI 语义理解重新定义代码安全分析*
-
-| 核心能力 | |
-|---|---|
-| 🧠 AI 语义分析引擎 | 超越正则匹配的深层代码理解 |
-| ⛓️ 攻击链分析引擎 | 端到端攻击路径推理与可视化 |
-| 🤖 多 Agent 架构 | 多智能体协同分析与决策 |
-| 💉 Exploit 生成 | 自动化漏洞利用代码生成 |
-| ✅ 自动验证 | 漏洞可利用性自动验证 |
+| 上游仓库 | 合并 PR | 改的是哪一层 |
+| --- | :---: | --- |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 15 | 实时语音 Agent 框架：ASR 后处理、flow 事件与 await 语义、可选依赖边界 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | 11 | 量化 recipe 流水线、MoE 路由打分函数推断、配置与编码健壮性 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | 8 | 多 Agent 编排导出、可观测性埋点、CLI 入口一致性 |
+| [intel/neural-compressor](https://github.com/intel/neural-compressor) | 5 | 自动调优相对损失基线、文件 IO 资源管理 |
+| [huggingface/peft](https://github.com/huggingface/peft) | 3 | LoRA delta 权重死代码、merge 时 dtype 一致性 |
+| [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 3 | 训练脚本静态检查基线、未使用全局声明 |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Multi--Agent_AI-0A84FF?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/⭐_1-F59E0B?style=flat-square&logo=github&logoColor=white" />
+  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-539_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
 </p>
 
-</td></tr>
-</table>
-</div>
+<sub>另有 trivy、zaproxy、bearer、DefectDojo、checksec、NVIDIA TransformerEngine、oneDNN、OpenVINO、Isaac Lab、LlamaFactory、ms-swift 等上游合并记录，均为可点开的 PR 链接。</sub>
 
-<!-- ★ Featured: HOS_SKILL_WORKFLOW -->
-<div align="center">
-<table align="center" width="90%" style="margin: 0 auto;">
-<tr><td>
+<a id="s-projects"></a>
 
-### ⚙️ [HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) — HOS 工作流提示词工厂
+## 📌 项目
 
-> *LLM 任务工作流与 Prompt 工程系统 · 🔥 2026.07 活跃 (28 commits)*
+| 项目 | 一句话 | 关键点 |
+| --- | --- | --- |
+| **[HOS-LS](https://github.com/lxcxjxhx/HOS-LS)** | AI 驱动的代码安全分析与攻击链推理 | 静态规则先筛 → 多 Agent 语义复核 → AST 证据固定；已提交公司工程交付工具平台 |
+| **[HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW)** | HOS 工作流提示词工厂 | LLM 任务编排、Prompt 资产化、可复跑的工作流模板 |
+
+| 其他仓库 | 说明 |
+| --- | --- |
+| [HOS-MATCH-PROJECT](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT) | Intel AI 竞赛 · Qwen2.5 + 知识图谱的威胁检测与可视化 |
+| [BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | 前端工具链与组件实验场 |
+| [BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | 安全运营文档知识库（绿盟实习期间沉淀） |
+| [HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | 当前仓库 · 简历与成就档案，README 由 Actions 自动更新 |
+
+<a id="s-stack"></a>
+
+## 🧰 技术栈
+
+| 层 | 用什么 |
+| --- | --- |
+| 语言 | Python（主）· C / C++（读补丁、改算子）· TypeScript · Go / Java（上游修补） |
+| AI / LLM | PyTorch · vLLM · PEFT / LoRA · llm-compressor · OpenVINO · MCP · RAG · 多 Agent 编排 |
+| 安全 | Nmap · Burp Suite · IDA / radare2 · Frida · Semgrep 规则 · WAF 策略 · 等保实施 |
+| 工程 | Docker · GitHub Actions · FastAPI · React / Taro · uv · CUDA / WSL2 环境排障 |
+
+<a id="s-writing"></a>
+
+## ✍️ 写作
+
+CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的东西。
+
+| 原创 | 访问 | 点赞 | 粉丝 | 收藏 | 评论 | 代码片 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1,467** | 1.2M | 20K+ | 3,312 | 19,544 | 347 | 977 |
+
+| 专栏 | 篇数 | 性质 |
+| --- | :---: | --- |
+| HOS-CTF \| 从入门到国赛的攻防之路 2026 | 20 | 🔒 付费专栏 |
+| vLLM 生产级 LLM 推理引擎实战（2026） | 70 | 🏭 生产级实战 |
+| MCP 工程实战：构建可控的 AI 工具与 Agent 系统 | 69 | 📐 系统化教程 |
+| HOS-AI \| 大模型系统工程 × AI 变现实战 | 150 | ⭐ 核心专栏 |
+| 日学日新 · HF/MS 模型进化录 | 45 | 🔄 持续更新 |
+| 如果夜神月学会 AIx信安：77 个技术脑洞 | 76 | 💡 创意系列 |
+| L 的 AIx信安推理：76 次防御与溯源基拉 | 76 | 💡 创意系列 |
+| HOS 工程急救库 \| Git·Python·AI 环境问题速查 | 41 | 🔧 工具速查 |
+| 专业帮助文档特辑：即用模板与专家解决方案 | 40 | 📋 实用模板 |
+| 2025 大模型 + AIGC | 165 | 📦 归档 |
+| 2025 信息安全 CTF 全题型 & 题解 | 160 | 📦 归档 |
+| 个人思考分享（安全风信子精选专栏） | 13 | 💎 精选 |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-EC4899?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Workflow-10B981?style=flat-square&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/⭐_2-F59E0B?style=flat-square&logo=github&logoColor=white" />
+  <a href="https://security-hyacinth.blog.csdn.net/"><img src="https://img.shields.io/badge/→_阅读全文-FC5531?style=for-the-badge&logo=c&logoColor=white" alt="CSDN Blog" /></a>
 </p>
 
-</td></tr>
-</table>
-</div>
+<a id="s-honors"></a>
 
-<!-- Other Repos -->
-<div align="center">
-<table align="center" width="90%" style="margin: 0 auto;">
-<tr>
-<td width="33%" align="center" valign="top">
+## 🏆 荣誉与认证
 
-**[BOS-FS](https://github.com/lxcxjxhx/BOS-FS)**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/⭐_1-F59E0B?style=flat-square" />
+| 类别 | 内容 |
+| --- | --- |
+| 🥇 竞赛 | 中美青年创客大赛**特等奖**、Intel AI 竞赛、多项国家级 / 省级创新大赛 |
+| 📜 认证 | 阿里云专家博主、华为云专家博主、腾讯云创作之星、Intel AI 系列、携程技术系列、CET-4 / CET-6、网络安全应急响应（中级） |
+| ✍️ 分享 | CSDN 1,467 篇原创、12+ 系统化专栏，记录 AI × Security 的实战与踩坑 |
+| 🔓 开源 | PyPI 7 个包、年度 3900 次 GitHub 贡献、Hugging Face 微调模型 |
 
-</td>
-<td width="33%" align="center" valign="top">
+**在做的方向**
 
-**[HOS-MATCH-PROJECT](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT)**<br/>
-Intel AI 竞赛 · AI+威胁检测<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Qwen2.5-6366F1?style=flat-square" />
-<img src="https://img.shields.io/badge/React-22D3EE?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/KG-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/⭐_2-F59E0B?style=flat-square" />
+| 领域 | 具体在做什么 |
+| --- | --- |
+| 🧠 LLM Applications | Qwen2.5 / LLaMA 微调与本地部署、多 Agent 系统、Prompt 工程、vLLM 生产部署、MCP |
+| 🛡️ Cybersecurity | CTF 国赛级实战、红队自动化工具、AI 驱动代码安全分析、攻击链推理 |
+| ⚙️ AI Infra | 量化与蒸馏、算子数值正确性、推理服务调优、CUDA / WSL2 环境治理 |
+| 🌐 Full-Stack | React + Taro 前端、FastAPI 后端，中小型 Web 与小程序 |
+| 🏥 Healthcare AI | 非临床视角的对话系统与语音交互探索 |
 
-</td>
-<td width="33%" align="center" valign="top">
+<a id="s-contact"></a>
 
-**[BOS-NI](https://github.com/lxcxjxhx/BOS-NI)**<br/>
-<img src="https://img.shields.io/badge/—-6B7280?style=flat-square" />
+## 📬 联系
 
-</td>
-</tr>
-<tr>
-<td colspan="3" align="center">
-
-**[HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume)** — 当前仓库 · 个人成就作品集<br/>
-<img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" />
-<img src="https://img.shields.io/badge/⭐_1-F59E0B?style=flat-square" />
-
-</td>
-</tr>
-</table>
-</div>
+| | |
+| --- | --- |
+| 城市 | 上海，中国 |
+| 电话 | +86 199 2105 7118 |
+| 邮箱 | [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) |
+| 常用 | [GitHub](https://github.com/lxcxjxhx) · [CSDN](https://security-hyacinth.blog.csdn.net/) · [PyPI](https://pypi.org/user/security_hyacinth/) · [Hugging Face](https://huggingface.co/lxcxjxhx) |
 
 <p align="center">
-  <a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/→_查看完整_GitHub_主页-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub"/></a>
+  <a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://security-hyacinth.blog.csdn.net/"><img src="https://img.shields.io/badge/CSDN-FC5531?style=for-the-badge&logo=c&logoColor=white" alt="CSDN" /></a>
+  <a href="https://pypi.org/user/security_hyacinth/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  <a href="https://huggingface.co/lxcxjxhx"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 
 ---
 
-<!-- ════════ Tech Stack ════════ -->
-
-<div align="center">
-
-## 🧰 Tech Stack
-
-<br/>
-
-**Languages & Frameworks**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-
-<br/><br/>
-
-**AI / LLM**
-
-<img src="https://img.shields.io/badge/vLLM-生产级推理-6366F1?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-10B981?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-工程化-EC4899?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Taro-跨端开发-000000?style=for-the-badge&logo=taro&logoColor=white" />
-
-<br/><br/>
-
-**DevOps & Tools**
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
----
-
-<!-- ════════ CSDN Blog Stats ════════ -->
-
-<div align="center">
-
-## 📝 CSDN Blog — Security Hyacinth
-
-<br/>
-
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/📖_1,467_篇原创-FC5531?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/👁_1.2M_访问-0A84FF?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/👍_20K+_点赞-F59E0B?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/👥_3,312_粉丝-7C3AED?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/💬_347_评论-10B981?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/⭐_19,544_收藏-EC4899?style=for-the-badge" />
-</a>
-<a href="https://security-hyacinth.blog.csdn.net/">
-<img src="https://img.shields.io/badge/💻_977_代码片-6366F1?style=for-the-badge" />
-</a>
-
-<br/><br/>
-
-> 🎯 *欢迎来到智能安全前线！这里是 AI 与信息安全交汇之地。以代码为武器，深入大模型攻防实战，破解系统漏洞。追踪 OpenAI、Meta 前沿动态，用红蓝对抗思维，锻造智能时代的坚盾与利矛。*
-
-<br/>
-
-<a href="https://security-hyacinth.blog.csdn.net/"><img src="https://img.shields.io/badge/→_立即访问博客-FC5531?style=for-the-badge&logo=c&logoColor=white" alt="Visit Blog"/></a>
-
-</div>
-
----
-
-<!-- ════════ Featured Columns ════════ -->
-
-<div align="center">
-
-## 📚 Featured Columns
-
-</div>
-
-<br/>
-
-<table align="center" width="80%" style="margin: 0 auto;">
-<thead>
-<tr>
-<th align="left">专栏</th>
-<th align="center">篇数</th>
-<th align="left">标签</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="left"><strong>HOS-CTF \| 从入门到国赛的攻防之路 2026</strong></td>
-<td align="center">20</td>
-<td align="left">🔒 付费专栏</td>
-</tr>
-<tr>
-<td align="left"><strong>vLLM 生产级 LLM 推理引擎实战（2026）</strong></td>
-<td align="center">70</td>
-<td align="left">🏭 生产级实战</td>
-</tr>
-<tr>
-<td align="left"><strong>MCP 工程实战：构建可控的 AI 工具与 Agent 系统</strong></td>
-<td align="center">69</td>
-<td align="left">📐 系统化教程</td>
-</tr>
-<tr>
-<td align="left"><strong>HOS-AI \| 大模型系统工程 × AI变现实战</strong></td>
-<td align="center">150</td>
-<td align="left">⭐ 核心专栏</td>
-</tr>
-<tr>
-<td align="left"><strong>日学日新 · HF/MS 模型进化录</strong></td>
-<td align="center">45</td>
-<td align="left">🔄 持续更新</td>
-</tr>
-<tr>
-<td align="left"><strong>如果夜神月学会 AIx信安：77个技术脑洞</strong></td>
-<td align="center">76</td>
-<td align="left">💡 创意系列</td>
-</tr>
-<tr>
-<td align="left"><strong>L的AIx信安推理：76次防御与溯源基拉</strong></td>
-<td align="center">76</td>
-<td align="left">💡 创意系列</td>
-</tr>
-<tr>
-<td align="left"><strong>HOS工程急救库 \| Git·Python·AI环境问题速查</strong></td>
-<td align="center">41</td>
-<td align="left">🔧 工具速查</td>
-</tr>
-<tr>
-<td align="left"><strong>专业帮助文档特辑：即用模板与专家解决方案</strong></td>
-<td align="center">40</td>
-<td align="left">📋 实用模板</td>
-</tr>
-<tr>
-<td align="left"><strong>2025 大模型+AIGC</strong></td>
-<td align="center">165</td>
-<td align="left">📦 归档</td>
-</tr>
-<tr>
-<td align="left"><strong>2025 信息安全CTF全题型&题解</strong></td>
-<td align="center">160</td>
-<td align="left">📦 归档</td>
-</tr>
-<tr>
-<td align="left"><strong>个人思考分享（安全风信子精选专栏）</strong></td>
-<td align="center">13</td>
-<td align="left">💎 精选</td>
-</tr>
-</tbody>
-</table>
-
-<br/>
-
----
-
-<!-- ════════ Achievements ════════ -->
-
-<div align="center">
-
-## 🏆 Achievements & Milestones
-
-</div>
-
-<br/>
-
-<table align="center" width="80%" style="margin: 0 auto;">
-<tbody>
-<tr>
-<td align="left">🥇 <strong>竞赛</strong></td>
-<td align="left">中美青年创客大赛<strong>特等奖</strong>、Intel AI 竞赛、多项国家级/省级创新大赛</td>
-</tr>
-<tr>
-<td align="left">📜 <strong>认证</strong></td>
-<td align="left">阿里云专家博主、华为云专家博主、腾讯云创作之星、Intel AI 系列、携程技术系列、CET-4 & CET-6、网络安全应急响应（中级）</td>
-</tr>
-<tr>
-<td align="left">✍️ <strong>分享</strong></td>
-<td align="left">CSDN 1,467 篇原创文章，12+ 系统化专栏，记录 AI x Security 实战心得</td>
-</tr>
-<tr>
-<td align="left">🔓 <strong>开源</strong></td>
-<td align="left">PyPI 7 个开源包、GitHub 3900 年度贡献、Hugging Face 微调模型</td>
-</tr>
-</tbody>
-</table>
-
-<br/>
-
----
-
-<!-- ════════ Exploration Areas ════════ -->
-
-<div align="center">
-
-## 🔬 Core Exploration Areas
-
-</div>
-
-<br/>
-
-<table align="center" width="80%" style="margin: 0 auto;">
-<thead>
-<tr>
-<th align="left">领域</th>
-<th align="left">实践内容</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="left">🧠 <strong>LLM Applications</strong></td>
-<td align="left">Qwen2.5 / LLaMA 微调与本地部署、Multi-Agent 系统、Prompt Engineering、vLLM 生产级部署、MCP 工程</td>
-</tr>
-<tr>
-<td align="left">🛡️ <strong>Cybersecurity</strong></td>
-<td align="left">CTF 实战（国赛级）、红队自动化工具、AI 驱动代码安全分析 (HOS-LS)、攻击链推理</td>
-</tr>
-<tr>
-<td align="left">🌐 <strong>Full-Stack</strong></td>
-<td align="left">React + Taro 前端 + FastAPI 后端，中小型 Web 与小程序项目</td>
-</tr>
-<tr>
-<td align="left">🏥 <strong>Healthcare AI</strong></td>
-<td align="left">非临床视角下的对话系统与数据可视化探索</td>
-</tr>
-<tr>
-<td align="left">🛠️ <strong>DevOps</strong></td>
-<td align="left">本地 AI 环境搭建、CUDA/WSL2 问题排查、uv 包管理</td>
-</tr>
-</tbody>
-</table>
-
-<br/>
-
----
-
-<!-- ════════ Contact ════════ -->
-
-<div align="center">
-
-## 📬 Contact
-
-<br/>
-
-**Qian Jiahong (钱佳宏)**
-
-📍 上海，中国 &nbsp;|&nbsp; 📱 +86 19921057118 &nbsp;|&nbsp; ✉️ [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com)
-
-<br/>
-
-<a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://security-hyacinth.blog.csdn.net/"><img src="https://img.shields.io/badge/CSDN-FC5531?style=for-the-badge&logo=c&logoColor=white" /></a>
-<a href="https://pypi.org/user/security_hyacinth/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" /></a>
-<a href="https://huggingface.co/lxcxjxhx"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
-
-</div>
-
----
-
-<div align="center">
-
-<sub>⭐ 感谢所有队友、导师和朋友在学习旅程中给予的指导与支持。正是因为你们，我才能持续前行。</sub>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views"/>
-
-</div>
-
----
-
-<div align="center">
-<sub>🤖 本 README 通过 GitHub Actions 自动更新，英文版 README.en.md 自动翻译 | 最后更新: 2026-12-09 06:53:27 UTC</sub>
-</div>
+<p align="center">
+  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 15:46 UTC</sub><br/>
+  <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views" />
+</p>
