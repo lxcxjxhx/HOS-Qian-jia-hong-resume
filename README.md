@@ -106,6 +106,27 @@ CSDN **1,467** 篇原创文章、**534** 个已合并 Pull Request、
 
 ---
 
+<!-- ════════ Resumes ════════ -->
+
+## 📄 简历 · Resume Center
+
+同一份事实口径（GitHub 已合并 PR 记录），四份不同叙事重心的简历；方向版按 JD 直接取用，通用版留给不挑方向的投递。
+
+<div align="center">
+
+| 版本 | 叙事重心 | HTML | PDF |
+| --- | --- | --- | --- |
+| 通用版（单页） | 安全 × AI 全景 | [resume.html](./resume.html) | — |
+| AI 安全 / 智能体安全 | Agent 安全、SAST+LLM 级联、漏洞管理 | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
+| 具身智能 / 实时多模态 Agent | 实时语音链路、多 Agent 编排、Isaac Lab | [embodied-ai](./directions/embodied-ai/resume.html) | [PDF](./directions/embodied-ai/resume.pdf) |
+| AI Infra | 量化压缩、算子数值、vLLM 训推 | [ai-infra](./directions/ai-infra/resume.html) | [PDF](./directions/ai-infra/resume.pdf) |
+
+</div>
+
+<sub>目录结构、维护流程与「加一个新方向」的做法见 [directions/README.md](./directions/README.md)。</sub>
+
+---
+
 <!-- ════════ Open Source Contributions ════════ -->
 
 <div align="center">

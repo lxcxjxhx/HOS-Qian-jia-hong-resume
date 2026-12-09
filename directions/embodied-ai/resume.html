@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>个人简历 · 具身智能 / 实时多模态 Agent - 钱佳宏</title>
+<link rel="stylesheet" href="../assets/resume.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-left">
+    <h1>个人简历</h1>
+    <div class="target">求职方向：<span>具身智能 / 实时多模态 Agent（Embodied AI）</span> · 语音交互 · 端侧部署</div>
+    <table class="info-table">
+      <tr><td class="label">姓　名：</td><td class="val">钱佳宏</td><td class="label">学　历：</td><td class="val">本科</td></tr>
+      <tr><td class="label">电　话：</td><td class="val">19921057118</td><td class="label">邮　箱：</td><td class="val">aqfxz_zh@qq.com</td></tr>
+      <tr><td class="label">现居地：</td><td class="val">上海市</td><td class="label">到岗：</td><td class="val">随时</td></tr>
+    </table>
+    <table class="links-table">
+      <tr><td class="link-label">GitHub：</td><td class="link-val"><a href="https://github.com/lxcxjxhx">github.com/lxcxjxhx</a></td><td class="link-label">博　客：</td><td class="link-val"><a href="https://security-hyacinth.blog.csdn.net">security-hyacinth.blog.csdn.net</a></td></tr>
+      <tr><td class="link-label">本仓库：</td><td class="link-val"><a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume">HOS-Qian-jia-hong-resume</a></td><td class="link-label">LinkedIn：</td><td class="link-val"><a href="https://www.linkedin.com/in/%E4%BD%B3%E5%AE%8F-%E9%92%B1-816875352/">linkedin.com/in/佳宏-钱</a></td></tr>
+    </table>
+  </div>
+  <div class="photo"><img src="../assets/photo.jpg" alt="证件照"></div>
+</div>
+
+<hr class="divider">
+
+<div class="sec-title">个 人 定 位</div>
+<p class="intro">以实时语音 / 多模态交互链路为主体能力的 AI 应用工程师。pipecat（实时语音 Agent 框架）上游合并 15 条 PR：ASR 后处理、flow 事件与 await 语义、可选依赖边界、评测工件编码；microsoft/agent-framework 合并 8 条（多 Agent 编排导出、可观测性）；校正 NVIDIA Isaac Lab 仿真侧 API 文档并修复具身 / GUI Agent 回归环境。端侧具备 Intel AI PC 语音机器人与语音隐私工程经验，熟悉 ASR → LLM → TTS 全链路、量化压缩与 OpenVINO 部署。</p>
+
+<div class="sec-title">方 向 匹 配 亮 点</div>
+<div class="skill"><b>实时语音流水线：</b>pipecat + LiveKit / WebRTC 传输、VAD 与打断、Whisper 系 ASR 后处理；修过「MLX Whisper 重复分段」这类语音幻觉的工程解法（按压缩比过滤）与 flow handler 的 await 语义。</div>
+<div class="skill"><b>多 Agent 编排：</b>agent-framework 的 orchestration 能力导出与运行时一致性、可观测性埋点清理；理解 planner → tool → 结果回收链路的失败面。</div>
+<div class="skill"><b>具身仿真与端侧部署：</b>Isaac Lab（机器人仿真训练栈）API 与示例校正、GUI / 具身 Agent 回归环境修复；Qwen 系列微调（LlamaFactory / ms-swift / axolotl / unsloth 上游修复）、量化（auto-round / neural-compressor）、OpenVINO CPU 推理与 CUDA / WSL2 环境构建。</div>
+
+<div class="sec-title">开 源 贡 献（第三方上游 · 已合并）</div>
+<ul class="pr-list">
+  <li><span class="pr-tag">pipecat</span>Whisper（MLX）重复分段按压缩比过滤，抑制语音识别幻觉 · <a href="https://github.com/pipecat-ai/pipecat/pull/6575">#6575</a>；flows 中 handler 返回 awaitable 时正确 await · <a href="https://github.com/pipecat-ai/pipecat/pull/6621">#6621</a></li>
+  <li><span class="pr-tag">pipecat</span>livekit 模块在未装 extra 时仍可导入，守住可选依赖边界 · <a href="https://github.com/pipecat-ai/pipecat/pull/6609">#6609</a>；上下文摘要预算改读 <code>SUMMARY_TOKEN_BUFFER</code> · <a href="https://github.com/pipecat-ai/pipecat/pull/6690">#6690</a></li>
+  <li><span class="pr-tag">pipecat</span>语音评测工件文本模式显式声明编码，中文 / 跨平台产物可读 · <a href="https://github.com/pipecat-ai/pipecat/pull/6759">#6759</a></li>
+  <li><span class="pr-tag">agent-framework</span>导出运行时实际提供的六个 orchestration 名，声明与实现对齐 · <a href="https://github.com/microsoft/agent-framework/pull/10170">#10170</a></li>
+  <li><span class="pr-tag">agent-framework</span>清理可观测性内未使用的 <code>OTEL_METRICS</code> 哨兵，避免埋点误判 · <a href="https://github.com/microsoft/agent-framework/pull/10239">#10239</a></li>
+  <li><span class="pr-tag">IsaacLab</span>校正跨模块 API 文档与示例（仿真环境调用契约） · <a href="https://github.com/isaac-sim/IsaacLab/pull/8924">#8924</a></li>
+  <li><span class="pr-tag">FoldMobileGym</span>GUI / 具身 Agent 回归脚本先建 artifacts 父目录 <a href="https://github.com/NaiboWang/FoldMobileGym/pull/1">#1</a>；<span class="pr-tag">openvino</span>修复 tensor 读取测试资源泄漏 <a href="https://github.com/openvinotoolkit/openvino/pull/36859">#36859</a></li>
+</ul>
+
+<div class="sec-title">项 目 与 实 习 经 历</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">实时语音 Agent 本地链路与上游改造</div><div class="entry-date">2026.09 – 至今</div></div>
+  <div class="entry-role">独立开发 / 上游贡献者</div>
+  <div class="entry-text">用 pipecat 搭本地 ASR → LLM → TTS 实时管道（WebRTC 传输、VAD、打断与回合管理），逐项定位链路缺陷并回灌上游：语音分段幻觉过滤、可选依赖可导入性、事件流 await 语义、配置与产物编码健壮性，15 条 PR 已合并。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">智医语伴机器人 · 英特尔 AI PC 语音助手</div><div class="entry-date">2023.09 – 2024.06</div></div>
+  <div class="entry-role">队员 / 人工智能应用开发（Intel 人工智能创新应用大赛 · 创新创业专项赛入围）</div>
+  <div class="entry-text">面向基层诊疗的语音交互机器人：负责语音数据隐私保护机制（通信加密、敏感内容识别、日志合规审计）；参与语音识别优化与交互流程设计，提升嘈杂场景识别准确率与对话完成率。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">绿盟科技集团 · 上海分公司</div><div class="entry-date">2025.07 – 2026.07</div></div>
+  <div class="entry-role">实习安全工程师（AI 方向）</div>
+  <div class="entry-text">「安全运营 – AI 赋能运营专项组」成员：文档知识库 BOS-NI 与检索型问答落地，把大模型接入告警分析与知识检索流程；同时完成安全设备交付与等保加固。</div>
+</div>
+
+<div class="sec-title">技 能 与 证 书</div>
+<div class="skill"><b>语言 / 框架：</b>Python（主）、PyTorch、TypeScript、FastAPI、React / Taro、Docker</div>
+<div class="skill"><b>语音 / 多模态：</b>pipecat + LiveKit / WebRTC 流式管道、Whisper 系 ASR 与后处理、VAD 与打断、TTS 链路、Qwen 系列微调与本地部署</div>
+<div class="skill"><b>端侧 / 推理：</b>OpenVINO、模型量化（auto-round / neural-compressor）、模型蒸馏、vLLM / llama.cpp 本地推理、CUDA / WSL2 排障</div>
+<div class="skill"><b>证　书：</b>Intel AI 系列培训、CET-4 / CET-6、计算机一级、C2 驾照；中美青年创客大赛特等奖</div>
+
+<div class="footer">最后更新：2026-12-09　|　数据口径：GitHub 已合并 PR（第三方上游 101 条 / 43 仓），随上游记录更新</div>
+
+</body>
+</html>

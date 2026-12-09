@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>个人简历 · AI Infra / 大模型训推基础设施 - 钱佳宏</title>
+<link rel="stylesheet" href="../assets/resume.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-left">
+    <h1>个人简历</h1>
+    <div class="target">求职方向：<span>AI Infra / 大模型训练推理基础设施</span> · 量化压缩 · 算子数值 · 推理服务</div>
+    <table class="info-table">
+      <tr><td class="label">姓　名：</td><td class="val">钱佳宏</td><td class="label">学　历：</td><td class="val">本科</td></tr>
+      <tr><td class="label">电　话：</td><td class="val">19921057118</td><td class="label">邮　箱：</td><td class="val">aqfxz_zh@qq.com</td></tr>
+      <tr><td class="label">现居地：</td><td class="val">上海市</td><td class="label">到岗：</td><td class="val">随时</td></tr>
+    </table>
+    <table class="links-table">
+      <tr><td class="link-label">GitHub：</td><td class="link-val"><a href="https://github.com/lxcxjxhx">github.com/lxcxjxhx</a></td><td class="link-label">博　客：</td><td class="link-val"><a href="https://security-hyacinth.blog.csdn.net">security-hyacinth.blog.csdn.net</a></td></tr>
+      <tr><td class="link-label">本仓库：</td><td class="link-val"><a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume">HOS-Qian-jia-hong-resume</a></td><td class="link-label">LinkedIn：</td><td class="link-val"><a href="https://www.linkedin.com/in/%E4%BD%B3%E5%AE%8F-%E9%92%B1-816875352/">linkedin.com/in/佳宏-钱</a></td></tr>
+    </table>
+  </div>
+  <div class="photo"><img src="../assets/photo.jpg" alt="证件照"></div>
+</div>
+
+<hr class="divider">
+
+<div class="sec-title">个 人 定 位</div>
+<p class="intro">面向训练与推理基础设施的上游贡献者：vLLM 量化栈（llm-compressor 11、compressed-tensors 1、neural-compressor 5、auto-round 1）、参数高效微调（peft 3）、分布式训练（torchtitan 3）、GPU 算子数值（TransformerEngine 2）、CPU 算子与推理运行时（oneDNN 2、OpenVINO 1），训练框架侧在 LlamaFactory / ms-swift / axolotl / unsloth 有合并修复。539 条已合并 PR，101 条进入 43 个第三方上游仓；《vLLM 生产级 LLM 推理引擎实战》70 篇作者。</p>
+
+<div class="sec-title">方 向 匹 配 亮 点</div>
+<div class="skill"><b>量化与压缩：</b>llm-compressor recipe 流水线（GPTQ / AWQ / SmoothQuant / AutoRound）、GLM MoE 路由打分函数按 <code>model_type</code> 推断、量化配置与精度回归；compressed-tensors 配置跨平台读写；蒸馏与端侧压缩落地。</div>
+<div class="skill"><b>算子与数值正确性：</b>fused <code>cross_entropy</code> 在整块 <code>-inf</code> 时保持分母有限（避免 NaN 污染 loss）；LoRA merge 的 dtype 一致性——这类缺陷只在数值边界暴露，靠断言与最小复现定位。</div>
+<div class="skill"><b>训练与推理服务：</b>torchtitan 训练脚本静态检查基线、LlamaFactory / ms-swift / axolotl / unsloth 训练链路修复；vLLM 生产部署（调度、显存与并发调优、OpenAI 兼容网关）、OpenVINO CPU 推理、llama.cpp 本地量化、CUDA / WSL2 / uv 环境排障。</div>
+
+<div class="sec-title">开 源 贡 献（第三方上游 · 已合并）</div>
+<ul class="pr-list">
+  <li><span class="pr-tag">TransformerEngine</span>cross_entropy 在整块全为 <code>-inf</code> 时保持分母有限，杜绝 loss 变 NaN · <a href="https://github.com/NVIDIA/TransformerEngine/pull/3891">#3891</a></li>
+  <li><span class="pr-tag">llm-compressor</span>GLM MoE 的 router score function 改为按 <code>model_type</code> 推断，量化配置不再错配 · <a href="https://github.com/vllm-project/llm-compressor/pull/3557">#3557</a></li>
+  <li><span class="pr-tag">llm-compressor</span>recipe 文件按 UTF-8 读写（跨平台可复现） · <a href="https://github.com/vllm-project/llm-compressor/pull/3572">#3572</a>；从 <code>__all__</code> 移除失效 apply 入口 · <a href="https://github.com/vllm-project/llm-compressor/pull/3486">#3486</a></li>
+  <li><span class="pr-tag">peft</span>删除 LoRA <code>get_delta_weight</code> 死代码，修正 merge 时 dtype 不一致 · <a href="https://github.com/huggingface/peft/pull/3396">#3396</a></li>
+  <li><span class="pr-tag">neural-compressor</span>auto-tune 相对损失改为对 <code>abs(baseline)</code> 计算，负基线不再误判收敛 · <a href="https://github.com/intel/neural-compressor/pull/2652">#2652</a></li>
+  <li><span class="pr-tag">oneDNN</span>移除 <code>decompress_reg</code> 过期 <code>@param</code>，反量化参数与实现对齐 · <a href="https://github.com/uxlfoundation/oneDNN/pull/6432">#6432</a>；<span class="pr-tag">compressed-tensors</span>config 统一 UTF-8 · <a href="https://github.com/vllm-project/compressed-tensors/pull/1038">#1038</a></li>
+  <li><span class="pr-tag">生态</span><span class="pr-tag">torchtitan</span>清理 F824 未使用 global <a href="https://github.com/pytorch/torchtitan/pull/5773">#5773</a>；<span class="pr-tag">openvino</span>修复 tensor 读取测试资源泄漏 <a href="https://github.com/openvinotoolkit/openvino/pull/36859">#36859</a>；<span class="pr-tag">dolphinscheduler</span>日期偏移改用日历运算 <a href="https://github.com/apache/dolphinscheduler/pull/18752">#18752</a></li>
+</ul>
+
+<div class="sec-title">项 目 与 实 习 经 历</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">HOS-Model-Optimizer · 量化 / 蒸馏与端侧部署工具链</div><div class="entry-date">2026.06 – 至今</div></div>
+  <div class="entry-role">独立研发</div>
+  <div class="entry-text">把「蒸馏 → 量化 → 端侧推理」串成可复跑流水线：teacher/student 蒸馏、量化感知与精度-延迟对照、ONNX / OpenVINO 导出与本地基准；定位到的库级缺陷（recipe 读写、量化基线、dtype 一致性）逐条回灌 llm-compressor / neural-compressor / compressed-tensors。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">《vLLM 生产级 LLM 推理引擎实战》专栏 · 70 篇</div><div class="entry-date">2026.01 – 至今</div></div>
+  <div class="entry-role">作者（CSDN）</div>
+  <div class="entry-text">系统整理 vLLM 生产部署与调优：PagedAttention 与 KV 缓存、批调度与并发压测、量化模型接入、OpenAI 兼容网关、显存与吞吐权衡，配套可复现实例。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">绿盟科技集团 · 上海分公司</div><div class="entry-date">2025.07 – 2026.07</div></div>
+  <div class="entry-role">实习安全工程师</div>
+  <div class="entry-text">安全设备交付与等保加固为主；同时参与「安全运营 – AI 赋能运营专项组」，把大模型接入告警分析与知识检索，具备企业环境部署、运维与跨团队交付经验。</div>
+</div>
+
+<div class="sec-title">技 能 与 证 书</div>
+<div class="skill"><b>语言 / 框架：</b>Python（主）、C / C++（上游阅读与修补）、PyTorch、CUDA 基础、FastAPI、Docker、GitHub Actions</div>
+<div class="skill"><b>训推栈：</b>vLLM、llama.cpp、llm-compressor、compressed-tensors、neural-compressor、auto-round、PEFT / LoRA、torchtitan、TransformerEngine、oneDNN、OpenVINO</div>
+<div class="skill"><b>工程能力：</b>量化与蒸馏、显存 / 吞吐调优、多机多卡训练排障、CUDA / WSL2 / uv 环境构建、CI 与 lint 基线维护</div>
+<div class="skill"><b>证　书：</b>CET-4 / CET-6、计算机一级、网络安全应急响应（中级）；阿里云专家博主、华为云专家博主、腾讯云创作之星</div>
+
+<div class="footer">最后更新：2026-12-09　|　数据口径：GitHub 已合并 PR（第三方上游 101 条 / 43 仓），随上游记录更新</div>
+
+</body>
+</html>

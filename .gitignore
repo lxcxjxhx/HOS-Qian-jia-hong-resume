@@ -1,0 +1,5 @@
+# 本地临时产物：PDF 打印用的 Edge/Chrome profile、中间截图
+.tmp/
+.playwright-mcp/
+.deepseek-harness/
+server.pid

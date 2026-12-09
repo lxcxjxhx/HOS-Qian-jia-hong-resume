@@ -106,6 +106,27 @@ continuously exploring the security frontier of the AI era through hands-on engi
 
 ---
 
+<!-- ════════ Resumes ════════ -->
+
+## 📄 Resume Center
+
+One factual baseline (merged PR records), four resumes with different narrative emphasis. Pick the direction that matches the JD.
+
+<div align="center">
+
+| Version | Emphasis | HTML | PDF |
+| --- | --- | --- | --- |
+| General (one page) | Security × AI overview | [resume.en.html](./resume.en.html) | — |
+| AI Security / Agent Security | Agent security, SAST+LLM cascade, vuln management | [agent-security](./directions/agent-security/resume.html) | [PDF](./directions/agent-security/resume.pdf) |
+| Embodied AI / Realtime Multimodal Agents | Speech pipeline, multi-agent orchestration, Isaac Lab | [embodied-ai](./directions/embodied-ai/resume.html) | [PDF](./directions/embodied-ai/resume.pdf) |
+| AI Infra | Quantization, operator numerics, vLLM serving | [ai-infra](./directions/ai-infra/resume.html) | [PDF](./directions/ai-infra/resume.pdf) |
+
+</div>
+
+<sub>Layout, maintenance flow and how to add a direction: [directions/README.md](./directions/README.md).</sub>
+
+---
+
 <!-- ════════ Open Source Contributions ════════ -->
 
 <div align="center">

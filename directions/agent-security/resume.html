@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>个人简历 · AI 安全 / 智能体安全 - 钱佳宏</title>
+<link rel="stylesheet" href="../assets/resume.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-left">
+    <h1>个人简历</h1>
+    <div class="target">求职方向：<span>AI 安全 / 智能体安全（Agent Security）</span> · 代码安全分析 · 大模型攻防</div>
+    <table class="info-table">
+      <tr><td class="label">姓　名：</td><td class="val">钱佳宏</td><td class="label">学　历：</td><td class="val">本科</td></tr>
+      <tr><td class="label">电　话：</td><td class="val">19921057118</td><td class="label">邮　箱：</td><td class="val">aqfxz_zh@qq.com</td></tr>
+      <tr><td class="label">现居地：</td><td class="val">上海市</td><td class="label">到岗：</td><td class="val">随时</td></tr>
+    </table>
+    <table class="links-table">
+      <tr><td class="link-label">GitHub：</td><td class="link-val"><a href="https://github.com/lxcxjxhx">github.com/lxcxjxhx</a></td><td class="link-label">博　客：</td><td class="link-val"><a href="https://security-hyacinth.blog.csdn.net">security-hyacinth.blog.csdn.net</a></td></tr>
+      <tr><td class="link-label">本仓库：</td><td class="link-val"><a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume">HOS-Qian-jia-hong-resume</a></td><td class="link-label">LinkedIn：</td><td class="link-val"><a href="https://www.linkedin.com/in/%E4%BD%B3%E5%AE%8F-%E9%92%B1-816875352/">linkedin.com/in/佳宏-钱</a></td></tr>
+    </table>
+  </div>
+  <div class="photo"><img src="../assets/photo.jpg" alt="证件照"></div>
+</div>
+
+<hr class="divider">
+
+<div class="sec-title">个 人 定 位</div>
+<p class="intro">信息安全 × AI 双域实践者。539 条已合并 Pull Request，其中 101 条进入 43 个第三方上游仓库，覆盖渗透测试 Agent（pentestagent、strix）、扫描器（trivy、zaproxy、bearer）、漏洞管理（DefectDojo）与 Agent 评测（SkillEvaluator、inspect_ai）；自研 AI 代码安全分析系统 HOS-LS 已提交绿盟工程交付工具平台，具备防火墙 / IDS / WAF / RSAS 一线交付与等保加固经验。</p>
+
+<div class="sec-title">方 向 匹 配 亮 点</div>
+<div class="skill"><b>AI 代码安全分析：</b>自研三级 SAST → AI 级联（规则命中 → 多 Agent 语义复核 → AST 证据固定），把「路径不精确」与「真实漏洞」拆成两套判定，抑制模型幻觉。</div>
+<div class="skill"><b>Agent / 工具链安全：</b>MCP 与 skill 沙箱隔离测试、工具参数校验、Docker 运行时收敛；对 Agent 质量门与评测宿主本身提交上游修复。</div>
+<div class="skill"><b>安全工程与漏洞研究：</b>防火墙 / IDS / IPS / WAF / RSAS 部署调优与等保加固；C / Go / Java / Python 缺陷定位（越界、资源泄漏、错误链断裂、校验缺失）。</div>
+
+<div class="sec-title">开 源 贡 献（第三方上游 · 已合并）</div>
+<ul class="pr-list">
+  <li><span class="pr-tag">pentestagent</span>DockerRuntime 的 tarfile 改上下文管理器，消除句柄泄漏 · <a href="https://github.com/GH05TCREW/pentestagent/pull/86">#86</a>；为 <code>timeout</code> / <code>max_retries</code> 补参数校验 · <a href="https://github.com/GH05TCREW/pentestagent/pull/82">#82</a></li>
+  <li><span class="pr-tag">strix</span>修正 skills 中指向不存在文件的参考链接，避免 Agent 按失效文档执行 · <a href="https://github.com/usestrix/strix/pull/1690">#1690</a></li>
+  <li><span class="pr-tag">trivy</span>APKINDEX 归档读取去掉不安全类型断言（坏包不再 panic） · <a href="https://github.com/aquasecurity/trivy/pull/11013">#11013</a>；<span class="pr-tag">bearer</span>错误用 <code>%w</code> 包装以保留错误链 · <a href="https://github.com/Bearer/bearer/pull/2007">#2007</a></li>
+  <li><span class="pr-tag">DefectDojo</span>issue 处理器异常后缺失 return、裸 except 收窄为具体异常 · <a href="https://github.com/DefectDojo/django-DefectDojo/pull/15391">#15391</a> <a href="https://github.com/DefectDojo/django-DefectDojo/pull/15430">#15430</a></li>
+  <li><span class="pr-tag">zaproxy</span>HashUtils 改用 try-with-resources 管理流 · <a href="https://github.com/zaproxy/zaproxy/pull/9411">#9411</a>；<span class="pr-tag">checksec</span>补 <code>unprivileged_bpf_disabled=2</code> 取值分支 · <a href="https://github.com/slimm609/checksec/pull/349">#349</a></li>
+  <li><span class="pr-tag">SkillEvaluator</span>CLI 与库门禁共用同一 quality 默认值，消除判定漂移 · <a href="https://github.com/NVIDIA/SkillEvaluator/pull/447">#447</a></li>
+  <li><span class="pr-tag">inspect_ai</span>评测结束后宿主 Rich progress 上下文仍可用（评测器不污染调用方） · <a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/6409">#6409</a></li>
+</ul>
+
+<div class="sec-title">项 目 与 实 习 经 历</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">HOS-LS · AI 驱动的代码安全分析与攻击链推理系统</div><div class="entry-date">2026.07 – 至今</div></div>
+  <div class="entry-role">负责人 / 独立研发（内部 PR 61 条，已提交绿盟工程交付工具平台）</div>
+  <div class="entry-text">静态规则先筛、多 Agent 语义分析与可利用性验证后判、AST 与数据流证据固定结论；内置 NVD / CWE 数据 ETL 与缺库降级路径，输出结构化 JSON 与评测分数卡，支持文件级并发与缓存命中统计。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">绿盟科技集团 · 上海分公司</div><div class="entry-date">2025.07 – 2026.07</div></div>
+  <div class="entry-role">实习安全工程师</div>
+  <div class="entry-text">负责防火墙、IDS/IPS、WAF、RSAS 的部署与策略调优，参与金融、制造客户的等保合规与安全加固；加入「安全运营 – AI 赋能运营专项组」，贡献文档知识库 BOS-NI，推动大模型在告警分析与知识检索场景落地。</div>
+</div>
+<div class="entry">
+  <div class="entry-top"><div class="entry-name">安全风信子 · AI + 信息安全攻防与实训平台</div><div class="entry-date">2024.09 – 2025.06</div></div>
+  <div class="entry-role">负责人 &amp; 软件开发（六人团队）</div>
+  <div class="entry-text">主导渗透测试辅助模块、终端威胁检测、指令行为分析、攻击日志归类与可视化响应；结合 Qwen 与知识图谱构建 AI 安全对抗引擎。获中美青年创客大赛分赛道国奖、软著，专利在申。</div>
+</div>
+
+<div class="sec-title">技 能 与 证 书</div>
+<div class="skill"><b>语言 / 框架：</b>Python（主）、Go / Java / TypeScript（上游阅读与修补）、PyTorch、FastAPI、Docker、GitHub Actions</div>
+<div class="skill"><b>安全栈：</b>Nmap / Burp Suite / IDA / radare2 / Frida / Semgrep 规则、WAF 策略与绕过分析、等保合规实施</div>
+<div class="skill"><b>AI 栈：</b>LLM Agent、MCP、RAG、提示词工程、vLLM 部署、模型量化与蒸馏基础</div>
+<div class="skill"><b>证　书：</b>网络安全应急响应（中级）、CET-4 / CET-6、计算机一级；阿里云专家博主、华为云专家博主、腾讯云创作之星</div>
+
+<div class="footer">最后更新：2026-12-09　|　数据口径：GitHub 已合并 PR（自建项目 + 第三方上游），随上游记录更新</div>
+
+</body>
+</html>
