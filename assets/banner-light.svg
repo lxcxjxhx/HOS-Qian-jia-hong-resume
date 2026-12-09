@@ -42,7 +42,7 @@
   <!-- 右侧：实时数字 -->
   <g font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif">
     <text x="742" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="3" fill="#94a3b8">MERGED PULL REQUESTS</text>
-    <text x="738" y="152" font-size="52" font-weight="800" fill="#0f172a">542</text>
+    <text x="738" y="152" font-size="52" font-weight="800" fill="#0f172a">537</text>
     <text x="738" y="176" font-size="13" fill="#64748b">合计 · 其中上游 104 条 / 46 个仓库</text>
 
     <line x1="738" y1="200" x2="1132" y2="200" stroke="#0f172a" stroke-opacity="0.05"/>
