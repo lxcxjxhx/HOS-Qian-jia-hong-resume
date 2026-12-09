@@ -40,7 +40,7 @@
 
 | 已合并 PR | 触达仓库 | 年度 GitHub 贡献 | PyPI 发布包 |
 | :---: | :---: | :---: | :---: |
-| **539** | **59** | **3900** | **7** |
+| **534** | **56** | **3913** | **7** |
 
 <sub>PR 数字取自 GitHub 搜索（`author:lxcxjxhx is:pr is:merged`），每次自动更新；逐条记录见 [PR/README.md](./PR/README.md)。</sub>
 
@@ -75,7 +75,7 @@
 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 3 | 训练脚本静态检查基线、未使用全局声明 |
 
 <p align="center">
-  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-539_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
+  <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_全部_PR_记录-534_merged-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records" /></a>
 </p>
 
 <sub>另有 trivy、zaproxy、bearer、DefectDojo、checksec、NVIDIA TransformerEngine、oneDNN、OpenVINO、Isaac Lab、LlamaFactory、ms-swift 等上游合并记录，均为可点开的 PR 链接。</sub>
@@ -143,7 +143,7 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 - 🥇 **竞赛** — 中美青年创客大赛**特等奖**、Intel AI 竞赛、多项国家级 / 省级创新大赛
 - 📜 **认证** — 阿里云专家博主 · 华为云专家博主 · 腾讯云创作之星 · Intel AI 系列 · 携程技术系列 · CET-4 / CET-6 · 网络安全应急响应（中级）
 - ✍️ **分享** — CSDN 1,467 篇原创、12+ 系统化专栏，记录 AI × Security 的实战与踩坑
-- 🔓 **开源** — PyPI 7 个包 · 年度 3900 次 GitHub 贡献 · Hugging Face 微调模型
+- 🔓 **开源** — PyPI 7 个包 · 年度 3913 次 GitHub 贡献 · Hugging Face 微调模型
 
 **在做的方向**
 
@@ -175,6 +175,6 @@ CSDN **Security Hyacinth** — AI 与信息安全的交界处，写可复现的�
 ---
 
 <p align="center">
-  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 16:51 UTC</sub><br/>
+  <sub>README 由 GitHub Actions 自动生成，英文版自动同步 · 最后更新 2026-12-09 08:54 UTC</sub><br/>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views" />
 </p>
