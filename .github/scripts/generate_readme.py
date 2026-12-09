@@ -8,6 +8,8 @@ import requests
 import base64
 from datetime import datetime
 import os
+import re
+import time
 
 # 配置
 GITHUB_TOKEN = os.environ.get('GITHUB_TOKEN')
@@ -147,26 +149,39 @@ def get_contributed_repo_count():
     return len(repos)
 
 
-def get_upstream_counts(limit_pages=10):
-    """(非本人仓库的合并 PR 数, 这些仓库的个数)。
+def _merged_search_page(page, retries=3):
+    """单页搜索，带重试；失败返回 None（GitHub 偶发 SSL EOF / secondary rate limit）。"""
+    url = (
+        f'https://api.github.com/search/issues?q=author:{GITHUB_USERNAME}+is:pr+is:merged'
+        f'&per_page=100&page={page}'
+    )
+    for attempt in range(retries):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=30)
+            if r.status_code == 200:
+                return r.json()
+            print(f'  search page {page}: HTTP {r.status_code}')
+        except requests.RequestException as e:
+            print(f'  search page {page}: {type(e).__name__}')
+        time.sleep(2 * (attempt + 1))
+    return None
 
-    与 get_pr_count 同源同口径，只是把作者本人的仓库排除掉——
+
+def get_upstream_counts(limit_pages=10):
+    """(非本人仓库的合并 PR 数, 这些仓库的个数)；取不到返回 (None, None)。
+
+    与 get_pr_count 同源同口径，只排除作者本人的仓库——
     README 上写"上游"就必须真是别人的仓库。
     """
     if not GITHUB_TOKEN:
-        return 0, 0
+        return None, None
 
     counts = {}
-    page = 1
-    while page <= limit_pages:
-        r = requests.get(
-            f'https://api.github.com/search/issues?q=author:{GITHUB_USERNAME}+is:pr+is:merged'
-            f'&per_page=100&page={page}',
-            headers=HEADERS
-        )
-        if r.status_code != 200:
-            break
-        items = r.json().get('items', [])
+    for page in range(1, limit_pages + 1):
+        data = _merged_search_page(page)
+        if data is None:
+            return (None, None) if page == 1 else (sum(counts.values()), len(counts))
+        items = data.get('items', [])
         if not items:
             break
         for it in items:
@@ -177,8 +192,17 @@ def get_upstream_counts(limit_pages=10):
                     counts[repo] = counts.get(repo, 0) + 1
         if len(items) < 100:
             break
-        page += 1
     return sum(counts.values()), len(counts)
+
+
+def _previous_upstream_counts():
+    """接口失败时沿用上一次 README 里的数字，宁可旧也不写 0。"""
+    try:
+        text = open('README.md', encoding='utf-8').read()
+    except OSError:
+        return None, None
+    m = re.search(r'其中上游 (\d+) 条 / (\d+) 个仓库', text)
+    return (int(m.group(1)), int(m.group(2))) if m else (None, None)
 
 
 def generate_readme():
@@ -187,6 +211,11 @@ def generate_readme():
     pypi_stats = get_pypi_stats()
     pr_count = get_pr_count()
     upstream_prs, upstream_repos = get_upstream_counts()
+    if upstream_prs is None:
+        upstream_prs, upstream_repos = _previous_upstream_counts()
+        print('  upstream counts unavailable, reusing previous README values')
+    upstream_prs = upstream_prs or 0
+    upstream_repos = upstream_repos or 0
     repo_count = get_contributed_repo_count()
     
     current_date = datetime.now().strftime('%B %Y')
