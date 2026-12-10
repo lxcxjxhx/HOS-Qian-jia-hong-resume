@@ -180,7 +180,8 @@ def get_upstream_counts(limit_pages=10):
     for page in range(1, limit_pages + 1):
         data = _merged_search_page(page)
         if data is None:
-            return (None, None) if page == 1 else (sum(counts.values()), len(counts))
+            # 任何一页失败就整体作废：宁可沿用上一次的数字，也不写半截统计
+            return None, None
         items = data.get('items', [])
         if not items:
             break
