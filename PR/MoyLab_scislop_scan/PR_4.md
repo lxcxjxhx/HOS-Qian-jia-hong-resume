@@ -98,4 +98,4 @@ YEAR_MISMATCH=0 UNVERIFIED=0 RETRACTED=0 NON_PAPER=0 LOOKUP_FAILED=0
 - **Diff**: https://github.com/MoyLab/scislop-scan/pull/4.diff
 
 ---
-*Auto-generated at 2026-12-10 01:12:30 UTC*
+*Auto-generated at 2026-12-10 12:50:31 UTC*
