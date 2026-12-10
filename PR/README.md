@@ -5,17 +5,21 @@ Merged Pull Requests across open source projects.
 ## Summary
 
 - **Total Merged PRs**: 100
-- **Projects**: 21
+- **Projects**: 22
 
 ## PR List
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#4](https://github.com/MoyLab/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#2](https://github.com/MoyLab/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
 | [NVIDIA/NeMo-Relay](https://github.com/NVIDIA/NeMo-Relay) | [#1763](https://github.com/NVIDIA/NeMo-Relay/pull/1763) | docs: point the diagnostics example at an existing reference page | 2026-11-18 |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | [#447](https://github.com/NVIDIA/SkillEvaluator/pull/447) | fix(quality): share quality default across CLI and library gates | 2026-11-13 |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | [#448](https://github.com/NVIDIA/SkillEvaluator/pull/448) | docs: point the plugin inventory reference at the module that exists | 2026-11-11 |
 | [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine) | [#3891](https://github.com/NVIDIA/TransformerEngine/pull/3891) | fix(cross_entropy): keep the denominator finite when a block is entirely `-inf` | 2026-11-23 |
 | [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine) | [#3877](https://github.com/NVIDIA/TransformerEngine/pull/3877) | [Docs] Fix the parameter name in two moe_sort_chunks_by_index docstrings | 2026-11-17 |
+| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 2026-12-09 |
 | [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 2026-11-28 |
 | [ZHangZHengEric/Sage](https://github.com/ZHangZHengEric/Sage) | [#333](https://github.com/ZHangZHengEric/Sage/pull/333) | docs(i18n): drop the anchor that no longer has a heading | 2026-11-11 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [#11550](https://github.com/agno-agi/agno/pull/11550) | chore: correct two docstrings that promise a returned tuple | 2026-11-16 |
@@ -77,7 +81,6 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#199](https://github.com/lxcxjxhx/HOS-ARES/pull/199) | B190 没失败却判不可交付；子进程按 GBK 解会崩 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#198](https://github.com/lxcxjxhx/HOS-ARES/pull/198) | B189 报告里的复现命令是操作员的绝对路径 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#197](https://github.com/lxcxjxhx/HOS-ARES/pull/197) | B188 抬顶棚就能跑写类，审批门是假的 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#196](https://github.com/lxcxjxhx/HOS-ARES/pull/196) | B187 闸门自己给自己发通行证：deny/顶棚/时间窗全是摆设 | 2026-11-09 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -97,9 +100,6 @@ Merged Pull Requests across open source projects.
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10201](https://github.com/microsoft/agent-framework/pull/10201) | Python: declare the two integration exports the runtime already serves | 2026-11-11 |
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | [#10236](https://github.com/microsoft/agent-framework/pull/10236) | CI: Drop the path filter that matches no directory | 2026-11-10 |
 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 2026-12-08 |
-| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#5](https://github.com/morningD/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
-| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#4](https://github.com/morningD/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
-| [morningD/scislop-scan](https://github.com/morningD/scislop-scan) | [#2](https://github.com/morningD/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6759](https://github.com/pipecat-ai/pipecat/pull/6759) | fix(evals): state the encoding on the remaining text-mode opens | 2026-11-24 |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | [#6690](https://github.com/pipecat-ai/pipecat/pull/6690) | fix(context): read SUMMARY_TOKEN_BUFFER instead of repeating 0.8 | 2026-11-10 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-09 10:13:47 UTC
+Last updated: 2026-12-10 01:12:30 UTC
 
 ---
 
