@@ -10,10 +10,10 @@
   <a href="#s-now"><kbd>现在</kbd></a>
   <a href="#s-tracks"><kbd>三个方向</kbd></a>
   <a href="#s-proof"><kbd>代表性修复</kbd></a>
+  <a href="#s-recent"><kbd>最近合并</kbd></a>
   <a href="#s-resume"><kbd>简历</kbd></a>
   <a href="#s-projects"><kbd>项目</kbd></a>
   <a href="#s-stack"><kbd>技术栈</kbd></a>
-  <a href="#s-writing"><kbd>写作</kbd></a>
   <a href="#s-contact"><kbd>联系</kbd></a>
   &nbsp;│&nbsp;
   <a href="README.en.md">English</a>
@@ -25,73 +25,57 @@
 
 **钱佳宏 / Qian Jiahong** · 上海 · 本科 · 随时到岗
 
-信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每一条都带可点开的 PR 链接，能不能改、改到了哪一层，点进去就能核对。
+信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
+
+> **543** 条已合并 PR · 其中上游 **105** 条 / **47** 个仓库 · 数字由 Actions 每日从 GitHub API 重算
 
 <a id="s-tracks"></a>
 
 ## 🧩 三个方向
 
-同一套能力，按三条投递线拆开写。每份都是**一页纸**，事实口径一致、叙事不同。
+同一套能力拆成三条投递线，每份都是**一页纸**：事实口径一致，叙事重心不同。
 
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <h3>🛡️ Agent Security</h3>
-      <sub>Agent 运行时 · 工具边界 · 代码安全</sub>
-      <p align="left">
-        MCP / skill 沙箱隔离与参数校验<br>
-        渗透测试 Agent 与扫描器上游修复<br>
-        SAST → 多 Agent 语义复核 → AST 证据固定<br>
-        等保 / 防火墙 / WAF 交付经验
-      </p>
-      <p><a href="./directions/agent-security/resume.pdf"><img src="https://img.shields.io/badge/简历-PDF-38bdf8?style=flat-square" alt="PDF"></a>
-      <a href="./directions/agent-security/resume.html"><img src="https://img.shields.io/badge/源码-HTML-64748b?style=flat-square" alt="HTML"></a></p>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>🤖 Embodied AI</h3>
-      <sub>实时语音 · 多模态 · 端侧部署</sub>
-      <p align="left">
-        pipecat 实时语音管道（ASR→LLM→TTS）<br>
-        Whisper 分段幻觉、await 语义类修复<br>
-        多 Agent 编排导出与可观测性<br>
-        Isaac Lab / GUI Agent 评测环境
-      </p>
-      <p><a href="./directions/embodied-ai/resume.pdf"><img src="https://img.shields.io/badge/简历-PDF-a78bfa?style=flat-square" alt="PDF"></a>
-      <a href="./directions/embodied-ai/resume.html"><img src="https://img.shields.io/badge/源码-HTML-64748b?style=flat-square" alt="HTML"></a></p>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>⚙️ AI Infra</h3>
-      <sub>量化压缩 · 算子数值 · 推理服务</sub>
-      <p align="left">
-        llm-compressor recipe 与 MoE 路由<br>
-        融合算子数值边界（-inf → NaN 链路）<br>
-        LoRA merge dtype、量化基线修正<br>
-        vLLM 生产部署与显存 / 吞吐调优
-      </p>
-      <p><a href="./directions/ai-infra/resume.pdf"><img src="https://img.shields.io/badge/简历-PDF-34d399?style=flat-square" alt="PDF"></a>
-      <a href="./directions/ai-infra/resume.html"><img src="https://img.shields.io/badge/源码-HTML-64748b?style=flat-square" alt="HTML"></a></p>
-    </td>
-  </tr>
-</table>
+| 方向 | 一句话定位 | 主打证据 | 简历 |
+| --- | --- | --- | :---: |
+| 🛡️ **Agent Security** | 会写扫描器、也懂 Agent 运行时边界的安全工程师 | pentestagent · strix · trivy · zaproxy · bearer · DefectDojo · SkillEvaluator | [PDF](./directions/agent-security/resume.pdf) |
+| 🤖 **Embodied AI** | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat ×15 · agent-framework ×8 · Isaac Lab · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
+| ⚙️ **AI Infra** | 在量化 / 算子 / 推理服务交界处定位缺陷的人 | llm-compressor ×11 · TransformerEngine · peft · neural-compressor · oneDNN | [PDF](./directions/ai-infra/resume.pdf) |
 
 <a id="s-proof"></a>
 
 ## 🎯 三条能说清细节的修复
 
-挑三条不靠"参与 / 负责"就能判断含金量的：问题在哪、怎么定位、改完影响什么。
+不靠「参与 / 负责」判断含金量：问题在哪、怎么定位、改完影响什么。
 
-> **`pipecat-ai/pipecat` #6575** — MLX Whisper 流式解码会把同一段语音重复吐出来。按压缩比过滤候选分段，把语音幻觉从"偶发"变成"可判定"；同框架另有 await 语义、可选依赖边界等 14 条修复。
+> **`pipecat-ai/pipecat` #6575** — MLX Whisper 流式解码会把同一段语音重复吐出来。按压缩比过滤候选分段，把语音幻觉从「偶发」变成「可判定」；同框架另有 await 语义、可选依赖边界等 14 条修复。
 
 > **`NVIDIA/TransformerEngine` #3891** — 融合 `cross_entropy` 在整块输入为 `-inf` 时，分母算出 0，loss 直接变 NaN 并污染后续训练。改为保持分母有限值，使极端 batch 不再炸训练。
 
 > **`vllm-project/llm-compressor` #3557** — GLM 系 MoE 的 router score function 写死，换 `model_type` 后量化配置错配。改为按模型类型推断打分函数，配方不再需要人工兜底。
 
 <p align="center">
-  <img src="./assets/pr-activity.svg" alt="上游仓库合并 PR 分布" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-activity.svg">
+    <img src="./assets/pr-activity-light.svg" alt="上游仓库合并 PR 分布" width="100%">
+  </picture>
 </p>
 
+<a id="s-recent"></a>
+
+## 🕒 最近合并
+
+自动取最近 6 条上游合并记录，也就是这周真实在改的东西。
+
+| 仓库 | PR | 标题 | 合并日期 |
+| --- | :---: | --- | :---: |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
+| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 2026-12-09 |
+| [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 2026-12-08 |
+| [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 2026-12-02 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 2026-12-01 |
+| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 2026-11-28 |
+
 <p align="center">
-  <sub>538 条已合并 PR · 其中上游 105 条 / 47 个仓库 · 数字由 Actions 每日从 GitHub API 重算</sub><br>
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_逐条_PR_记录-全部可点开-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>
 </p>
 
@@ -101,7 +85,7 @@
 
 | 版本 | 叙事重心 | 文件 |
 | --- | --- | :---: |
-| 通用版（中文 / English） | 安全 × AI 全景 | [HTML](./resume.html) · [PDF](./简历%20钱佳宏.pdf) · [EN PDF](./Resume%20Qian%20Jiahong.pdf) |
+| 通用版 | 安全 × AI 全景 | [HTML](./resume.html) · [中文 PDF](./简历%20钱佳宏.pdf) · [EN PDF](./Resume%20Qian%20Jiahong.pdf) |
 | Agent Security | Agent 运行时边界、SAST+LLM 级联、漏洞管理 | [HTML](./directions/agent-security/resume.html) · [PDF](./directions/agent-security/resume.pdf) |
 | Embodied AI | 实时语音链路、多 Agent 编排、Isaac Lab | [HTML](./directions/embodied-ai/resume.html) · [PDF](./directions/embodied-ai/resume.pdf) |
 | AI Infra | 量化压缩、算子数值、vLLM 训推 | [HTML](./directions/ai-infra/resume.html) · [PDF](./directions/ai-infra/resume.pdf) |
@@ -141,17 +125,11 @@
   <img src="https://img.shields.io/badge/Semgrep-1B4D3E?style=flat-square">
 </p>
 
-<a id="s-writing"></a>
-
-## ✍️ 写作
-
-CSDN **[Security Hyacinth](https://security-hyacinth.blog.csdn.net/)** — AI 与信息安全的交界处，写可复现的东西。**1,467 篇原创 · 12+ 系统化专栏**，覆盖 CTF 国赛题解、vLLM 生产部署、MCP 工程与 LLM 系统设计。
-
 <a id="s-contact"></a>
 
 ## 📬 联系
 
-**上海** · [+86 199 2105 7118](tel:+8619921057118) · [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com)
+**上海** · [+86 199 2105 7118](tel:+8619921057118) · [aqfxz_zh@qq.com](mailto:aqfxz_zh@qq.com) · CSDN **[Security Hyacinth](https://security-hyacinth.blog.csdn.net/)** 1,467 篇原创 · 12+ 系统化专栏
 
 <p align="center">
   <a href="https://github.com/lxcxjxhx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -164,6 +142,6 @@ CSDN **[Security Hyacinth](https://security-hyacinth.blog.csdn.net/)** — AI �
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-10 12:51 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-11 13:21 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>

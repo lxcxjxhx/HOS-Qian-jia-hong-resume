@@ -17,7 +17,13 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_readme import GITHUB_USERNAME, get_pr_count, get_upstream_counts  # noqa: E402
+from generate_readme import (  # noqa: E402
+    GITHUB_TOKEN,
+    GITHUB_USERNAME,
+    HEADERS,
+    get_pr_count,
+    get_upstream,
+)
 
 ASSETS = Path(__file__).resolve().parents[2] / "assets"
 FONT = "'Noto Sans SC','PingFang SC','Microsoft YaHei',Helvetica,Arial,sans-serif"
@@ -37,8 +43,8 @@ PALETTE = {
     "light": dict(
         bg=("#ffffff", "#f1f5f9", "#e2e8f0"),
         fg="#0f172a",
-        muted="#64748b",
-        faint="#94a3b8",
+        muted="#475569",
+        faint="#64748b",
         track="#0f172a",
         track_op="0.05",
         dot="#0f172a",
@@ -47,18 +53,16 @@ PALETTE = {
 }
 
 
-def _per_repo(limit_pages=10):
-    """分布图数据：上游仓库 -> 合并 PR 数。"""
+def _per_repo():
+    """上游仓库 -> 合并 PR 数（复用 generate_readme 的分页与重试逻辑）。"""
     import requests as _rq
 
-    from generate_readme import HEADERS, GITHUB_USERNAME as _u
-
     counts = {}
-    for page in range(1, limit_pages + 1):
+    for page in range(1, 11):
         r = _rq.get(
             "https://api.github.com/search/issues",
             headers=HEADERS,
-            params={"q": f"author:{_u} is:pr is:merged", "per_page": 100, "page": page},
+            params={"q": f"author:{GITHUB_USERNAME} is:pr is:merged", "per_page": 100, "page": page},
             timeout=30,
         )
         if r.status_code != 200:
@@ -70,7 +74,7 @@ def _per_repo(limit_pages=10):
             parts = it.get("repository_url", "").split("/")
             if len(parts) >= 2:
                 repo = f"{parts[-2]}/{parts[-1]}"
-                if not repo.startswith(f"{_u}/"):
+                if not repo.startswith(f"{GITHUB_USERNAME}/"):
                     counts[repo] = counts.get(repo, 0) + 1
         if len(items) < 100:
             break
@@ -189,7 +193,7 @@ def pr_chart(rows, theme="dark"):
 
 def main():
     total = get_pr_count()
-    upstream_prs, upstream_repos = get_upstream_counts()
+    upstream_prs, upstream_repos, _ = get_upstream()
     upstream = _per_repo()
     posts = 1467  # CSDN 原创数，随专栏统计人工/脚本更新
 
@@ -211,8 +215,9 @@ def main():
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "banner.svg").write_text(banner("dark", stats), encoding="utf-8")
     (ASSETS / "banner-light.svg").write_text(banner("light", stats), encoding="utf-8")
-    (ASSETS / "pr-activity.svg").write_text(pr_chart(rows), encoding="utf-8")
-    print(f"assets: banner/banner-light/pr-activity · merged={total} upstream={upstream_prs}/{upstream_repos}")
+    (ASSETS / "pr-activity.svg").write_text(pr_chart(rows, "dark"), encoding="utf-8")
+    (ASSETS / "pr-activity-light.svg").write_text(pr_chart(rows, "light"), encoding="utf-8")
+    print(f"assets: banner/banner-light/pr-activity(+light) · merged={total} upstream={upstream_prs}/{upstream_repos}")
     print("rows:", rows)
 
 
