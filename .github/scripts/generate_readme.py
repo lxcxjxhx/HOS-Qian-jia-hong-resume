@@ -257,7 +257,7 @@ def generate_readme():
             repo=it['repo'],
             num=it['number'],
             title=it['title'].replace('|', '\\|')[:88],
-            date=it['date'],
+            date=it['date'][5:],
         )
         for it in recent
     ]
@@ -303,7 +303,7 @@ def generate_readme():
 
 同一套能力拆成三条投递线，每份都是**一页纸**：事实口径一致，叙事重心不同。
 
-| 方向 | 一句话定位 | 主打证据 | 简历 |
+| 方向 | 一句话定位 | 主打证据 | PDF |
 | --- | --- | --- | :---: |
 | 🛡️ **Agent Security** | 会写扫描器、也懂 Agent 运行时边界的安全工程师 | pentestagent · strix · trivy · zaproxy · bearer · DefectDojo · SkillEvaluator | [PDF](./directions/agent-security/resume.pdf) |
 | 🤖 **Embodied AI** | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat ×15 · agent-framework ×8 · Isaac Lab · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
@@ -334,7 +334,7 @@ def generate_readme():
 
 自动取最近 6 条上游合并记录，也就是这周真实在改的东西。
 
-| 仓库 | PR | 标题 | 合并日期 |
+| 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
 {recent_md}
 
