@@ -49,11 +49,6 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: python .github/scripts/update_pr_workflow.py
 
-    - name: Generate banner and charts
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      run: python .github/scripts/generate_assets.py
-
     - name: Generate updated README
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

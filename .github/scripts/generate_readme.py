@@ -213,6 +213,44 @@ def get_upstream(limit_pages=10, keep_items=False):
     return sum(counts.values()), len(counts), kept
 
 
+def _get_upstream_full(limit_pages=10):
+    """一次分页拿到 (PR 数, 仓库数, 最近条目, {repo: 数})。
+
+    README 的正文数字和 SVG 上的数字都从这里取，避免两套统计对不上。
+    """
+    if not GITHUB_TOKEN:
+        return None, None, [], {}
+
+    counts = {}
+    kept = []
+    for page in range(1, limit_pages + 1):
+        data = _merged_search_page(page)
+        if data is None:
+            return None, None, [], {}
+        items = data.get('items', [])
+        if not items:
+            break
+        for it in items:
+            parts = it.get('repository_url', '').split('/')
+            if len(parts) < 2:
+                continue
+            repo = f'{parts[-2]}/{parts[-1]}'
+            if repo.startswith(f'{GITHUB_USERNAME}/'):
+                continue
+            counts[repo] = counts.get(repo, 0) + 1
+            kept.append({
+                'repo': repo,
+                'number': it.get('number'),
+                'title': (it.get('title') or '').strip(),
+                'date': (it.get('closed_at') or '')[:10],
+            })
+        if len(items) < 100:
+            break
+
+    kept.sort(key=lambda x: x['date'], reverse=True)
+    return sum(counts.values()), len(counts), kept, counts
+
+
 def get_upstream_counts(limit_pages=10):
     """兼容旧调用：只要 (PR 数, 仓库数)。"""
     prs, repos, _ = get_upstream(limit_pages)
@@ -234,7 +272,7 @@ def generate_readme():
     github_stats = get_github_stats()
     pypi_stats = get_pypi_stats()
     pr_count = get_pr_count()
-    upstream_prs, upstream_repos, recent = get_upstream(keep_items=True)
+    upstream_prs, upstream_repos, recent, upstream_dist = _get_upstream_full()
     if upstream_prs is None:
         upstream_prs, upstream_repos = _previous_upstream_counts()
         print('  upstream counts unavailable, reusing previous README values')
@@ -410,11 +448,25 @@ def generate_readme():
 </p>
 """
     
-    return readme
+    stats = dict(
+        merged=pr_count,
+        upstream_prs=upstream_prs,
+        upstream_repos=upstream_repos,
+        posts=1467,  # CSDN 原创数，人工维护
+    )
+    return readme, stats, upstream_dist
 
 
 if __name__ == '__main__':
-    readme_content = generate_readme()
+    readme_content, stats, upstream_dist = generate_readme()
     with open('README.md', 'w', encoding='utf-8') as f:
         f.write(readme_content)
     print("✅ README.md 已生成")
+
+    try:
+        from generate_assets import render
+    except ImportError:
+        print("  (跳过图渲染：generate_assets.py 不在同目录)")
+    else:
+        rows = render(stats, upstream_dist)
+        print(f"✅ assets · merged={stats['merged']} upstream={stats['upstream_prs']}/{stats['upstream_repos']} · {len(rows)} bars")

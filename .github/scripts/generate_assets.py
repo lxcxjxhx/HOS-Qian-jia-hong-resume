@@ -191,33 +191,38 @@ def pr_chart(rows, theme="dark"):
 """
 
 
-def main():
-    total = get_pr_count()
-    upstream_prs, upstream_repos, _ = get_upstream()
-    upstream = _per_repo()
-    posts = 1467  # CSDN 原创数，随专栏统计人工/脚本更新
+LAYERS = {
+    "pipecat-ai/pipecat": "实时语音链路",
+    "vllm-project/llm-compressor": "量化 recipe",
+    "microsoft/agent-framework": "多 Agent 编排",
+    "intel/neural-compressor": "自动调优",
+    "huggingface/peft": "LoRA",
+    "pytorch/torchtitan": "分布式训练",
+    "aquasecurity/trivy": "容器扫描",
+    "GH05TCREW/pentestagent": "渗透 Agent",
+}
 
-    stats = dict(merged=total, upstream_prs=upstream_prs, upstream_repos=upstream_repos, posts=posts)
 
-    layers = {
-        "pipecat-ai/pipecat": "实时语音链路",
-        "vllm-project/llm-compressor": "量化 recipe",
-        "microsoft/agent-framework": "多 Agent 编排",
-        "intel/neural-compressor": "自动调优",
-        "huggingface/peft": "LoRA",
-        "pytorch/torchtitan": "分布式训练",
-        "aquasecurity/trivy": "容器扫描",
-        "GH05TCREW/pentestagent": "渗透 Agent",
-    }
-    ranked = sorted(upstream.items(), key=lambda kv: kv[1], reverse=True)[:8]
-    rows = [(repo, n, layers.get(repo, "")) for repo, n in ranked]
+def render(stats, upstream, top=8):
+    """按给定数字渲染四张 SVG。调用方负责取数，保证图与 README 同源同值。"""
+    ranked = sorted(upstream.items(), key=lambda kv: kv[1], reverse=True)[:top]
+    rows = [(repo, n, LAYERS.get(repo, "")) for repo, n in ranked]
 
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "banner.svg").write_text(banner("dark", stats), encoding="utf-8")
     (ASSETS / "banner-light.svg").write_text(banner("light", stats), encoding="utf-8")
     (ASSETS / "pr-activity.svg").write_text(pr_chart(rows, "dark"), encoding="utf-8")
     (ASSETS / "pr-activity-light.svg").write_text(pr_chart(rows, "light"), encoding="utf-8")
-    print(f"assets: banner/banner-light/pr-activity(+light) · merged={total} upstream={upstream_prs}/{upstream_repos}")
+    return rows
+
+
+def main():
+    """手工重出四张图（Actions 里由 generate_readme.py 一并渲染，避免两次数值不一致）。"""
+    total = get_pr_count()
+    upstream_prs, upstream_repos, _ = get_upstream()
+    stats = dict(merged=total, upstream_prs=upstream_prs, upstream_repos=upstream_repos, posts=1467)
+    rows = render(stats, _per_repo())
+    print(f"assets · merged={total} upstream={upstream_prs}/{upstream_repos}")
     print("rows:", rows)
 
 

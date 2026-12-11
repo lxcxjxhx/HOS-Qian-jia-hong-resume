@@ -27,7 +27,7 @@
 
 信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
 
-> **538** 条已合并 PR · 其中上游 **105** 条 / **47** 个仓库 · 数字由 Actions 每日从 GitHub API 重算
+> **543** 条已合并 PR · 其中上游 **105** 条 / **47** 个仓库 · 数字由 Actions 每日从 GitHub API 重算
 
 <a id="s-tracks"></a>
 
@@ -142,6 +142,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-11 05:30 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-11 13:31 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
