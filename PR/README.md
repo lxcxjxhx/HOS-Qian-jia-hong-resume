@@ -5,12 +5,13 @@ Merged Pull Requests across open source projects.
 ## Summary
 
 - **Total Merged PRs**: 100
-- **Projects**: 22
+- **Projects**: 23
 
 ## PR List
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
+| [AgibotTech/genie_sim](https://github.com/AgibotTech/genie_sim) | [#212](https://github.com/AgibotTech/genie_sim/pull/212) | docs(benchmark): align get_quaternion_wxyz_from_rotation_matrix docstring with its signature | 2026-12-11 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#4](https://github.com/MoyLab/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#2](https://github.com/MoyLab/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
@@ -31,7 +32,6 @@ Merged Pull Requests across open source projects.
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2650](https://github.com/intel/neural-compressor/pull/2650) | docs: name the parameters three docstrings actually take | 2026-11-24 |
 | [labring/FastGPT](https://github.com/labring/FastGPT) | [#8336](https://github.com/labring/FastGPT/pull/8336) | fix(sandbox): report an edit that matched nothing instead of claiming success | 2026-11-13 |
 | [labring/FastGPT](https://github.com/labring/FastGPT) | [#8307](https://github.com/labring/FastGPT/pull/8307) | i18n: give three workflow hints a key that resolves | 2026-11-09 |
-| [labring/FastGPT](https://github.com/labring/FastGPT) | [#8306](https://github.com/labring/FastGPT/pull/8306) | i18n: add the 79 Korean keys the other locales already define | 2026-11-09 |
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | [#7673](https://github.com/langchain-ai/deepagents/pull/7673) | docs(repo): point the auto:* label anchor at the heading GitHub renders | 2026-11-12 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#251](https://github.com/lxcxjxhx/HOS-ARES/pull/251) | docs: 七次量具失误归纳成清单，并给清单自己加闸门 | 2026-11-27 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#250](https://github.com/lxcxjxhx/HOS-ARES/pull/250) | fix(agent): 多调用是**不可达代码**——上层支持、下层拒掉 | 2026-11-27 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-11 05:42:16 UTC
+Last updated: 2026-12-11 13:33:13 UTC
 
 ---
 
