@@ -295,7 +295,7 @@ def generate_readme():
             repo=it['repo'],
             num=it['number'],
             title=it['title'].replace('|', '\\|')[:88],
-            date=it['date'][5:],
+            date=it['date'][5:].replace('-', '/'),
         )
         for it in recent
     ]

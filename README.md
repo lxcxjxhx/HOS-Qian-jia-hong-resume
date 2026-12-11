@@ -68,12 +68,12 @@
 
 | 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12-09 |
-| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 12-09 |
-| [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 12-08 |
-| [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 12-02 |
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 12-01 |
-| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11-28 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12/09 |
+| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 12/09 |
+| [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 12/08 |
+| [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 12/02 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 12/01 |
+| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11/28 |
 
 <p align="center">
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_逐条_PR_记录-全部可点开-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>
@@ -142,6 +142,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-11 05:34 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-11 13:36 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
