@@ -17,88 +17,6 @@ GITHUB_USERNAME = 'lxcxjxhx'
 HEADERS = {'Authorization': f'token {GITHUB_TOKEN}'} if GITHUB_TOKEN else {}
 
 
-def get_github_stats():
-    """获取 GitHub 统计数据"""
-    stats = {
-        'total_commits': 0,
-        'total_repos': 0,
-        'total_prs': 0,
-        'total_stars': 0,
-        'pinned_repos': []
-    }
-    
-    if not GITHUB_TOKEN:
-        return stats
-    
-    # 获取用户信息
-    r = requests.get(f'https://api.github.com/users/{GITHUB_USERNAME}', headers=HEADERS)
-    if r.status_code == 200:
-        user_data = r.json()
-        stats['total_repos'] = user_data.get('public_repos', 0)
-    
-    # 获取仓库列表
-    r = requests.get(f'https://api.github.com/users/{GITHUB_USERNAME}/repos?per_page=100', headers=HEADERS)
-    if r.status_code == 200:
-        repos = r.json()
-        stats['total_stars'] = sum(repo.get('stargazers_count', 0) for repo in repos)
-        
-        # 获取置顶仓库（通过 GraphQL API）
-        query = """
-        query {
-            user(login: "lxcxjxhx") {
-                pinnedItems(first: 6, types: REPOSITORY) {
-                    nodes {
-                        ... on Repository {
-                            name
-                            description
-                            url
-                            stargazerCount
-                            primaryLanguage {
-                                name
-                                color
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        """
-        r = requests.post('https://api.github.com/graphql', 
-                         json={'query': query}, 
-                         headers=HEADERS)
-        if r.status_code == 200:
-            data = r.json()
-            pinned = data.get('data', {}).get('user', {}).get('pinnedItems', {}).get('nodes', [])
-            stats['pinned_repos'] = pinned
-    
-    # 获取年度贡献数
-    r = requests.get(f'https://github-contributions-api.jogruber.de/v4/{GITHUB_USERNAME}')
-    if r.status_code == 200:
-        contrib_data = r.json()
-        if 'contributions' in contrib_data:
-            # 获取最近一年的贡献
-            current_year = datetime.now().year
-            year_contribs = [c for c in contrib_data['contributions'] 
-                           if c.get('date', '').startswith(str(current_year))]
-            stats['total_commits'] = sum(c.get('count', 0) for c in year_contribs)
-    
-    return stats
-
-
-def get_pypi_stats():
-    """获取 PyPI 包统计"""
-    stats = {
-        'total_packages': 0,
-        'packages': []
-    }
-    
-    r = requests.get(f'https://pypi.org/pypi/security_hyacinth/json')
-    # 这个 API 不支持用户级别查询，需要通过其他方式
-    # 暂时返回占位数据
-    stats['total_packages'] = 7  # 根据原 README
-    return stats
-
-
 def get_pr_count():
     """获取已合并 PR 数量。
 
@@ -108,45 +26,26 @@ def get_pr_count():
     if not GITHUB_TOKEN:
         return 0
 
-    r = requests.get(
-        f'https://api.github.com/search/issues?q=author:{GITHUB_USERNAME}+is:pr+is:merged&per_page=1',
-        headers=HEADERS
-    )
-    if r.status_code == 200:
-        return r.json().get('total_count', 0)
+    for _ in range(3):
+        try:
+            r = requests.get(
+                f'https://api.github.com/search/issues?q=author:{GITHUB_USERNAME}+is:pr+is:merged&per_page=1',
+                headers=HEADERS,
+                timeout=30,
+            )
+            if r.status_code == 200:
+                return r.json().get('total_count', 0)
+        except requests.RequestException:
+            pass
+        time.sleep(2)
+    # 取不到就沿用上一次 README 的数字，绝不写 0
+    try:
+        m = re.search(r'\*\*(\d+)\*\* 条已合并 PR', open('README.md', encoding='utf-8').read())
+        if m:
+            return int(m.group(1))
+    except OSError:
+        pass
     return 0
-
-
-def get_contributed_repo_count():
-    """已合并 PR 涉及的仓库数。
-
-    原版 README 里写的是 len(pinned_repos)，那是 GitHub 置顶仓库数（上限 6），
-    与"涉及项目"毫无关系，会渲染成 "6+" 这种假数字。这里按真实 PR 归属去重统计。
-    """
-    if not GITHUB_TOKEN:
-        return 0
-
-    repos = set()
-    page = 1
-    while page <= 10:
-        r = requests.get(
-            f'https://api.github.com/search/issues?q=author:{GITHUB_USERNAME}+is:pr+is:merged'
-            f'&per_page=100&page={page}',
-            headers=HEADERS
-        )
-        if r.status_code != 200:
-            break
-        items = r.json().get('items', [])
-        if not items:
-            break
-        for it in items:
-            parts = it.get('repository_url', '').split('/')
-            if len(parts) >= 2:
-                repos.add(f'{parts[-2]}/{parts[-1]}')
-        if len(items) < 100:
-            break
-        page += 1
-    return len(repos)
 
 
 def _merged_search_page(page, retries=3):
@@ -269,8 +168,6 @@ def _previous_upstream_counts():
 
 def generate_readme():
     """生成 README 内容"""
-    github_stats = get_github_stats()
-    pypi_stats = get_pypi_stats()
     pr_count = get_pr_count()
     upstream_prs, upstream_repos, recent, upstream_dist = _get_upstream_full()
     if upstream_prs is None:
@@ -300,7 +197,6 @@ def generate_readme():
         for it in recent
     ]
     recent_md = '\n'.join(recent_lines) or '| — | — | 数据源暂不可用，下次自动更新 | — |'
-    repo_count = get_contributed_repo_count()
     
     current_date = datetime.now().strftime('%B %Y')
     
