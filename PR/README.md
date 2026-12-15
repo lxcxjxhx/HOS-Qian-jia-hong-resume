@@ -5,7 +5,7 @@ Merged Pull Requests across open source projects.
 ## Summary
 
 - **Total Merged PRs**: 100
-- **Projects**: 23
+- **Projects**: 24
 
 ## PR List
 
@@ -22,16 +22,21 @@ Merged Pull Requests across open source projects.
 | [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine) | [#3877](https://github.com/NVIDIA/TransformerEngine/pull/3877) | [Docs] Fix the parameter name in two moe_sort_chunks_by_index docstrings | 2026-11-17 |
 | [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 2026-12-09 |
 | [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 2026-11-28 |
+| [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 2026-12-15 |
+| [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16818](https://github.com/ROCm/rocm-libraries/pull/16818) | docs(rpp): rppt_glitch reads one Rppi offset set per image | 2026-12-14 |
 | [ZHangZHengEric/Sage](https://github.com/ZHangZHengEric/Sage) | [#333](https://github.com/ZHangZHengEric/Sage/pull/333) | docs(i18n): drop the anchor that no longer has a heading | 2026-11-11 |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | [#11550](https://github.com/agno-agi/agno/pull/11550) | chore: correct two docstrings that promise a returned tuple | 2026-11-16 |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9297](https://github.com/crewAIInc/crewAI/pull/9297) | fix(experimental): read the experiment baseline as UTF-8 | 2026-11-16 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2704](https://github.com/intel/auto-round/pull/2704) | docs(calib_dataset): new-title-chinese tokenizer documents the wrong example field | 2026-12-15 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2703](https://github.com/intel/auto-round/pull/2703) | docs(calib_dataset): five docstrings say `data_name`, the parameter is `dataset_name` | 2026-12-15 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2702](https://github.com/intel/auto-round/pull/2702) | docs(export): stop documenting a `backend` parameter that does not exist | 2026-12-15 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2666](https://github.com/intel/auto-round/pull/2666) | fix: re-saving into an existing directory fails on Windows | 2026-12-15 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2692](https://github.com/intel/auto-round/pull/2692) | docs: name the parameters three docstrings actually take | 2026-11-27 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 2026-12-02 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2652](https://github.com/intel/neural-compressor/pull/2652) | fix: report auto-tune relative loss against `abs(baseline)` | 2026-11-24 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2648](https://github.com/intel/neural-compressor/pull/2648) | docs: name the parameters the smooth_quant docstrings actually take | 2026-11-24 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2650](https://github.com/intel/neural-compressor/pull/2650) | docs: name the parameters three docstrings actually take | 2026-11-24 |
 | [labring/FastGPT](https://github.com/labring/FastGPT) | [#8336](https://github.com/labring/FastGPT/pull/8336) | fix(sandbox): report an edit that matched nothing instead of claiming success | 2026-11-13 |
-| [labring/FastGPT](https://github.com/labring/FastGPT) | [#8307](https://github.com/labring/FastGPT/pull/8307) | i18n: give three workflow hints a key that resolves | 2026-11-09 |
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | [#7673](https://github.com/langchain-ai/deepagents/pull/7673) | docs(repo): point the auto:* label anchor at the heading GitHub renders | 2026-11-12 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#251](https://github.com/lxcxjxhx/HOS-ARES/pull/251) | docs: 七次量具失误归纳成清单，并给清单自己加闸门 | 2026-11-27 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#250](https://github.com/lxcxjxhx/HOS-ARES/pull/250) | fix(agent): 多调用是**不可达代码**——上层支持、下层拒掉 | 2026-11-27 |
@@ -76,11 +81,6 @@ Merged Pull Requests across open source projects.
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#204](https://github.com/lxcxjxhx/HOS-ARES/pull/204) | B195 spec_drift 的不变量证据指向不存在的用例 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#203](https://github.com/lxcxjxhx/HOS-ARES/pull/203) | B194 禁用词闸门连 FakeTransport 都抓不到 | 2026-11-09 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#202](https://github.com/lxcxjxhx/HOS-ARES/pull/202) | B193 控制台审批决定点完就消失：不落库、审计无痕 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#201](https://github.com/lxcxjxhx/HOS-ARES/pull/201) | B192 无契约发现：补一条真站点的端到端证据 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#200](https://github.com/lxcxjxhx/HOS-ARES/pull/200) | B191 hunt.md 的证据路径还是绝对路径 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#199](https://github.com/lxcxjxhx/HOS-ARES/pull/199) | B190 没失败却判不可交付；子进程按 GBK 解会崩 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#198](https://github.com/lxcxjxhx/HOS-ARES/pull/198) | B189 报告里的复现命令是操作员的绝对路径 | 2026-11-09 |
-| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#197](https://github.com/lxcxjxhx/HOS-ARES/pull/197) | B188 抬顶棚就能跑写类，审批门是假的 | 2026-11-09 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -128,7 +128,7 @@ PR/
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-14 12:18:19 UTC
+Last updated: 2026-12-15 18:10:16 UTC
 
 ---
 
