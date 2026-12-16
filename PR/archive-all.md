@@ -2,7 +2,7 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：546
+- 全部已合并 PR：580
 - 第三方上游核心代码 PR：53
 
 | Repository | PR | Title | Merged |
@@ -72,6 +72,13 @@
 | [lxcxjxhx/BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | [#1](https://github.com/lxcxjxhx/BOS-FS/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#2](https://github.com/lxcxjxhx/BOS-NI/pull/2) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#1](https://github.com/lxcxjxhx/BOS-NI/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#259](https://github.com/lxcxjxhx/HOS-ARES/pull/259) | feat(demo): 增加全功能模块实际断言与录屏第六幕 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#258](https://github.com/lxcxjxhx/HOS-ARES/pull/258) | chore(release): 建立 R00F00SP00 版本规范与可校验发布门禁 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#257](https://github.com/lxcxjxhx/HOS-ARES/pull/257) | chore(release): 对齐 v0.5.0 版本并补发布说明 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#256](https://github.com/lxcxjxhx/HOS-ARES/pull/256) | fix(sandbox): ExecResult 默认不声称容器隔离，失败路径如实留空 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#255](https://github.com/lxcxjxhx/HOS-ARES/pull/255) | docs(plan): 收口规划包与分支/产物文件管理 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#254](https://github.com/lxcxjxhx/HOS-ARES/pull/254) | fix(approval): 审批决策保留申请影响，自批被拒同步落库 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#253](https://github.com/lxcxjxhx/HOS-ARES/pull/253) | fix(routes): 路由缓存加上限，单飞共享异常且不保留结果 | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#252](https://github.com/lxcxjxhx/HOS-ARES/pull/252) | chore: 收口 B577–B614（tests 类型债清零 + 边界加固 + 状态总账校正） | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#251](https://github.com/lxcxjxhx/HOS-ARES/pull/251) | docs: 七次量具失误归纳成清单，并给清单自己加闸门 | 2026-11-27 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#250](https://github.com/lxcxjxhx/HOS-ARES/pull/250) | fix(agent): 多调用是**不可达代码**——上层支持、下层拒掉 | 2026-11-27 |
@@ -314,6 +321,7 @@
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#4](https://github.com/lxcxjxhx/HOS-ARES/pull/4) | refactor: remove pentestgpt agent (~5.5K lines) | 2026-08-17 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#3](https://github.com/lxcxjxhx/HOS-ARES/pull/3) | refactor: remove deepaudit agent (~40K lines) | 2026-08-17 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#2](https://github.com/lxcxjxhx/HOS-ARES/pull/2) | build: optimize APK size + upgrade build toolchain | 2026-08-17 |
+| [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#48](https://github.com/lxcxjxhx/HOS-Forge/pull/48) | chore: remove 72 tracked .pyc files | 2026-12-16 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#46](https://github.com/lxcxjxhx/HOS-Forge/pull/46) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#45](https://github.com/lxcxjxhx/HOS-Forge/pull/45) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#44](https://github.com/lxcxjxhx/HOS-Forge/pull/44) | feat: add version locking, pipeline error strategies, and registry-pipeline integration | 2026-07-30 |
@@ -334,6 +342,28 @@
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#19](https://github.com/lxcxjxhx/HOS-Forge/pull/19) | feat(mcp-server): extract hardcoded service names to config.yaml | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#18](https://github.com/lxcxjxhx/HOS-Forge/pull/18) | chore(hosforge): add pyproject.toml and improve code quality | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#17](https://github.com/lxcxjxhx/HOS-Forge/pull/17) | fix: Windows compatibility issues in file encoding and SQLite path | 2026-07-25 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#94](https://github.com/lxcxjxhx/HOS-LS/pull/94) | fix(test): 移除演示硬编码并补齐 Pure-AI 端到端实测（v0.3.16 / R00F03SP16） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#93](https://github.com/lxcxjxhx/HOS-LS/pull/93) | test(functional): 全功能模块实际测试与演示录制（v0.3.15 / R00F03SP15） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#92](https://github.com/lxcxjxhx/HOS-LS/pull/92) | feat(analyzers): 扩充依赖供应链目录并检测换位拼写（#70，v0.3.14） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#91](https://github.com/lxcxjxhx/HOS-LS/pull/91) | fix(analyzers): 修复预发布版本比较并补 dependency_models 测试（#71，v0.3.13） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#90](https://github.com/lxcxjxhx/HOS-LS/pull/90) | fix(core): 移除本地语义分析死代码（#69，v0.3.12） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#89](https://github.com/lxcxjxhx/HOS-LS/pull/89) | chore(release): 发布治理、R00F00SP00 编号与自动发布（v0.3.11） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#88](https://github.com/lxcxjxhx/HOS-LS/pull/88) | chore(release): prepare v0.3.10.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#87](https://github.com/lxcxjxhx/HOS-LS/pull/87) | feat(harness): MCP 只读 harness_inspect 工具（H3c） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#86](https://github.com/lxcxjxhx/HOS-LS/pull/86) | chore(release): prepare v0.3.9.1 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#85](https://github.com/lxcxjxhx/HOS-LS/pull/85) | chore(ci): 产品指标与成本文案守卫（N2a） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#84](https://github.com/lxcxjxhx/HOS-LS/pull/84) | chore(release): prepare v0.3.9.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#83](https://github.com/lxcxjxhx/HOS-LS/pull/83) | feat(harness): 目标白名单与闭合参数校验（H3b） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#75](https://github.com/lxcxjxhx/HOS-LS/pull/75) | docs(bench): state where RepoPairBench scorecards are archived | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#82](https://github.com/lxcxjxhx/HOS-LS/pull/82) | chore(release): prepare v0.3.8.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#81](https://github.com/lxcxjxhx/HOS-LS/pull/81) | feat(harness): 最小 MCP stdio 工具入口（H3a） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#80](https://github.com/lxcxjxhx/HOS-LS/pull/80) | chore(release): prepare v0.3.7.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#79](https://github.com/lxcxjxhx/HOS-LS/pull/79) | feat(harness): 只读工具清单与运行检查接口（H2b） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#78](https://github.com/lxcxjxhx/HOS-LS/pull/78) | chore(release): prepare v0.3.6.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#77](https://github.com/lxcxjxhx/HOS-LS/pull/77) | feat(harness): 事件回放与安全 resume（H2） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#76](https://github.com/lxcxjxhx/HOS-LS/pull/76) | chore(release): prepare v0.3.5.0 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#74](https://github.com/lxcxjxhx/HOS-LS/pull/74) | feat(harness): 保留原模式，新增可选 --harness 扫描模式 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#73](https://github.com/lxcxjxhx/HOS-LS/pull/73) | docs(product): 明确目标客户、cascade 启用方式与 50 对小样本指标口径 | 2026-12-16 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#72](https://github.com/lxcxjxhx/HOS-LS/pull/72) | docs(readme): 把 CI 状态挂上去 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#68](https://github.com/lxcxjxhx/HOS-LS/pull/68) | docs(repo): 报"扫漏了"的人不知道该给什么，表单来收 | 2026-11-11 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#67](https://github.com/lxcxjxhx/HOS-LS/pull/67) | fix(core): scanner_analyze 的函数体丢了缩进，整个模块无法编译 | 2026-11-11 |
@@ -395,10 +425,12 @@
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#8](https://github.com/lxcxjxhx/HOS-LS/pull/8) | refactor(file_prioritizer): migrate print() to unified logger | 2026-07-31 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#7](https://github.com/lxcxjxhx/HOS-LS/pull/7) | refactor(context_builder): migrate print() to unified logger | 2026-07-31 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#6](https://github.com/lxcxjxhx/HOS-LS/pull/6) | feat: Comprehensive optimization aligned with 8 state-of-the-art SAST papers | 2026-07-31 |
+| [lxcxjxhx/HOS-MATCH-PROJECT](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT) | [#2](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT/pull/2) | chore: untrack node_modules (83,173 files) and add .gitignore | 2026-12-16 |
 | [lxcxjxhx/HOS-MATCH-PROJECT](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT) | [#1](https://github.com/lxcxjxhx/HOS-MATCH-PROJECT/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#3](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/3) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#2](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/2) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#1](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/1) | 代码质量优化与 Bug 修复（第 1 轮） | 2026-07-21 |
+| [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#31](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/31) | docs(resume): drop stale HOS-LS commit/test counts and qualify benchmark wording | 2026-12-16 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#30](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/30) | feat(resume): 收掉智医项目重复表述, 充实代码实现描述 | 2026-10-22 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#29](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/29) | feat(resume): 智医项目补回产品主线并修正赛事名 | 2026-10-22 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#28](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/28) | feat(resume): 自我介绍按开发/Agent/算法方向重排 | 2026-10-22 |
@@ -429,6 +461,8 @@
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#3](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/3) | 优化图片文件命名，提高可读性 | 2026-08-23 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#2](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/2) | 删除重复的COZE校园行三等奖图片 | 2026-08-23 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#1](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) | [#67](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW/pull/67) | chore: move S-09 micro-biz skill to private repo | 2026-12-16 |
+| [lxcxjxhx/HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) | [#66](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW/pull/66) | chore: move S-08 Micro-Biz and S-13 ArgoPreset to private repo | 2026-12-16 |
 | [lxcxjxhx/HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) | [#65](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW/pull/65) | PR-D: CPG上下文注入 + BM25排序 + DEP证据增强 + 数据集管理 | 2026-08-28 |
 | [lxcxjxhx/HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) | [#64](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW/pull/64) | feat(S-16): add HOS-CAD-Builder - MCP Agent Skill for AI-driven CAD | 2026-08-22 |
 | [lxcxjxhx/HOS_SKILL_WORKFLOW](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW) | [#63](https://github.com/lxcxjxhx/HOS_SKILL_WORKFLOW/pull/63) | S-14-HOS-Jailbreak-Loop: Jailbreak 循环优化系统 v1.0.0 | 2026-08-20 |
@@ -554,4 +588,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-16 01:31:39 UTC
+Last updated: 2026-12-16 10:56:31 UTC
