@@ -4,7 +4,7 @@
 产物：
   assets/banner.svg        头图（深色版，含实时统计）
   assets/banner-light.svg  头图（浅色版，GitHub 浅色主题）
-  assets/pr-activity.svg   上游合并 PR 分布图
+  assets/pr-activity.svg   第三方上游核心代码合并分布图
 
 数字全部来自 GitHub API，随 workflows/update_all.yml 每日重跑，不手改。
 """
@@ -21,8 +21,7 @@ from generate_readme import (  # noqa: E402
     GITHUB_TOKEN,
     GITHUB_USERNAME,
     HEADERS,
-    get_pr_count,
-    get_upstream,
+    _get_upstream_full,
 )
 
 ASSETS = Path(__file__).resolve().parents[2] / "assets"
@@ -54,31 +53,9 @@ PALETTE = {
 
 
 def _per_repo():
-    """上游仓库 -> 合并 PR 数（复用 generate_readme 的分页与重试逻辑）。"""
-    import requests as _rq
-
-    counts = {}
-    for page in range(1, 11):
-        r = _rq.get(
-            "https://api.github.com/search/issues",
-            headers=HEADERS,
-            params={"q": f"author:{GITHUB_USERNAME} is:pr is:merged", "per_page": 100, "page": page},
-            timeout=30,
-        )
-        if r.status_code != 200:
-            break
-        items = r.json().get("items", [])
-        if not items:
-            break
-        for it in items:
-            parts = it.get("repository_url", "").split("/")
-            if len(parts) >= 2:
-                repo = f"{parts[-2]}/{parts[-1]}"
-                if not repo.startswith(f"{GITHUB_USERNAME}/"):
-                    counts[repo] = counts.get(repo, 0) + 1
-        if len(items) < 100:
-            break
-    return counts
+    """第三方上游核心代码 PR -> 仓库分布（与 generate_readme 同一口径）。"""
+    _prs, _repos, _kept, dist = _get_upstream_full()
+    return dist
 
 
 def _glow(cx, cy, r, color, op, gid):
@@ -92,7 +69,7 @@ def _glow(cx, cy, r, color, op, gid):
 
 def banner(theme, stats):
     p = PALETTE[theme]
-    merged, upstream_prs, upstream_repos = stats["merged"], stats["upstream_prs"], stats["upstream_repos"]
+    core_prs, core_repos = stats["core_prs"], stats["core_repos"]
     posts = stats["posts"]
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="钱佳宏 · 信息安全 × AI">
@@ -138,9 +115,9 @@ def banner(theme, stats):
 
   <!-- 右侧：实时数字 -->
   <g font-family="{FONT}">
-    <text x="742" y="96" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{p['faint']}">MERGED PULL REQUESTS</text>
-    <text x="738" y="152" font-size="52" font-weight="800" fill="{p['fg']}">{merged}</text>
-    <text x="738" y="176" font-size="13" fill="{p['muted']}">合计 · 其中上游 {upstream_prs} 条 / {upstream_repos} 个仓库</text>
+    <text x="742" y="96" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{p['faint']}">CORE CODE PRs · MERGED</text>
+    <text x="738" y="152" font-size="52" font-weight="800" fill="{p['fg']}">{core_prs}</text>
+    <text x="738" y="176" font-size="13" fill="{p['muted']}">第三方上游核心代码 · {core_repos} 个仓库 · 不含文档与自有仓库</text>
 
     <line x1="738" y1="200" x2="1132" y2="200" stroke="{p['track']}" stroke-opacity="{p['track_op']}"/>
 
@@ -183,8 +160,8 @@ def pr_chart(rows, theme="dark"):
     </linearGradient>
   </defs>
   <rect width="{width}" height="{height}" rx="14" fill="url(#bg)"/>
-  <text x="40" y="46" font-family="{FONT}" font-size="20" font-weight="700" fill="{p['fg']}">上游仓库合并 PR 分布</text>
-  <text x="40" y="70" font-family="{MONO}" font-size="11" letter-spacing="2" fill="{p['faint']}">MERGED PRs · TOP {len(rows)} UPSTREAM REPOS · 数据每日自动更新</text>
+  <text x="40" y="46" font-family="{FONT}" font-size="20" font-weight="700" fill="{p['fg']}">第三方上游核心代码合并分布</text>
+  <text x="40" y="70" font-family="{MONO}" font-size="11" letter-spacing="2" fill="{p['faint']}">CORE CODE PRs · TOP {len(rows)} UPSTREAM REPOS · 数据每日自动更新</text>
   <line x1="40" y1="80" x2="1160" y2="80" stroke="{p['track']}" stroke-opacity="0.08"/>
   {''.join(bars)}
 </svg>
@@ -218,11 +195,10 @@ def render(stats, upstream, top=8):
 
 def main():
     """手工重出四张图（Actions 里由 generate_readme.py 一并渲染，避免两次数值不一致）。"""
-    total = get_pr_count()
-    upstream_prs, upstream_repos, _ = get_upstream()
-    stats = dict(merged=total, upstream_prs=upstream_prs, upstream_repos=upstream_repos, posts=1467)
-    rows = render(stats, _per_repo())
-    print(f"assets · merged={total} upstream={upstream_prs}/{upstream_repos}")
+    core_prs, core_repos, _kept, dist = _get_upstream_full()
+    stats = dict(core_prs=core_prs or 0, core_repos=core_repos or 0, posts=1467)
+    rows = render(stats, dist)
+    print(f"assets · core_prs={stats['core_prs']} core_repos={stats['core_repos']}")
     print("rows:", rows)
 
 

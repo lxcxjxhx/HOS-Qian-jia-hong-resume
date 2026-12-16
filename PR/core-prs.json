@@ -1,0 +1,378 @@
+{
+  "generated_at": "2026-12-16 00:28:23 UTC",
+  "count": 53,
+  "repos": 32,
+  "prs": [
+    {
+      "repo": "zaproxy/zaproxy",
+      "number": 9411,
+      "title": "Use try-with-resources in HashUtils",
+      "url": "https://github.com/zaproxy/zaproxy/pull/9411",
+      "merged_at": "2026-07-30T08:05:16Z"
+    },
+    {
+      "repo": "vllm-project/llm-compressor",
+      "number": 3572,
+      "title": "fix(recipe): read and write recipe files as UTF-8",
+      "url": "https://github.com/vllm-project/llm-compressor/pull/3572",
+      "merged_at": "2026-11-30T19:18:03Z"
+    },
+    {
+      "repo": "vllm-project/llm-compressor",
+      "number": 3557,
+      "title": "fix: infer the router score function of GLM MoE models from model_type",
+      "url": "https://github.com/vllm-project/llm-compressor/pull/3557",
+      "merged_at": "2026-11-21T04:33:17Z"
+    },
+    {
+      "repo": "vllm-project/llm-compressor",
+      "number": 3486,
+      "title": "fix(core): drop the dead apply entry from __all__",
+      "url": "https://github.com/vllm-project/llm-compressor/pull/3486",
+      "merged_at": "2026-11-10T22:18:51Z"
+    },
+    {
+      "repo": "vllm-project/compressed-tensors",
+      "number": 1038,
+      "title": "fix(config): read and write model config JSON as UTF-8",
+      "url": "https://github.com/vllm-project/compressed-tensors/pull/1038",
+      "merged_at": "2026-11-27T00:52:00Z"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "number": 7138,
+      "title": "Fix bare except clauses and remove duplicate MAX_FUSED_SIZE definition",
+      "url": "https://github.com/unslothai/unsloth/pull/7138",
+      "merged_at": "2026-07-15T11:39:38Z"
+    },
+    {
+      "repo": "slimm609/checksec",
+      "number": 349,
+      "title": "Fix: handle value 2 for kernel.unprivileged_bpf_disabled (Issue #347)",
+      "url": "https://github.com/slimm609/checksec/pull/349",
+      "merged_at": "2026-07-09T20:10:20Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6759,
+      "title": "fix(evals): state the encoding on the remaining text-mode opens",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6759",
+      "merged_at": "2026-11-24T20:30:07Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6618,
+      "title": "fix(currency): read a scaled amount without its trailing zeros and keep a code apart",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6618",
+      "merged_at": "2026-11-10T22:15:45Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6690,
+      "title": "fix(context): read SUMMARY_TOKEN_BUFFER instead of repeating 0.8",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6690",
+      "merged_at": "2026-11-10T07:33:30Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6619,
+      "title": "fix(percentages): read a percentage written with thousand separators",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6619",
+      "merged_at": "2026-11-09T19:55:42Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6621,
+      "title": "fix(flows): await an action handler that returns an awaitable",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6621",
+      "merged_at": "2026-11-09T19:46:03Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6610,
+      "title": "fix(deprecations): key the scan exclusion by a POSIX path",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6610",
+      "merged_at": "2026-11-07T22:22:04Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6612,
+      "title": "fix(tone): read the model config as UTF-8",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6612",
+      "merged_at": "2026-11-07T22:18:24Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6608,
+      "title": "fix(cli): read the project config as UTF-8",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6608",
+      "merged_at": "2026-11-07T19:33:54Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6606,
+      "title": "fix(evals): read and write eval artifacts as UTF-8",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6606",
+      "merged_at": "2026-11-07T18:56:34Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6604,
+      "title": "fix(scripts): read and write provider-watch files as UTF-8",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6604",
+      "merged_at": "2026-11-07T18:16:24Z"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "number": 6575,
+      "title": "fix(whisper): drop repetitive MLX segments by compression ratio",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6575",
+      "merged_at": "2026-11-06T01:02:56Z"
+    },
+    {
+      "repo": "ogx-ai/ogx",
+      "number": 6976,
+      "title": "fix(api): drop the two ogx_api.__all__ entries the module cannot supply",
+      "url": "https://github.com/ogx-ai/ogx/pull/6976",
+      "merged_at": "2026-11-14T14:36:38Z"
+    },
+    {
+      "repo": "microsoft/agent-framework",
+      "number": 10169,
+      "title": "Python: drop a console script whose callable does not exist",
+      "url": "https://github.com/microsoft/agent-framework/pull/10169",
+      "merged_at": "2026-11-09T12:33:50Z"
+    },
+    {
+      "repo": "labring/FastGPT",
+      "number": 8336,
+      "title": "fix(sandbox): report an edit that matched nothing instead of claiming success",
+      "url": "https://github.com/labring/FastGPT/pull/8336",
+      "merged_at": "2026-11-13T10:22:46Z"
+    },
+    {
+      "repo": "intel/neural-compressor",
+      "number": 2652,
+      "title": "fix: report auto-tune relative loss against `abs(baseline)`",
+      "url": "https://github.com/intel/neural-compressor/pull/2652",
+      "merged_at": "2026-11-24T06:02:53Z"
+    },
+    {
+      "repo": "intel/neural-compressor",
+      "number": 2526,
+      "title": "fix: use context managers for file I/O to prevent resource leaks",
+      "url": "https://github.com/intel/neural-compressor/pull/2526",
+      "merged_at": "2026-07-20T02:38:53Z"
+    },
+    {
+      "repo": "intel/auto-round",
+      "number": 2666,
+      "title": "fix: re-saving into an existing directory fails on Windows",
+      "url": "https://github.com/intel/auto-round/pull/2666",
+      "merged_at": "2026-12-15T06:40:59Z"
+    },
+    {
+      "repo": "huggingface/peft",
+      "number": 3462,
+      "title": "fix: replace bare except with except Exception",
+      "url": "https://github.com/huggingface/peft/pull/3462",
+      "merged_at": "2026-07-22T12:26:54Z"
+    },
+    {
+      "repo": "huggingface/peft",
+      "number": 3396,
+      "title": "fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency",
+      "url": "https://github.com/huggingface/peft/pull/3396",
+      "merged_at": "2026-07-08T10:56:26Z"
+    },
+    {
+      "repo": "higress-group/higress",
+      "number": 5283,
+      "title": "fix(frontend-gray): check skippedByHeaders before rewrite.host",
+      "url": "https://github.com/higress-group/higress/pull/5283",
+      "merged_at": "2026-11-07T08:22:13Z"
+    },
+    {
+      "repo": "dolfinus/setuptools-git-versioning",
+      "number": 162,
+      "title": "Add prefer_tag option to use the latest tag over the version file",
+      "url": "https://github.com/dolfinus/setuptools-git-versioning/pull/162",
+      "merged_at": "2026-10-05T10:08:01Z"
+    },
+    {
+      "repo": "crewAIInc/crewAI",
+      "number": 9297,
+      "title": "fix(experimental): read the experiment baseline as UTF-8",
+      "url": "https://github.com/crewAIInc/crewAI/pull/9297",
+      "merged_at": "2026-11-16T09:42:59Z"
+    },
+    {
+      "repo": "bytedance/g3",
+      "number": 1103,
+      "title": "fix(g3-types): replace unsafe unwrap() with proper error handling in openssl cert pair",
+      "url": "https://github.com/bytedance/g3/pull/1103",
+      "merged_at": "2026-07-31T07:52:21Z"
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "number": 7963,
+      "title": "fix(skills): read undecodable skill state as missing",
+      "url": "https://github.com/bytedance/deer-flow/pull/7963",
+      "merged_at": "2026-11-09T13:49:47Z"
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "number": 8017,
+      "title": "fix(skills): give a bracketed literal in the userinfo slot no host on every Python",
+      "url": "https://github.com/bytedance/deer-flow/pull/8017",
+      "merged_at": "2026-11-09T08:49:37Z"
+    },
+    {
+      "repo": "axolotl-ai-cloud/axolotl",
+      "number": 3802,
+      "title": "fix: improve validation error for jinja chat template",
+      "url": "https://github.com/axolotl-ai-cloud/axolotl/pull/3802",
+      "merged_at": "2026-07-07T11:53:34Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "number": 11013,
+      "title": "refactor(alpine): remove type assertion when reading the APKINDEX archive",
+      "url": "https://github.com/aquasecurity/trivy/pull/11013",
+      "merged_at": "2026-07-30T14:25:57Z"
+    },
+    {
+      "repo": "apache/dolphinscheduler",
+      "number": 18752,
+      "title": "[Fix-18015][Task-API] Apply day offsets with calendar arithmetic so DST transitions do not shift dates",
+      "url": "https://github.com/apache/dolphinscheduler/pull/18752",
+      "merged_at": "2026-11-04T08:01:41Z"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "number": 6409,
+      "title": "fix: keep a host's Rich progress context usable after an eval",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/6409",
+      "merged_at": "2026-11-11T15:24:21Z"
+    },
+    {
+      "repo": "ROCm/rocm-libraries",
+      "number": 16702,
+      "title": "fix(rpp): drop the profiling API that was never defined",
+      "url": "https://github.com/ROCm/rocm-libraries/pull/16702",
+      "merged_at": "2026-12-15T16:31:10Z"
+    },
+    {
+      "repo": "OpenFeign/feign",
+      "number": 3661,
+      "title": "feign-mock: allow matching request headers by subset",
+      "url": "https://github.com/OpenFeign/feign/pull/3661",
+      "merged_at": "2026-11-09T21:07:24Z"
+    },
+    {
+      "repo": "NaiboWang/FoldMobileGym",
+      "number": 1,
+      "title": "fix(tools): 回归脚本先创建 artifacts 父目录再分配输出",
+      "url": "https://github.com/NaiboWang/FoldMobileGym/pull/1",
+      "merged_at": "2026-11-28T03:01:25Z"
+    },
+    {
+      "repo": "NVIDIA/TransformerEngine",
+      "number": 3891,
+      "title": "fix(cross_entropy): keep the denominator finite when a block is entirely `-inf`",
+      "url": "https://github.com/NVIDIA/TransformerEngine/pull/3891",
+      "merged_at": "2026-11-23T19:00:40Z"
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "number": 447,
+      "title": "fix(quality): share quality default across CLI and library gates",
+      "url": "https://github.com/NVIDIA/SkillEvaluator/pull/447",
+      "merged_at": "2026-11-13T09:42:48Z"
+    },
+    {
+      "repo": "MoyLab/scislop-scan",
+      "number": 5,
+      "title": "chore: add CI, flag degraded probe signals, fix small drift",
+      "url": "https://github.com/MoyLab/scislop-scan/pull/5",
+      "merged_at": "2026-12-09T09:05:45Z"
+    },
+    {
+      "repo": "MoyLab/scislop-scan",
+      "number": 4,
+      "title": "fix(citations): stop scoring rate-limit/timeout failures as fake references",
+      "url": "https://github.com/MoyLab/scislop-scan/pull/4",
+      "merged_at": "2026-12-09T09:05:38Z"
+    },
+    {
+      "repo": "MoyLab/scislop-scan",
+      "number": 2,
+      "title": "fix(probe): tolerate unparseable PDFs in batch cross-comparison",
+      "url": "https://github.com/MoyLab/scislop-scan/pull/2",
+      "merged_at": "2026-12-09T09:05:30Z"
+    },
+    {
+      "repo": "MoonNightSkytoyou/excel-masking-tool",
+      "number": 2,
+      "title": "refactor: 提取翻译/配置常量、清理依赖、启用严格模式并添加错误边界",
+      "url": "https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/2",
+      "merged_at": "2026-07-20T15:12:12Z"
+    },
+    {
+      "repo": "MoonNightSkytoyou/excel-masking-tool",
+      "number": 1,
+      "title": "fix: 修复内存泄漏、无效CSS类名、重复常量及文件验证问题",
+      "url": "https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/1",
+      "merged_at": "2026-07-20T14:57:48Z"
+    },
+    {
+      "repo": "MoonNightSkytoyou/excel-masking-tool",
+      "number": 3,
+      "title": "perf: 优化性能、修复 SHA-256 Int32Array 问题与列索引算法",
+      "url": "https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/3",
+      "merged_at": "2026-07-20T14:51:39Z"
+    },
+    {
+      "repo": "HughYau/qiushi-skill",
+      "number": 66,
+      "title": "fix(validate): 双向校验 commands/、缺失 hook 走 errors[]、扩展 markdown 链接校验覆盖",
+      "url": "https://github.com/HughYau/qiushi-skill/pull/66",
+      "merged_at": "2026-10-01T09:00:18Z"
+    },
+    {
+      "repo": "GH05TCREW/pentestagent",
+      "number": 86,
+      "title": "fix: use context manager for tarfile operations in DockerRuntime",
+      "url": "https://github.com/GH05TCREW/pentestagent/pull/86",
+      "merged_at": "2026-07-30T07:55:30Z"
+    },
+    {
+      "repo": "GH05TCREW/pentestagent",
+      "number": 82,
+      "title": "fix: add parameter validation for timeout and max_retries",
+      "url": "https://github.com/GH05TCREW/pentestagent/pull/82",
+      "merged_at": "2026-07-07T08:22:14Z"
+    },
+    {
+      "repo": "DefectDojo/django-DefectDojo",
+      "number": 15430,
+      "title": "fix: replace bare except with specific exception types",
+      "url": "https://github.com/DefectDojo/django-DefectDojo/pull/15430",
+      "merged_at": "2026-07-30T16:59:26Z"
+    },
+    {
+      "repo": "DefectDojo/django-DefectDojo",
+      "number": 15391,
+      "title": "fix: add missing return after exception in GitHub issue handlers",
+      "url": "https://github.com/DefectDojo/django-DefectDojo/pull/15391",
+      "merged_at": "2026-07-29T18:47:20Z"
+    },
+    {
+      "repo": "Bearer/bearer",
+      "number": 2007,
+      "title": "fix: use %w for error wrapping in scan command",
+      "url": "https://github.com/Bearer/bearer/pull/2007",
+      "merged_at": "2026-07-29T09:45:33Z"
+    }
+  ]
+}

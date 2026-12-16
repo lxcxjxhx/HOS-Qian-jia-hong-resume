@@ -1,6 +1,6 @@
 # 多方向简历目录
 
-模型能力上得快，一个方向撑不住求职面。这里按**方向**分版本维护简历：事实口径只有一份（GitHub 已合并 PR 记录），每个方向只换叙事重心与证据挑选。
+模型能力上得快，一个方向撑不住求职面。这里按**方向**分版本维护简历：事实口径只有一份（第三方上游核心代码已合并 PR 记录），每个方向只换叙事重心与证据挑选。
 
 ```
 directions/
@@ -23,17 +23,18 @@ directions/
 
 ## 三个方向各自押什么
 
-| 方向 | 一句话定位 | 主打证据（上游合并 PR） | 事实来源 |
+| 方向 | 一句话定位 | 主打证据（第三方上游核心代码 PR） | 事实来源 |
 | --- | --- | --- | --- |
-| AI 安全 / 智能体安全 | 会写扫描器、懂 Agent 运行时边界的安全工程师 | pentestagent #86/#82、strix #1690、trivy #11013、bearer #2007、DefectDojo #15391/#15430、zaproxy #9411、checksec #349、SkillEvaluator #447、inspect_ai #6409 | 自建 HOS-LS（SAST+LLM 级联）、绿盟交付/等保 |
-| 具身智能 / 实时多模态 | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat 15 条（#6575 语音幻觉、#6621 await 语义、#6609 可选依赖、#6690 预算、#6759 编码）、agent-framework 8 条、IsaacLab #8924、FoldMobileGym #1、openvino #36859 | 智医语伴机器人（Intel AI PC）、本地语音管道 |
-| AI Infra | 能在量化 / 算子 / 推理服务交界处定位缺陷的人 | TransformerEngine #3891、llm-compressor #3557/#3572/#3486、peft #3396、neural-compressor #2652、torchtitan #5773、oneDNN #6432、compressed-tensors #1038 | HOS-Model-Optimizer、vLLM 专栏 70 篇 |
+| AI 安全 / 智能体安全 | 会写扫描器、懂 Agent 运行时边界的安全工程师 | pentestagent #86/#82、trivy #11013、bearer #2007、DefectDojo #15391/#15430、zaproxy #9411、checksec #349、SkillEvaluator #447、inspect_ai #6409 | 自建 HOS-LS（SAST+LLM 级联）、绿盟交付/等保 |
+| 具身智能 / 实时多模态 | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat #6575 语音幻觉、#6621 await 语义、#6690 预算、#6759 编码；agent-framework #10169；FoldMobileGym #1；bytedance/deer-flow #7963/#8017 | 智医语伴机器人（Intel AI PC）、本地语音管道 |
+| AI Infra | 能在量化 / 算子 / 推理服务交界处定位缺陷的人 | TransformerEngine #3891、llm-compressor #3557/#3572/#3486、peft #3396、neural-compressor #2652、compressed-tensors #1038、ROCm rocm-libraries #16702 | HOS-Model-Optimizer、vLLM 专栏 70 篇 |
 
 ## 事实口径（三版共用，改数字时一起改）
 
-- 已合并 PR 总数 **539**（含自建项目），第三方上游 **101 条 / 43 仓**。
-- 数字来自 `gh search prs --author=lxcxjxhx --merged --limit 1000`，重新统计前先跑一遍，别手改。
-- 每条 PR 都带可点链接；不写「参与」「负责」这类无法验证的措辞，写「改了什么、为什么、后果是什么」。
+- 第三方上游核心代码已合并 PR **53 条 / 32 个仓库**（统计截止 2026-12-16，唯一对外数字）。
+- 口径：非 lxcxjxhx/* 仓库、已合并、改动可观察运行行为的代码；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、纯格式化、纯 CI、纯测试、依赖升级、自有仓库与 fork 同步。
+- 数据源：`PR/README.md`（核心代码清单）与 `PR/archive-all.md`（全量存档，不对外引用）；Actions 每日用 `.github/scripts/generate_readme.py` 的 `is_core_change` 重算，改数字不做手改。
+- 自建项目只列项目名与验证结果，不写 PR 数；每条 PR 都带可点链接，写「改了什么、为什么、后果是什么」。
 
 ## 维护流程
 

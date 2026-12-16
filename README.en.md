@@ -26,7 +26,7 @@
 
 Started in information security; the last two years went into the engineering side of AI systems — **finding defects in real upstream repositories and shipping the fix**, not only making my own projects run. Every claim below links to a PR you can open.
 
-> **537** merged PRs · of which **105** upstream across **47** repositories · recomputed daily by Actions from the GitHub API
+> **53** merged core-code PRs in third-party upstream repos · **32** repositories · each clickable ([scope and full list](./PR/README.md); behavior-changing code only, excluding docs, docstrings, i18n, CI and self-owned repos)
 
 <a id="tracks"></a>
 
@@ -37,8 +37,8 @@ One skill set, split into three application lines. Each resume is **one page**: 
 | Track | Positioning | Anchor evidence | PDF |
 | --- | --- | --- | :---: |
 | 🛡️ **Agent Security** | Writes scanners, and knows where agent runtimes break | pentestagent · strix · trivy · zaproxy · bearer · DefectDojo · SkillEvaluator | [PDF](./directions/agent-security/resume.pdf) |
-| 🤖 **Embodied AI** | Makes a realtime ASR→LLM→TTS pipeline work, then fixes the framework | pipecat ×15 · agent-framework ×8 · Isaac Lab · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
-| ⚙️ **AI Infra** | Finds defects where quantization, operators and serving meet | llm-compressor ×11 · TransformerEngine · peft · neural-compressor · oneDNN | [PDF](./directions/ai-infra/resume.pdf) |
+| 🤖 **Embodied AI** | Makes a realtime ASR→LLM→TTS pipeline work, then fixes the framework | pipecat · agent-framework · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
+| ⚙️ **AI Infra** | Finds defects where quantization, operators and serving meet | llm-compressor · TransformerEngine · peft · neural-compressor | [PDF](./directions/ai-infra/resume.pdf) |
 
 <a id="proof"></a>
 
@@ -46,7 +46,7 @@ One skill set, split into three application lines. Each resume is **one page**: 
 
 No "participated in" / "responsible for" — here is the problem, how it was located, and what the fix changed.
 
-> **`pipecat-ai/pipecat` #6575** — MLX Whisper streaming emitted the same speech segment repeatedly. Filtering candidates by compression ratio turned a "sometimes" speech hallucination into a decidable check; 14 more fixes in the same framework cover await semantics and optional-dependency boundaries.
+> **`pipecat-ai/pipecat` #6575** — MLX Whisper streaming emitted the same speech segment repeatedly. Filtering candidates by compression ratio turned a "sometimes" speech hallucination into a decidable check; more core fixes in the same framework cover await semantics, percentage/currency parsing, and UTF-8 config I/O.
 
 > **`NVIDIA/TransformerEngine` #3891** — The fused `cross_entropy` computed a zero denominator when an entire block was `-inf`, turning the loss into NaN and poisoning training. Keeping the denominator finite means an extreme batch no longer kills the run.
 
@@ -55,7 +55,7 @@ No "participated in" / "responsible for" — here is the problem, how it was loc
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-activity.svg">
-    <img src="./assets/pr-activity-light.svg" alt="Merged PRs by upstream repository" width="100%">
+    <img src="./assets/pr-activity-light.svg" alt="Core-code merged PRs by upstream repository" width="100%">
   </picture>
 </p>
 
@@ -63,16 +63,16 @@ No "participated in" / "responsible for" — here is the problem, how it was loc
 
 ## 🕒 Recently merged
 
-The six latest upstream merges — what was actually being changed this week.
+The six latest core-code merges in third-party upstream repos — what was actually being changed this week.
 
 | Repository | PR | Title | Merged |
 | --- | :---: | --- | :---: |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12-09 |
-| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 12-09 |
-| [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | docs: fix 5 cross-page anchors that point at ids Sphinx does not render | 12-08 |
-| [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2677](https://github.com/intel/neural-compressor/pull/2677) | docs: correct six docstring parameter names that no longer match | 12-02 |
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 12-01 |
-| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): create the artifacts parent directory before handing out outputs | 11-28 |
+| [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 12/15 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2666](https://github.com/intel/auto-round/pull/2666) | fix: re-saving into an existing directory fails on Windows | 12/15 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12/09 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 11/30 |
+| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11/28 |
+| [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 11/27 |
 
 <p align="center">
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_per_PR_records-all_clickable-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>

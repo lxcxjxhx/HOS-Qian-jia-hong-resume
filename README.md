@@ -27,7 +27,7 @@
 
 信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
 
-> **545** 条已合并 PR · 其中上游 **112** 条 / **49** 个仓库 · 数字由 Actions 每日从 GitHub API 重算
+> **53** 条第三方上游核心代码已合并 PR · **32** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
 
 <a id="s-tracks"></a>
 
@@ -38,8 +38,8 @@
 | 方向 | 一句话定位 | 主打证据 | PDF |
 | --- | --- | --- | :---: |
 | 🛡️ **Agent Security** | 会写扫描器、也懂 Agent 运行时边界的安全工程师 | pentestagent · strix · trivy · zaproxy · bearer · DefectDojo · SkillEvaluator | [PDF](./directions/agent-security/resume.pdf) |
-| 🤖 **Embodied AI** | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat ×15 · agent-framework ×8 · Isaac Lab · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
-| ⚙️ **AI Infra** | 在量化 / 算子 / 推理服务交界处定位缺陷的人 | llm-compressor ×11 · TransformerEngine · peft · neural-compressor · oneDNN | [PDF](./directions/ai-infra/resume.pdf) |
+| 🤖 **Embodied AI** | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat · agent-framework · Isaac Lab · FoldMobileGym | [PDF](./directions/embodied-ai/resume.pdf) |
+| ⚙️ **AI Infra** | 在量化 / 算子 / 推理服务交界处定位缺陷的人 | llm-compressor · TransformerEngine · peft · neural-compressor | [PDF](./directions/ai-infra/resume.pdf) |
 
 <a id="s-proof"></a>
 
@@ -47,7 +47,7 @@
 
 不靠「参与 / 负责」判断含金量：问题在哪、怎么定位、改完影响什么。
 
-> **`pipecat-ai/pipecat` #6575** — MLX Whisper 流式解码会把同一段语音重复吐出来。按压缩比过滤候选分段，把语音幻觉从「偶发」变成「可判定」；同框架另有 await 语义、可选依赖边界等 14 条修复。
+> **`pipecat-ai/pipecat` #6575** — MLX Whisper 流式解码会把同一段语音重复吐出来。按压缩比过滤候选分段，把语音幻觉从「偶发」变成「可判定」；同框架另有 await 语义、百分比与货币解析、UTF-8 配置读写等核心修复。
 
 > **`NVIDIA/TransformerEngine` #3891** — 融合 `cross_entropy` 在整块输入为 `-inf` 时，分母算出 0，loss 直接变 NaN 并污染后续训练。改为保持分母有限值，使极端 batch 不再炸训练。
 
@@ -64,16 +64,16 @@
 
 ## 🕒 最近合并
 
-自动取最近 6 条上游合并记录，也就是这周真实在改的东西。
+自动取最近 6 条第三方上游核心代码合并记录，也就是这周真实在改的东西。
 
 | 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
-| [intel/auto-round](https://github.com/intel/auto-round) | [#2704](https://github.com/intel/auto-round/pull/2704) | docs(calib_dataset): new-title-chinese tokenizer documents the wrong example field | 12/15 |
 | [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 12/15 |
-| [AgibotTech/genie_sim](https://github.com/AgibotTech/genie_sim) | [#212](https://github.com/AgibotTech/genie_sim/pull/212) | docs(benchmark): align get_quaternion_wxyz_from_rotation_matrix docstring with its signa | 12/11 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2666](https://github.com/intel/auto-round/pull/2666) | fix: re-saving into an existing directory fails on Windows | 12/15 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12/09 |
-| [NVIDIA/cccl](https://github.com/NVIDIA/cccl) | [#13111](https://github.com/NVIDIA/cccl/pull/13111) | docs(cuda.compute): correct the Args block of radix_sort and segmented_reduce | 12/09 |
-| [modelscope/ms-swift](https://github.com/modelscope/ms-swift) | [#10738](https://github.com/modelscope/ms-swift/pull/10738) | [docs] fix 5 cross-page anchors that point at ids the Sphinx build does not render | 12/08 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 11/30 |
+| [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11/28 |
+| [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 11/27 |
 
 <p align="center">
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_逐条_PR_记录-全部可点开-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>
@@ -142,6 +142,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-15 18:10 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-16 08:20 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
