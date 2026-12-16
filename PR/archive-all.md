@@ -2,7 +2,7 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：545
+- 全部已合并 PR：546
 - 第三方上游核心代码 PR：53
 
 | Repository | PR | Title | Merged |
@@ -72,6 +72,7 @@
 | [lxcxjxhx/BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | [#1](https://github.com/lxcxjxhx/BOS-FS/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#2](https://github.com/lxcxjxhx/BOS-NI/pull/2) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#1](https://github.com/lxcxjxhx/BOS-NI/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#252](https://github.com/lxcxjxhx/HOS-ARES/pull/252) | chore: 收口 B577–B614（tests 类型债清零 + 边界加固 + 状态总账校正） | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#251](https://github.com/lxcxjxhx/HOS-ARES/pull/251) | docs: 七次量具失误归纳成清单，并给清单自己加闸门 | 2026-11-27 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#250](https://github.com/lxcxjxhx/HOS-ARES/pull/250) | fix(agent): 多调用是**不可达代码**——上层支持、下层拒掉 | 2026-11-27 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#249](https://github.com/lxcxjxhx/HOS-ARES/pull/249) | test: 六套独立验证（只读审计 / 篡改检测 / 断点恢复 / 插件回滚 / 审批 / 黑板） | 2026-11-26 |
@@ -553,4 +554,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-16 00:20:22 UTC
+Last updated: 2026-12-16 01:31:39 UTC
