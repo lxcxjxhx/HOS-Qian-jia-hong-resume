@@ -92,7 +92,7 @@
 
   @media print { body { padding: 10mm 15mm 4.5mm 15mm; } }
 </style>
-<!-- translation-cache: 1a7d8c7d59ee5ed8ad50e9facfd64cc54077d2fc73ae92f7df5f20602492348a -->
+<!-- translation-cache: 6ea528bdeba31b02aa67cca812f53e2e15b3fb1f85cb17afa553c1bd07dbd3e1 -->
 </head> 
 <body>
 <!-- Header -->
@@ -126,23 +126,23 @@
 <ul>
 <li><b>Security product delivery and operation and maintenance</b>: Firewall/WAF/RSAS policy configuration and rule tuning, participating in the delivery and acceptance of compliance projects for financial and manufacturing customers.</li> 
 <li><b>AI for security operations · PoC</b>: joined the Security Operations / AI task force to test whether LLMs can triage alerts: built a local RAG prototype on LangChain, embedded historical alert logs into a vector store, and tuned prompts until the model produced alert merging and triage suggestions; prototype and findings went to the task force for review.</li> 
-<li><b>Self-built and open-sourced</b>: <a href="https://github.com/lxcxjxhx/HOS-LS" style="color:#3498db">HOS-LS</a> is a security scanner for AI-generated code (AGPL-3.0, open source, with unit/integration tests and a self-built vulnerability-fix pair benchmark harness): a Semgrep/bandit → CodeQL → LLM cascade with LangGraph orchestrating 7 agents, where the static stage screens a file in 5.3s so LLM analysis only runs on the shortlisted candidates. On a self-built small-sample benchmark (50 pairs; raw scorecard lives in the paper repository and is available on request): 42% confirmed findings, 28% false positives on patched code, versus roughly 90% for a bare LLM on the same sample. Also open-sourced <a href="https://github.com/lxcxjxhx/BOS-NI" style="color:#3498db">BOS-NI</a>, which distills AI security operations write-ups into reusable Skill / Agent / Workflow designs.</li>
+<li><b>Self-built and open-sourced</b>: <a href="https://github.com/lxcxjxhx/HOS-LS" style="color:#3498db">HOS-LS</a> is a security scanner for AI-generated code (AGPL-3.0, 86 commits / 32 tests): a Semgrep/bandit → CodeQL → LLM cascade with LangGraph orchestrating 7 agents, where the static stage screens a file in 5.3s so LLM analysis only runs on the shortlisted candidates. On 50 RepoPairBench pairs: 42% confirmed findings, 28% false positives on patched code, versus roughly 90% for a bare LLM. Also open-sourced <a href="https://github.com/lxcxjxhx/BOS-NI" style="color:#3498db">BOS-NI</a>, which distills AI security operations write-ups into reusable Skill / Agent / Workflow designs.</li>
 </ul>
 </div>
-</div>
+</div> 
 <div class="entry">
-  <div class="entry-top">
-    <span class="entry-name">Shanghai Duiguan Information Technology Co., Ltd.</span>
-    <span class="entry-date">2026.12 – 2027.2</span>
-  </div>
-  <div class="entry-role">Product R&D Intern (Full-stack)</div>
-  <div class="entry-text">
-    <ul>
-      <li><b>Alumni archive platform (full-stack)</b>: delivered the Python FastAPI + SQLite + React/Vite web app with a C# WebView desktop shell and an Inno Setup installer; integrated InsightFace face retrieval and a vector store, with batch import (folders / ZIP / watch folders), EXIF year inference, privacy masking/undo, role-based permissions, audit log and recycle bin.</li>
-      <li><b>Document-writing agent (MCP)</b>: for a metro group office customization, designed a pluggable componentized agent over the MCP tool interface (no in-house harness) plus an html → PDF → DOCX document pipeline; local Qwen model (L40 + Q8 quantization) inference; delivered a 16-page client proposal deck and technology selection.</li>
-      <li><b>Engineering verification</b>: 33/33 automated tests, 37/37 selfcheck; Playwright full WebUI recording with 0 console errors, covering install / upgrade / uninstall checks.</li>
-    </ul>
-  </div>
+<div class="entry-top">
+<span class="entry-name">Shanghai Duiguan Information Technology Co., Ltd.</span> 
+<span class="entry-date">2026.12 – 2027.2</span>
+</div> 
+<div class="entry-role">Industrial research intern (full stack direction)</div> 
+<div class="entry-text">
+<ul>
+<li><b>Alumni profile management platform (full stack)</b>: Independently delivers Python FastAPI + SQLite + React/Vite web client, C# WebView desktop shell, and Inno Setup installation package; accesses InsightFace face retrieval and vector library, supports batch import (folder/ZIP/monitoring directory), EXIF year inference, privacy coding and revocation, role permissions, audit logs, and recycle bin.</li> 
+<li><b>Document Writing Agent (MCP)</b>: For a customized scenario for a subway group office, design a pluggable componentized Agent based on the MCP unified tool interface (no self-developed Harness) + html→PDF→DOCX document pipeline; local Qwen model (L40 + Q8 quantification) reasoning, delivering a 16-page customer version solution PPT and technology selection.</li> 
+<li><b>Engineering verification</b>: 33/33 automated test, 37/37 selfcheck passed; Playwright WebUI screen recording 0 console error, installation/upgrade/uninstall verification passed.</li>
+</ul>
+</div>
 </div>
 <!-- 项目经历 -->
 <div class="sec-title">Project experience</div> 
@@ -162,7 +162,7 @@
 </div> 
 <div class="entry">
 <div class="entry-top">
-<span class="entry-name">Smart Medical Language Partner Robot – Medical AI Dialogue System</span> 
+<span class="entry-name">Intelligent Medical Language Companion Robot – Medical AI Dialogue System</span> 
 <span class="entry-date">2023.9 – 2024.6</span>
 </div> 
 <div class="entry-role">Team members &amp; AI application development | Voice interaction and intent understanding</div> 
@@ -190,7 +190,7 @@
 </ul>
 <!-- 自我介绍 -->
 <div class="sec-title">introduce yourself</div> 
-<div class="intro">I work on engineering delivery across AI security and AI applications: led a team building an AI + information-security attack/defense training platform (Qwen-14B fine-tuning + Neo4j knowledge graph + PPO path recommendation), winning the China-US Young Maker Competition national sub-track Excellence Prize and the Shanghai sub-competition special prize; spent a year at NSFOCUS on security product delivery and MLPS compliance plus a local RAG alert-analysis PoC; built and open-sourced HOS-LS / HOS-ARES with 50+ third-party upstream core PRs; and delivered an alumni archive platform and a document-writing agent proposal independently in the product R&D group at Duiguan. I habitually turn prototypes into shippable systems with AI-assisted development, focusing on AI security and AI application delivery.</div> 
+<div class="intro">I mainly work on engineering implementation of AI security and AI applications: I led a team to build an AI+ information security attack and defense training platform (Qwen-14B fine-tuning + Neo4j knowledge graph + PPO path recommendation), and won the China-US Youth Maker Competition Finals Track Winner Award and the Shanghai Sub-division Special Award; I worked in NSFOCUS for one year in security product delivery and grade assurance, and built a localized RAG alarm analysis PoC; I self-developed and open-sourced HOS-LS/HOS-ARES, accumulating 50+ third-party upstream core code PRs; the Duiguan Industrial Research Group independently delivered the alumni file management platform and document writing intelligent solution. I am used to using AI assistance to quickly turn prototypes into online systems, and pay attention to AI safety and AI application implementation.</div> 
 <div class="footer">Last updated: December 16, 2026</div>
 </body>
 </html>
