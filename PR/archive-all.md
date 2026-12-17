@@ -2,7 +2,7 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：580
+- 全部已合并 PR：607
 - 第三方上游核心代码 PR：53
 
 | Repository | PR | Title | Merged |
@@ -72,6 +72,18 @@
 | [lxcxjxhx/BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | [#1](https://github.com/lxcxjxhx/BOS-FS/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#2](https://github.com/lxcxjxhx/BOS-NI/pull/2) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#1](https://github.com/lxcxjxhx/BOS-NI/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#271](https://github.com/lxcxjxhx/HOS-ARES/pull/271) | feat(spike): 补齐 G6 SQLite 持久化对比 | 2026-12-17 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#270](https://github.com/lxcxjxhx/HOS-ARES/pull/270) | feat(spike): 补齐 G6 报告 JSON 合同校验 | 2026-12-17 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#269](https://github.com/lxcxjxhx/HOS-ARES/pull/269) | feat(spike): 建立 Go/Rust G6 最小内核部分实现 | 2026-12-17 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#268](https://github.com/lxcxjxhx/HOS-ARES/pull/268) | docs(rewrite): 记录 G6 工具链预检结果 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#267](https://github.com/lxcxjxhx/HOS-ARES/pull/267) | docs(rewrite): 制定 G6 Go/Rust spike 评估计划 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#266](https://github.com/lxcxjxhx/HOS-ARES/pull/266) | feat(compat): 建立 G6 兼容性语料首批 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#265](https://github.com/lxcxjxhx/HOS-ARES/pull/265) | feat(contracts): 收口 G3 平台清单与产物合同 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#264](https://github.com/lxcxjxhx/HOS-ARES/pull/264) | feat(contracts): 补齐 G3 第二批机器契约 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#263](https://github.com/lxcxjxhx/HOS-ARES/pull/263) | feat(contracts): 冻结 G3 首批对外 schema | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#262](https://github.com/lxcxjxhx/HOS-ARES/pull/262) | docs(release): 归档 v0.5.1 发布证据并补 install-dev | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#261](https://github.com/lxcxjxhx/HOS-ARES/pull/261) | chore(release): 准备 v0.5.1 补丁发布 | 2026-12-16 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#260](https://github.com/lxcxjxhx/HOS-ARES/pull/260) | docs(plan): 增加旧版收口门与 Rust/Go 重写 ADR | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#259](https://github.com/lxcxjxhx/HOS-ARES/pull/259) | feat(demo): 增加全功能模块实际断言与录屏第六幕 | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#258](https://github.com/lxcxjxhx/HOS-ARES/pull/258) | chore(release): 建立 R00F00SP00 版本规范与可校验发布门禁 | 2026-12-16 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#257](https://github.com/lxcxjxhx/HOS-ARES/pull/257) | chore(release): 对齐 v0.5.0 版本并补发布说明 | 2026-12-16 |
@@ -342,6 +354,20 @@
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#19](https://github.com/lxcxjxhx/HOS-Forge/pull/19) | feat(mcp-server): extract hardcoded service names to config.yaml | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#18](https://github.com/lxcxjxhx/HOS-Forge/pull/18) | chore(hosforge): add pyproject.toml and improve code quality | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#17](https://github.com/lxcxjxhx/HOS-Forge/pull/17) | fix: Windows compatibility issues in file encoding and SQLite path | 2026-07-25 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#108](https://github.com/lxcxjxhx/HOS-LS/pull/108) | test(smoke): 支持已安装二进制与可选真实 AI 验证（R00F00SP01） | 2026-12-17 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#107](https://github.com/lxcxjxhx/HOS-LS/pull/107) | docs(rewrite): 标记 P6 切流与 Go v0.0.1 发布完成（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#106](https://github.com/lxcxjxhx/HOS-LS/pull/106) | fix(release): Go 发布二进制使用唯一平台文件名（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#105](https://github.com/lxcxjxhx/HOS-LS/pull/105) | release(go): P6 Go v0.0.1 / R00F00SP01 切流与旧 Python 退场 | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#104](https://github.com/lxcxjxhx/HOS-LS/pull/104) | docs(demo): P5c 数据驱动 Go 功能演示视频（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#103](https://github.com/lxcxjxhx/HOS-LS/pull/103) | feat(go): P5b parity 收口——依赖扫描与 SAST 工作流接入（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#102](https://github.com/lxcxjxhx/HOS-LS/pull/102) | build(go): P5a 候选构建、校验和与 Go 功能 smoke（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#101](https://github.com/lxcxjxhx/HOS-LS/pull/101) | feat(go): P4 MCP stdio、受控工具与 Skill 包（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#100](https://github.com/lxcxjxhx/HOS-LS/pull/100) | feat(go): P3c 独立 AI 验证、audit 工作流与 baseline（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#99](https://github.com/lxcxjxhx/HOS-LS/pull/99) | feat(go): P3b 只读工具、外部 SAST 适配与 OpenAI provider（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#98](https://github.com/lxcxjxhx/HOS-LS/pull/98) | feat(go): P3a Harness 核心（事件/工件/恢复/工具注册，R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#97](https://github.com/lxcxjxhx/HOS-LS/pull/97) | feat(go): P2 确定性静态扫描、内置规则与报告（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#96](https://github.com/lxcxjxhx/HOS-LS/pull/96) | feat(go): P1 Go 骨架、严格配置与领域契约（R00F00SP01） | 2026-12-16 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#95](https://github.com/lxcxjxhx/HOS-LS/pull/95) | docs(rewrite): R00F00SP01 Go Harness-first 重写调研与规划（P0） | 2026-12-16 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#94](https://github.com/lxcxjxhx/HOS-LS/pull/94) | fix(test): 移除演示硬编码并补齐 Pure-AI 端到端实测（v0.3.16 / R00F03SP16） | 2026-12-16 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#93](https://github.com/lxcxjxhx/HOS-LS/pull/93) | test(functional): 全功能模块实际测试与演示录制（v0.3.15 / R00F03SP15） | 2026-12-16 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#92](https://github.com/lxcxjxhx/HOS-LS/pull/92) | feat(analyzers): 扩充依赖供应链目录并检测换位拼写（#70，v0.3.14） | 2026-12-16 |
@@ -430,6 +456,7 @@
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#3](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/3) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#2](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/2) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#1](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/1) | 代码质量优化与 Bug 修复（第 1 轮） | 2026-07-21 |
+| [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#32](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/32) | docs(resume): add Shanghai Duiguan product-R&D experience and expand self-intro | 2026-12-17 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#31](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/31) | docs(resume): drop stale HOS-LS commit/test counts and qualify benchmark wording | 2026-12-16 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#30](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/30) | feat(resume): 收掉智医项目重复表述, 充实代码实现描述 | 2026-10-22 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#29](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/29) | feat(resume): 智医项目补回产品主线并修正赛事名 | 2026-10-22 |
@@ -588,4 +615,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-16 10:56:31 UTC
+Last updated: 2026-12-17 04:33:16 UTC
