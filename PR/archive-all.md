@@ -2,13 +2,14 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：607
-- 第三方上游核心代码 PR：53
+- 全部已合并 PR：626
+- 第三方上游核心代码 PR：55
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
 | [AgibotTech/genie_sim](https://github.com/AgibotTech/genie_sim) | [#212](https://github.com/AgibotTech/genie_sim/pull/212) | docs(benchmark): align get_quaternion_wxyz_from_rotation_matrix docstring with its signature | 2026-12-11 |
 | [Bearer/bearer](https://github.com/Bearer/bearer) | [#2007](https://github.com/Bearer/bearer/pull/2007) | fix: use %w for error wrapping in scan command | 2026-07-29 |
+| [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#16966](https://github.com/DefectDojo/django-DefectDojo/pull/16966) | docs: name the two arguments these docstrings actually take | 2026-12-17 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15430](https://github.com/DefectDojo/django-DefectDojo/pull/15430) | fix: replace bare except with specific exception types | 2026-07-30 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15391](https://github.com/DefectDojo/django-DefectDojo/pull/15391) | fix: add missing return after exception in GitHub issue handlers | 2026-07-29 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#86](https://github.com/GH05TCREW/pentestagent/pull/86) | fix: use context manager for tarfile operations in DockerRuntime | 2026-07-30 |
@@ -51,6 +52,10 @@
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3392](https://github.com/huggingface/peft/pull/3392) | docs: fix missing torch import and variable name in README examples | 2026-07-06 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2695](https://github.com/intel/auto-round/pull/2695) | fix: read and write HF model config files as UTF-8 | 2026-12-17 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2667](https://github.com/intel/auto-round/pull/2667) | fix: stop the SYCL build from taking the build host ISA | 2026-12-17 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2644](https://github.com/intel/auto-round/pull/2644) | fix: mask the packed tail in the transposed fused triton matmul | 2026-12-17 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2638](https://github.com/intel/auto-round/pull/2638) | docs: align two data-type docstrings with the signatures they document | 2026-12-17 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2704](https://github.com/intel/auto-round/pull/2704) | docs(calib_dataset): new-title-chinese tokenizer documents the wrong example field | 2026-12-15 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2703](https://github.com/intel/auto-round/pull/2703) | docs(calib_dataset): five docstrings say `data_name`, the parameter is `dataset_name` | 2026-12-15 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2702](https://github.com/intel/auto-round/pull/2702) | docs(export): stop documenting a `backend` parameter that does not exist | 2026-12-15 |
@@ -72,6 +77,11 @@
 | [lxcxjxhx/BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | [#1](https://github.com/lxcxjxhx/BOS-FS/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#2](https://github.com/lxcxjxhx/BOS-NI/pull/2) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#1](https://github.com/lxcxjxhx/BOS-NI/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#276](https://github.com/lxcxjxhx/HOS-ARES/pull/276) | feat(go): 增加 SQLite 审批命令与拒绝路径 | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#275](https://github.com/lxcxjxhx/HOS-ARES/pull/275) | feat(go): 建立产品模块阶段 0 doctor 壳 | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#274](https://github.com/lxcxjxhx/HOS-ARES/pull/274) | docs(adr): 完成 G6 语言决策并选择 Go | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#273](https://github.com/lxcxjxhx/HOS-ARES/pull/273) | feat(spike): 对齐 G6 报告 manifest 合同 | 2026-12-17 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#272](https://github.com/lxcxjxhx/HOS-ARES/pull/272) | docs(rewrite): 记录 G6 候选原始测量 | 2026-12-17 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#271](https://github.com/lxcxjxhx/HOS-ARES/pull/271) | feat(spike): 补齐 G6 SQLite 持久化对比 | 2026-12-17 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#270](https://github.com/lxcxjxhx/HOS-ARES/pull/270) | feat(spike): 补齐 G6 报告 JSON 合同校验 | 2026-12-17 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#269](https://github.com/lxcxjxhx/HOS-ARES/pull/269) | feat(spike): 建立 Go/Rust G6 最小内核部分实现 | 2026-12-17 |
@@ -354,6 +364,15 @@
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#19](https://github.com/lxcxjxhx/HOS-Forge/pull/19) | feat(mcp-server): extract hardcoded service names to config.yaml | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#18](https://github.com/lxcxjxhx/HOS-Forge/pull/18) | chore(hosforge): add pyproject.toml and improve code quality | 2026-07-25 |
 | [lxcxjxhx/HOS-Forge](https://github.com/lxcxjxhx/HOS-Forge) | [#17](https://github.com/lxcxjxhx/HOS-Forge/pull/17) | fix: Windows compatibility issues in file encoding and SQLite path | 2026-07-25 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#117](https://github.com/lxcxjxhx/HOS-LS/pull/117) | release(go): v0.3.0 MCP harness result | 2026-12-18 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#116](https://github.com/lxcxjxhx/HOS-LS/pull/116) | feat(mcp): add read-only harness result tool | 2026-12-18 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#115](https://github.com/lxcxjxhx/HOS-LS/pull/115) | release(go): v0.2.0 stored harness reports | 2026-12-18 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#114](https://github.com/lxcxjxhx/HOS-LS/pull/114) | feat(harness): render reports from stored run results | 2026-12-18 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#113](https://github.com/lxcxjxhx/HOS-LS/pull/113) | release(go): v0.1.0 harness observation and resume | 2026-12-17 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#112](https://github.com/lxcxjxhx/HOS-LS/pull/112) | feat(mcp): add read-only harness list and replay tools | 2026-12-17 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#111](https://github.com/lxcxjxhx/HOS-LS/pull/111) | feat(harness): add read-only run list and replay | 2026-12-17 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#110](https://github.com/lxcxjxhx/HOS-LS/pull/110) | feat(harness): unify built-in tool registry and audit resume | 2026-12-17 |
+| [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#109](https://github.com/lxcxjxhx/HOS-LS/pull/109) | docs(harness): add H4 productization plan | 2026-12-17 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#108](https://github.com/lxcxjxhx/HOS-LS/pull/108) | test(smoke): 支持已安装二进制与可选真实 AI 验证（R00F00SP01） | 2026-12-17 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#107](https://github.com/lxcxjxhx/HOS-LS/pull/107) | docs(rewrite): 标记 P6 切流与 Go v0.0.1 发布完成（R00F00SP01） | 2026-12-16 |
 | [lxcxjxhx/HOS-LS](https://github.com/lxcxjxhx/HOS-LS) | [#106](https://github.com/lxcxjxhx/HOS-LS/pull/106) | fix(release): Go 发布二进制使用唯一平台文件名（R00F00SP01） | 2026-12-16 |
@@ -615,4 +634,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-17 04:33:16 UTC
+Last updated: 2026-12-18 03:50:37 UTC

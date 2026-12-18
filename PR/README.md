@@ -4,9 +4,9 @@
 
 ## Summary
 
-- **核心代码 PR（第三方上游，已合并）**: 53
+- **核心代码 PR（第三方上游，已合并）**: 55
 - **仓库**: 32
-- **统计截止**: 2026-12-17 04:33 UTC
+- **统计截止**: 2026-12-18 03:50 UTC
 
 **口径**：作者本人提交、已在第三方仓库（非 lxcxjxhx/*）合并、且改动了可观察运行行为的 PR；
 计入 fix / feat / perf / 行为修复型 refactor；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、
@@ -45,6 +45,8 @@
 | [higress-group/higress](https://github.com/higress-group/higress) | [#5283](https://github.com/higress-group/higress/pull/5283) | fix(frontend-gray): check skippedByHeaders before rewrite.host | 2026-11-07 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2695](https://github.com/intel/auto-round/pull/2695) | fix: read and write HF model config files as UTF-8 | 2026-12-17 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2644](https://github.com/intel/auto-round/pull/2644) | fix: mask the packed tail in the transposed fused triton matmul | 2026-12-17 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2666](https://github.com/intel/auto-round/pull/2666) | fix: re-saving into an existing directory fails on Windows | 2026-12-15 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2652](https://github.com/intel/neural-compressor/pull/2652) | fix: report auto-tune relative loss against `abs(baseline)` | 2026-11-24 |
 | [intel/neural-compressor](https://github.com/intel/neural-compressor) | [#2526](https://github.com/intel/neural-compressor/pull/2526) | fix: use context managers for file I/O to prevent resource leaks | 2026-07-20 |
@@ -78,7 +80,7 @@
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-17 04:33:16 UTC
+Last updated: 2026-12-18 03:50:37 UTC
 
 ---
 
