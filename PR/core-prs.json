@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 03:50:37 UTC",
-  "count": 55,
+  "generated_at": "2026-12-19 03:45:52 UTC",
+  "count": 58,
   "repos": 32,
   "prs": [
     {
@@ -65,6 +65,13 @@
       "title": "perf: 优化性能、修复 SHA-256 Int32Array 问题与列索引算法",
       "url": "https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/3",
       "merged_at": "2026-07-20T14:51:39Z"
+    },
+    {
+      "repo": "MoyLab/scislop-scan",
+      "number": 8,
+      "title": "feat(probe): 识别纯矢量图件，避免零位图误扣（TikZ/PGFPlots/matplotlib）",
+      "url": "https://github.com/MoyLab/scislop-scan/pull/8",
+      "merged_at": "2026-12-18T14:55:43Z"
     },
     {
       "repo": "MoyLab/scislop-scan",
@@ -359,6 +366,20 @@
       "title": "fix(config): read and write model config JSON as UTF-8",
       "url": "https://github.com/vllm-project/compressed-tensors/pull/1038",
       "merged_at": "2026-11-27T00:51:59Z"
+    },
+    {
+      "repo": "vllm-project/llm-compressor",
+      "number": 3558,
+      "title": "fix: stop MoEConfig.from_config from writing back to the config",
+      "url": "https://github.com/vllm-project/llm-compressor/pull/3558",
+      "merged_at": "2026-12-18T06:37:32Z"
+    },
+    {
+      "repo": "vllm-project/llm-compressor",
+      "number": 3575,
+      "title": "fix(core): make a repeat initialize() a no-op that returns []",
+      "url": "https://github.com/vllm-project/llm-compressor/pull/3575",
+      "merged_at": "2026-12-18T06:25:29Z"
     },
     {
       "repo": "vllm-project/llm-compressor",

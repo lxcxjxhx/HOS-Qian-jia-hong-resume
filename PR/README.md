@@ -4,9 +4,9 @@
 
 ## Summary
 
-- **核心代码 PR（第三方上游，已合并）**: 55
+- **核心代码 PR（第三方上游，已合并）**: 58
 - **仓库**: 32
-- **统计截止**: 2026-12-18 03:50 UTC
+- **统计截止**: 2026-12-19 03:45 UTC
 
 **口径**：作者本人提交、已在第三方仓库（非 lxcxjxhx/*）合并、且改动了可观察运行行为的 PR；
 计入 fix / feat / perf / 行为修复型 refactor；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、
@@ -25,6 +25,7 @@
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#2](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/2) | refactor: 提取翻译/配置常量、清理依赖、启用严格模式并添加错误边界 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#1](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/1) | fix: 修复内存泄漏、无效CSS类名、重复常量及文件验证问题 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#3](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/3) | perf: 优化性能、修复 SHA-256 Int32Array 问题与列索引算法 | 2026-07-20 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#8](https://github.com/MoyLab/scislop-scan/pull/8) | feat(probe): 识别纯矢量图件，避免零位图误扣（TikZ/PGFPlots/matplotlib） | 2026-12-18 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#4](https://github.com/MoyLab/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#2](https://github.com/MoyLab/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
@@ -67,6 +68,8 @@
 | [slimm609/checksec](https://github.com/slimm609/checksec) | [#349](https://github.com/slimm609/checksec/pull/349) | Fix: handle value 2 for kernel.unprivileged_bpf_disabled (Issue #347) | 2026-07-09 |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | [#7138](https://github.com/unslothai/unsloth/pull/7138) | Fix bare except clauses and remove duplicate MAX_FUSED_SIZE definition | 2026-07-15 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3558](https://github.com/vllm-project/llm-compressor/pull/3558) | fix: stop MoEConfig.from_config from writing back to the config | 2026-12-18 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3575](https://github.com/vllm-project/llm-compressor/pull/3575) | fix(core): make a repeat initialize() a no-op that returns [] | 2026-12-18 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 2026-11-30 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3557](https://github.com/vllm-project/llm-compressor/pull/3557) | fix: infer the router score function of GLM MoE models from model_type | 2026-11-21 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3486](https://github.com/vllm-project/llm-compressor/pull/3486) | fix(core): drop the dead apply entry from __all__ | 2026-11-10 |
@@ -80,7 +83,7 @@
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-18 03:50:37 UTC
+Last updated: 2026-12-19 03:45:52 UTC
 
 ---
 

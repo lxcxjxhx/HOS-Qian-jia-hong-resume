@@ -27,7 +27,7 @@
 
 信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
 
-> **55** 条第三方上游核心代码已合并 PR · **32** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
+> **58** 条第三方上游核心代码已合并 PR · **32** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
 
 <a id="s-tracks"></a>
 
@@ -68,10 +68,10 @@
 
 | 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#8](https://github.com/MoyLab/scislop-scan/pull/8) | feat(probe): 识别纯矢量图件，避免零位图误扣（TikZ/PGFPlots/matplotlib） | 12/18 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3575](https://github.com/vllm-project/llm-compressor/pull/3575) | fix(core): make a repeat initialize() a no-op that returns [] | 12/18 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2695](https://github.com/intel/auto-round/pull/2695) | fix: read and write HF model config files as UTF-8 | 12/17 |
 | [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 12/15 |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 12/09 |
-| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 11/30 |
 | [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11/28 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 11/27 |
 
@@ -142,6 +142,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-18 03:51 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-19 03:46 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>

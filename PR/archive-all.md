@@ -2,8 +2,8 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：626
-- 第三方上游核心代码 PR：55
+- 全部已合并 PR：633
+- 第三方上游核心代码 PR：58
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
@@ -18,6 +18,7 @@
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#2](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/2) | refactor: 提取翻译/配置常量、清理依赖、启用严格模式并添加错误边界 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#1](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/1) | fix: 修复内存泄漏、无效CSS类名、重复常量及文件验证问题 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#3](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/3) | perf: 优化性能、修复 SHA-256 Int32Array 问题与列索引算法 | 2026-07-20 |
+| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#8](https://github.com/MoyLab/scislop-scan/pull/8) | feat(probe): 识别纯矢量图件，避免零位图误扣（TikZ/PGFPlots/matplotlib） | 2026-12-18 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#4](https://github.com/MoyLab/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
 | [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#2](https://github.com/MoyLab/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
@@ -77,6 +78,10 @@
 | [lxcxjxhx/BOS-FS](https://github.com/lxcxjxhx/BOS-FS) | [#1](https://github.com/lxcxjxhx/BOS-FS/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#2](https://github.com/lxcxjxhx/BOS-NI/pull/2) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/BOS-NI](https://github.com/lxcxjxhx/BOS-NI) | [#1](https://github.com/lxcxjxhx/BOS-NI/pull/1) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#280](https://github.com/lxcxjxhx/HOS-ARES/pull/280) | feat(go): 实现 Windows 真实 Job Object 执行隔离 | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#279](https://github.com/lxcxjxhx/HOS-ARES/pull/279) | feat(go): 增加 selfcheck 对照 harness 并关闭阶段 0 | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#278](https://github.com/lxcxjxhx/HOS-ARES/pull/278) | feat(go): 增加诚实报告隔离档位的 exec 命令 | 2026-12-18 |
+| [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#277](https://github.com/lxcxjxhx/HOS-ARES/pull/277) | feat(go): 增加 capsule 证据链命令 | 2026-12-18 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#276](https://github.com/lxcxjxhx/HOS-ARES/pull/276) | feat(go): 增加 SQLite 审批命令与拒绝路径 | 2026-12-18 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#275](https://github.com/lxcxjxhx/HOS-ARES/pull/275) | feat(go): 建立产品模块阶段 0 doctor 壳 | 2026-12-18 |
 | [lxcxjxhx/HOS-ARES](https://github.com/lxcxjxhx/HOS-ARES) | [#274](https://github.com/lxcxjxhx/HOS-ARES/pull/274) | docs(adr): 完成 G6 语言决策并选择 Go | 2026-12-18 |
@@ -619,6 +624,8 @@
 | [uxlfoundation/oneDNN](https://github.com/uxlfoundation/oneDNN) | [#6432](https://github.com/uxlfoundation/oneDNN/pull/6432) | doc: remove a stale @param from decompress_reg | 2026-11-05 |
 | [uxlfoundation/oneDNN](https://github.com/uxlfoundation/oneDNN) | [#6415](https://github.com/uxlfoundation/oneDNN/pull/6415) | doc: fix broken image paths in memory formats guide | 2026-11-04 |
 | [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 2026-11-27 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3558](https://github.com/vllm-project/llm-compressor/pull/3558) | fix: stop MoEConfig.from_config from writing back to the config | 2026-12-18 |
+| [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3575](https://github.com/vllm-project/llm-compressor/pull/3575) | fix(core): make a repeat initialize() a no-op that returns [] | 2026-12-18 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3571](https://github.com/vllm-project/llm-compressor/pull/3571) | docs: name the parameters three docstrings actually take | 2026-12-01 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3572](https://github.com/vllm-project/llm-compressor/pull/3572) | fix(recipe): read and write recipe files as UTF-8 | 2026-11-30 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3573](https://github.com/vllm-project/llm-compressor/pull/3573) | style(typing): use PEP 585 generics for the remaining annotations | 2026-11-30 |
@@ -634,4 +641,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-18 03:50:37 UTC
+Last updated: 2026-12-19 03:45:52 UTC
