@@ -4,9 +4,9 @@
 
 ## Summary
 
-- **核心代码 PR（第三方上游，已合并）**: 58
-- **仓库**: 32
-- **统计截止**: 2026-12-21 03:51 UTC
+- **核心代码 PR（第三方上游，已合并）**: 61
+- **仓库**: 31
+- **统计截止**: 2026-12-22 05:26 UTC
 
 **口径**：作者本人提交、已在第三方仓库（非 lxcxjxhx/*）合并、且改动了可观察运行行为的 PR；
 计入 fix / feat / perf / 行为修复型 refactor；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、
@@ -19,16 +19,16 @@
 | [Bearer/bearer](https://github.com/Bearer/bearer) | [#2007](https://github.com/Bearer/bearer/pull/2007) | fix: use %w for error wrapping in scan command | 2026-07-29 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15430](https://github.com/DefectDojo/django-DefectDojo/pull/15430) | fix: replace bare except with specific exception types | 2026-07-30 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15391](https://github.com/DefectDojo/django-DefectDojo/pull/15391) | fix: add missing return after exception in GitHub issue handlers | 2026-07-29 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#120](https://github.com/GH05TCREW/pentestagent/pull/120) | fix(memory): reuse cached summary and summarize only newly aged messages | 2026-12-22 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#119](https://github.com/GH05TCREW/pentestagent/pull/119) | fix(llm): preserve reasoning_content across turns | 2026-12-21 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#118](https://github.com/GH05TCREW/pentestagent/pull/118) | fix(workspaces): fail closed on empty active workspace marker | 2026-12-21 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#117](https://github.com/GH05TCREW/pentestagent/pull/117) | fix(memory): reuse cached summary and summarize only newly older messages | 2026-12-21 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#86](https://github.com/GH05TCREW/pentestagent/pull/86) | fix: use context manager for tarfile operations in DockerRuntime | 2026-07-30 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#82](https://github.com/GH05TCREW/pentestagent/pull/82) | fix: add parameter validation for timeout and max_retries | 2026-07-07 |
 | [HughYau/qiushi-skill](https://github.com/HughYau/qiushi-skill) | [#66](https://github.com/HughYau/qiushi-skill/pull/66) | fix(validate): 双向校验 commands/、缺失 hook 走 errors[]、扩展 markdown 链接校验覆盖 | 2026-10-01 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#2](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/2) | refactor: 提取翻译/配置常量、清理依赖、启用严格模式并添加错误边界 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#1](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/1) | fix: 修复内存泄漏、无效CSS类名、重复常量及文件验证问题 | 2026-07-20 |
 | [MoonNightSkytoyou/excel-masking-tool](https://github.com/MoonNightSkytoyou/excel-masking-tool) | [#3](https://github.com/MoonNightSkytoyou/excel-masking-tool/pull/3) | perf: 优化性能、修复 SHA-256 Int32Array 问题与列索引算法 | 2026-07-20 |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#8](https://github.com/MoyLab/scislop-scan/pull/8) | feat(probe): 识别纯矢量图件，避免零位图误扣（TikZ/PGFPlots/matplotlib） | 2026-12-18 |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#5](https://github.com/MoyLab/scislop-scan/pull/5) | chore: add CI, flag degraded probe signals, fix small drift | 2026-12-09 |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#4](https://github.com/MoyLab/scislop-scan/pull/4) | fix(citations): stop scoring rate-limit/timeout failures as fake references | 2026-12-09 |
-| [MoyLab/scislop-scan](https://github.com/MoyLab/scislop-scan) | [#2](https://github.com/MoyLab/scislop-scan/pull/2) | fix(probe): tolerate unparseable PDFs in batch cross-comparison | 2026-12-09 |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | [#447](https://github.com/NVIDIA/SkillEvaluator/pull/447) | fix(quality): share quality default across CLI and library gates | 2026-11-13 |
 | [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine) | [#3891](https://github.com/NVIDIA/TransformerEngine/pull/3891) | fix(cross_entropy): keep the denominator finite when a block is entirely `-inf` | 2026-11-23 |
 | [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 2026-11-28 |
@@ -46,6 +46,9 @@
 | [higress-group/higress](https://github.com/higress-group/higress) | [#5283](https://github.com/higress-group/higress/pull/5283) | fix(frontend-gray): check skippedByHeaders before rewrite.host | 2026-11-07 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2776](https://github.com/intel/auto-round/pull/2776) | fix: apply Gemma4 replay handling to text-only configs | 2026-12-22 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2639](https://github.com/intel/auto-round/pull/2639) | fix: keep the triton autotuner from raising when two configs tie | 2026-12-21 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2641](https://github.com/intel/auto-round/pull/2641) | fix: wrap GPTQ's -1 group marker in the fused triton matmul | 2026-12-21 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2695](https://github.com/intel/auto-round/pull/2695) | fix: read and write HF model config files as UTF-8 | 2026-12-17 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2644](https://github.com/intel/auto-round/pull/2644) | fix: mask the packed tail in the transposed fused triton matmul | 2026-12-17 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2666](https://github.com/intel/auto-round/pull/2666) | fix: re-saving into an existing directory fails on Windows | 2026-12-15 |
@@ -83,7 +86,7 @@
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-21 03:51:47 UTC
+Last updated: 2026-12-22 05:26:32 UTC
 
 ---
 
