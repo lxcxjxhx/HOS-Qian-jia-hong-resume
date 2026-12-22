@@ -2,7 +2,7 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：638
+- 全部已合并 PR：639
 - 第三方上游核心代码 PR：61
 
 | Repository | PR | Title | Merged |
@@ -54,6 +54,7 @@
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3392](https://github.com/huggingface/peft/pull/3392) | docs: fix missing torch import and variable name in README examples | 2026-07-06 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2643](https://github.com/intel/auto-round/pull/2643) | test: check the fused triton matmul against a plain-torch reference | 2026-12-22 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2642](https://github.com/intel/auto-round/pull/2642) | test: add K-tail parity tests for the fused triton matmul | 2026-12-22 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2776](https://github.com/intel/auto-round/pull/2776) | fix: apply Gemma4 replay handling to text-only configs | 2026-12-22 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2639](https://github.com/intel/auto-round/pull/2639) | fix: keep the triton autotuner from raising when two configs tie | 2026-12-21 |
@@ -646,4 +647,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-22 05:26:32 UTC
+Last updated: 2026-12-22 14:45:06 UTC
