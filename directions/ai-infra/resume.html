@@ -28,7 +28,7 @@
 <hr class="divider">
 
 <div class="sec-title">个 人 定 位</div>
-<p class="intro">面向训练与推理基础设施的上游贡献者：vLLM 量化栈（llm-compressor、compressed-tensors、neural-compressor、auto-round）、参数高效微调（peft）、GPU 算子数值（TransformerEngine）、算子库（ROCm rocm-libraries），训练框架侧在 axolotl / unsloth 有核心修复。第三方上游核心代码已合并 PR 53 条、覆盖 32 个仓库；《vLLM 生产级 LLM 推理引擎实战》70 篇作者。</p>
+<p class="intro">面向训练与推理基础设施的上游贡献者：vLLM 量化栈（llm-compressor、compressed-tensors、neural-compressor、auto-round）、参数高效微调（peft）、GPU 算子数值（TransformerEngine）、算子库（ROCm rocm-libraries），训练框架侧在 axolotl / unsloth 有核心修复。第三方上游核心代码已合并 PR 61 条、覆盖 31 个仓库；《vLLM 生产级 LLM 推理引擎实战》70 篇作者。</p>
 
 <div class="sec-title">方 向 匹 配 亮 点</div>
 <div class="skill"><b>量化与压缩：</b>llm-compressor recipe 流水线（GPTQ / AWQ / SmoothQuant / AutoRound）、GLM MoE 路由打分函数按 <code>model_type</code> 推断、量化配置与精度回归；compressed-tensors 配置跨平台读写；蒸馏与端侧压缩落地。</div>
@@ -43,6 +43,7 @@
   <li><span class="pr-tag">peft</span>删除 LoRA <code>get_delta_weight</code> 死代码，修正 merge 时 dtype 不一致 · <a href="https://github.com/huggingface/peft/pull/3396">#3396</a></li>
   <li><span class="pr-tag">neural-compressor</span>auto-tune 相对损失改为对 <code>abs(baseline)</code> 计算，负基线不再误判收敛 · <a href="https://github.com/intel/neural-compressor/pull/2652">#2652</a></li>
   <li><span class="pr-tag">compressed-tensors</span>config 统一 UTF-8 · <a href="https://github.com/vllm-project/compressed-tensors/pull/1038">#1038</a>；<span class="pr-tag">auto-round</span>重新保存到已存在目录在 Windows 上失败 · <a href="https://github.com/intel/auto-round/pull/2666">#2666</a></li>
+  <li><span class="pr-tag">auto-round</span>Gemma 4 纯文本配置补齐量化回放与可变块形状处理 · <a href="https://github.com/intel/auto-round/pull/2776">#2776</a></li>
   <li><span class="pr-tag">生态</span><span class="pr-tag">dolphinscheduler</span>日期偏移改用日历运算，DST 切换不再错位 · <a href="https://github.com/apache/dolphinscheduler/pull/18752">#18752</a>；<span class="pr-tag">ROCm</span>移除从未定义的 profiling API · <a href="https://github.com/ROCm/rocm-libraries/pull/16702">#16702</a></li>
 </ul>
 
@@ -69,7 +70,7 @@
 <div class="skill"><b>工程能力：</b>量化与蒸馏、显存 / 吞吐调优、多机多卡训练排障、CUDA / WSL2 / uv 环境构建、CI 与 lint 基线维护</div>
 <div class="skill"><b>证　书：</b>CET-4 / CET-6、计算机一级、网络安全应急响应（中级）；阿里云专家博主、华为云专家博主、腾讯云创作之星</div>
 
-<div class="footer">最后更新：2026-12-16　|　数据口径：第三方上游核心代码已合并 PR 53 条 / 32 个仓库（截止 2026-12-16）</div>
+<div class="footer">最后更新：2026-12-22　|　数据口径：第三方上游核心代码已合并 PR 61 条 / 31 个仓库（截止 2026-12-22）</div>
 
 </body>
 </html>
