@@ -2,8 +2,8 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：639
-- 第三方上游核心代码 PR：61
+- 全部已合并 PR：640
+- 第三方上游核心代码 PR：62
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
@@ -12,6 +12,7 @@
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#16966](https://github.com/DefectDojo/django-DefectDojo/pull/16966) | docs: name the two arguments these docstrings actually take | 2026-12-17 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15430](https://github.com/DefectDojo/django-DefectDojo/pull/15430) | fix: replace bare except with specific exception types | 2026-07-30 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15391](https://github.com/DefectDojo/django-DefectDojo/pull/15391) | fix: add missing return after exception in GitHub issue handlers | 2026-07-29 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#123](https://github.com/GH05TCREW/pentestagent/pull/123) | fix(scope): check hosts embedded in terminal command strings | 2026-12-23 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#121](https://github.com/GH05TCREW/pentestagent/pull/121) | fix(workspace): fail closed when the active workspace marker is empty | 2026-12-22 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#120](https://github.com/GH05TCREW/pentestagent/pull/120) | fix(memory): reuse cached summary and summarize only newly aged messages | 2026-12-22 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#119](https://github.com/GH05TCREW/pentestagent/pull/119) | fix(llm): preserve reasoning_content across turns | 2026-12-21 |
@@ -647,4 +648,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-23 04:41:29 UTC
+Last updated: 2026-12-23 17:47:57 UTC

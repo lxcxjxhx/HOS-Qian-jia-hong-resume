@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 04:41:29 UTC",
-  "count": 61,
+  "generated_at": "2026-12-23 17:47:57 UTC",
+  "count": 62,
   "repos": 31,
   "prs": [
     {
@@ -23,6 +23,13 @@
       "title": "fix: add missing return after exception in GitHub issue handlers",
       "url": "https://github.com/DefectDojo/django-DefectDojo/pull/15391",
       "merged_at": "2026-07-29T18:47:20Z"
+    },
+    {
+      "repo": "GH05TCREW/pentestagent",
+      "number": 123,
+      "title": "fix(scope): check hosts embedded in terminal command strings",
+      "url": "https://github.com/GH05TCREW/pentestagent/pull/123",
+      "merged_at": "2026-12-23T07:59:00Z"
     },
     {
       "repo": "GH05TCREW/pentestagent",

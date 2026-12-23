@@ -4,9 +4,9 @@
 
 ## Summary
 
-- **核心代码 PR（第三方上游，已合并）**: 61
+- **核心代码 PR（第三方上游，已合并）**: 62
 - **仓库**: 31
-- **统计截止**: 2026-12-23 04:41 UTC
+- **统计截止**: 2026-12-23 17:47 UTC
 
 **口径**：作者本人提交、已在第三方仓库（非 lxcxjxhx/*）合并、且改动了可观察运行行为的 PR；
 计入 fix / feat / perf / 行为修复型 refactor；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、
@@ -19,6 +19,7 @@
 | [Bearer/bearer](https://github.com/Bearer/bearer) | [#2007](https://github.com/Bearer/bearer/pull/2007) | fix: use %w for error wrapping in scan command | 2026-07-29 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15430](https://github.com/DefectDojo/django-DefectDojo/pull/15430) | fix: replace bare except with specific exception types | 2026-07-30 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15391](https://github.com/DefectDojo/django-DefectDojo/pull/15391) | fix: add missing return after exception in GitHub issue handlers | 2026-07-29 |
+| [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#123](https://github.com/GH05TCREW/pentestagent/pull/123) | fix(scope): check hosts embedded in terminal command strings | 2026-12-23 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#120](https://github.com/GH05TCREW/pentestagent/pull/120) | fix(memory): reuse cached summary and summarize only newly aged messages | 2026-12-22 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#119](https://github.com/GH05TCREW/pentestagent/pull/119) | fix(llm): preserve reasoning_content across turns | 2026-12-21 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#118](https://github.com/GH05TCREW/pentestagent/pull/118) | fix(workspaces): fail closed on empty active workspace marker | 2026-12-21 |
@@ -86,7 +87,7 @@
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-23 04:41:29 UTC
+Last updated: 2026-12-23 17:47:57 UTC
 
 ---
 
