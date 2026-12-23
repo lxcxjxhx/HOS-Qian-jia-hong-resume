@@ -25,7 +25,7 @@ directions/
 
 | 方向 | 一句话定位 | 主打证据（第三方上游核心代码 PR） | 事实来源 |
 | --- | --- | --- | --- |
-| AI 安全 / 智能体安全 | 会写扫描器、懂 Agent 运行时边界的安全工程师 | pentestagent #86/#82、trivy #11013、bearer #2007、DefectDojo #15391/#15430、zaproxy #9411、checksec #349、SkillEvaluator #447、inspect_ai #6409 | 自建 HOS-LS（SAST+LLM 级联）、绿盟交付/等保 |
+| AI 安全 / 智能体安全 | 会写扫描器、懂 Agent 运行时边界的安全工程师 | pentestagent #86/#82/#120/#123、trivy #11013、bearer #2007、DefectDojo #15391/#15430、zaproxy #9411、checksec #349、SkillEvaluator #447、inspect_ai #6409 | 自建 HOS-LS（SAST+LLM 级联）、绿盟交付/等保 |
 | 具身智能 / 实时多模态 | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat #6575 语音幻觉、#6621 await 语义、#6690 预算、#6759 编码；agent-framework #10169；FoldMobileGym #1；bytedance/deer-flow #7963/#8017 | 智医语伴机器人（Intel AI PC）、本地语音管道 |
 | AI Infra | 能在量化 / 算子 / 推理服务交界处定位缺陷的人 | TransformerEngine #3891、llm-compressor #3557/#3572/#3486、peft #3396、neural-compressor #2652、compressed-tensors #1038、ROCm rocm-libraries #16702 | HOS-Model-Optimizer、vLLM 专栏 70 篇 |
 
