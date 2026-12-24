@@ -27,11 +27,11 @@ directions/
 | --- | --- | --- | --- |
 | AI 安全 / 智能体安全 | 会写扫描器、懂 Agent 运行时边界的安全工程师 | pentestagent #86/#82/#120/#123、trivy #11013、bearer #2007、DefectDojo #15391/#15430、zaproxy #9411、checksec #349、SkillEvaluator #447、inspect_ai #6409 | 自建 HOS-LS（SAST+LLM 级联）、绿盟交付/等保 |
 | 具身智能 / 实时多模态 | 能把 ASR→LLM→TTS 实时链路跑通并改上游的人 | pipecat #6575 语音幻觉、#6621 await 语义、#6690 预算、#6759 编码；agent-framework #10169；FoldMobileGym #1；bytedance/deer-flow #7963/#8017 | 智医语伴机器人（Intel AI PC）、本地语音管道 |
-| AI Infra | 能在量化 / 算子 / 推理服务交界处定位缺陷的人 | TransformerEngine #3891、llm-compressor #3557/#3572/#3486、peft #3396、neural-compressor #2652、compressed-tensors #1038、ROCm rocm-libraries #16702 | HOS-Model-Optimizer、vLLM 专栏 70 篇 |
+| AI Infra | 能在量化 / 算子 / 推理服务交界处定位缺陷的人 | TransformerEngine #3891、llm-compressor #3557/#3572/#3486、auto-round #2807/#2664/#2776、peft #3396、neural-compressor #2652、compressed-tensors #1038、ROCm rocm-libraries #16702 | HOS-Model-Optimizer、vLLM 专栏 70 篇 |
 
 ## 事实口径（三版共用，改数字时一起改）
 
-- 第三方上游核心代码已合并 PR **62 条 / 31 个仓库**（统计截止 2026-12-23，唯一对外数字）。
+- 第三方上游核心代码已合并 PR **64 条 / 31 个仓库**（统计截止 2026-12-24，唯一对外数字）。
 - 口径：非 lxcxjxhx/* 仓库、已合并、改动可观察运行行为的代码；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、纯格式化、纯 CI、纯测试、依赖升级、自有仓库与 fork 同步。
 - 数据源：`PR/README.md`（核心代码清单）与 `PR/archive-all.md`（全量存档，不对外引用）；Actions 每日用 `.github/scripts/generate_readme.py` 的 `is_core_change` 重算，改数字不做手改。
 - 自建项目只列项目名与验证结果，不写 PR 数；每条 PR 都带可点链接，写「改了什么、为什么、后果是什么」。

@@ -75,8 +75,8 @@
   .intro { font-size: 9pt; color: #333; text-indent: 2em; line-height: 1.38; }
 
   /* ===== PR list ===== */
-  .pr-list { font-size: 9pt; color: #333; margin-top: 2px; margin-bottom: 0; list-style: none; padding: 0; }
-  .pr-list li { margin-bottom: 3px; line-height: 1.5; padding-left: 1.4em; position: relative; }
+  .pr-list { font-size: 8.6pt; color: #333; margin-top: 2px; margin-bottom: 0; list-style: none; padding: 0; }
+  .pr-list li { margin-bottom: 2px; line-height: 1.45; padding-left: 1.4em; position: relative; }
   .pr-list li:before { content: "▸"; position: absolute; left: 0; color: #3498db; font-weight: bold; }
   .pr-list a { color: #3498db; text-decoration: none; font-weight: 500; }
   .pr-list a:hover { text-decoration: underline; }
@@ -131,23 +131,32 @@
     </ul>
   </div>
 </div>
+<!-- 项目经历 -->
+<div class="sec-title">项目经历</div>
 <div class="entry">
   <div class="entry-top">
-    <span class="entry-name">上海兑观信息科技技术有限公司</span>
-    <span class="entry-date">2026.12 – 2027.2</span>
+    <span class="entry-name"><a href="https://github.com/intel/auto-round" style="color:#2c3e50;text-decoration:none">intel/auto-round</a> – LLM 量化 / 推理优化工具链</span>
+    <span class="entry-date">2026.11 – 至今</span>
   </div>
-  <div class="entry-role">产研实习生（全栈方向）</div>
+  <div class="entry-role">上游贡献者 | 累计合并 16 条 PR（核心代码 8 条）</div>
   <div class="entry-text">
     <ul>
-      <li><b>校友档案管理平台（全栈）</b>：独立交付 Python FastAPI + SQLite + React/Vite Web 端与 C# WebView 桌面壳、Inno Setup 安装包；接入 InsightFace 人脸检索与向量库，支持批量导入（文件夹 / ZIP / 监控目录）、EXIF 年份推断、隐私打码与撤销、角色权限、审计日志与回收站。</li>
-      <li><b>文档撰写智能体（MCP）</b>：面向某地铁集团办公室定制场景，按 MCP 统一工具接口设计可插拔组件化 Agent（不自研 Harness）+ html→PDF→DOCX 文档流水线；本地 Qwen 模型（L40 + Q8 量化）推理，交付 16 页客户版方案 PPT 与技术选型。</li>
-      <li><b>工程化验证</b>：33/33 自动化测试、37/37 selfcheck 通过；Playwright WebUI 录屏 0 console error，安装 / 升级 / 卸载验证通过。</li>
+      <li><b>项目实践与核心修复</b>：面向 LLM 的低比特量化与推理加速工具（AutoRound / GPTQ / MX 量化、Triton 融合算子）；修复 fused triton matmul 尾块 mask（<a href="https://github.com/intel/auto-round/pull/2644">#2644</a>）与 GPTQ -1 group marker（<a href="https://github.com/intel/auto-round/pull/2641">#2641</a>）、triton autotuner 并列配置崩溃（<a href="https://github.com/intel/auto-round/pull/2639">#2639</a>）、5/6/7-bit packer 等级 clamp（<a href="https://github.com/intel/auto-round/pull/2664">#2664</a>）、MX 量化层 bias dtype 保留与 forward cast（<a href="https://github.com/intel/auto-round/pull/2807">#2807</a>）、Gemma4 text-only replay（<a href="https://github.com/intel/auto-round/pull/2776">#2776</a>）、HF config UTF-8 读写（<a href="https://github.com/intel/auto-round/pull/2695">#2695</a>）与 Windows 重保存（<a href="https://github.com/intel/auto-round/pull/2666">#2666</a>）。</li>
     </ul>
   </div>
 </div>
-
-<!-- 项目经历 -->
-<div class="sec-title">项目经历</div>
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-name"><a href="https://github.com/pipecat-ai/pipecat" style="color:#2c3e50;text-decoration:none">pipecat-ai/pipecat</a> – 开源实时语音 / 多模态 Agent 框架</span>
+    <span class="entry-date">2026.9 – 至今</span>
+  </div>
+  <div class="entry-role">上游贡献者 | 累计合并 15 条 PR（核心代码 11 条）</div>
+  <div class="entry-text">
+    <ul>
+      <li><b>项目实践与核心修复</b>：基于该框架搭本地 ASR→LLM→TTS 语音管道（WebRTC、VAD/打断、上下文管理），把链路缺陷逐条回灌上游：MLX Whisper 流式解码按压缩比过滤重复分段（<a href="https://github.com/pipecat-ai/pipecat/pull/6575">#6575</a>）、handler 返回 awaitable 时正确 await（<a href="https://github.com/pipecat-ai/pipecat/pull/6621">#6621</a>）、摘要预算改读 <code>SUMMARY_TOKEN_BUFFER</code>（<a href="https://github.com/pipecat-ai/pipecat/pull/6690">#6690</a>）、百分比/货币解析（#6619/#6618）、配置与产物 UTF-8 读写（#6604～#6612、#6759）。</li>
+    </ul>
+  </div>
+</div>
 <div class="entry">
   <div class="entry-top">
     <span class="entry-name">安全风信子 – AI+ 信息安全攻防实训平台</span>
@@ -185,20 +194,19 @@
 <!-- 开源贡献 -->
 <div class="sec-title">开源贡献（第三方上游核心代码，已合并）</div>
 <ul class="pr-list">
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/pipecat-ai/pipecat/pull/6575">pipecat-ai/pipecat</a><span style="color:#888;font-size:8.5pt"> 语音 Agent 框架</span> #6575 - MLX Whisper 流式解码按压缩比过滤重复分段，抑制语音幻觉</li>
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/axolotl-ai-cloud/axolotl/pull/3802">axolotl-ai-cloud/axolotl</a><span style="color:#888;font-size:8.5pt"> 7.4万星</span> #3802 - 修复 Jinja 聊天模板验证错误提示逻辑</li>
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/vanhauser-thc/thc-hydra/pull/1092">vanhauser-thc/thc-hydra</a><span style="color:#888;font-size:8.5pt"> 1.2万星</span> #1092 缓冲区溢出 | <a href="https://github.com/vanhauser-thc/thc-hydra/pull/1091">#1091</a> 内存泄漏 | </li>
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/aquasecurity/trivy/pull/11013">aquasecurity/trivy</a><span style="color:#888;font-size:8.5pt"> 3.8万星</span> #11013 - 修复 Alpine APKINDEX 归档读取中的类型断言</li>
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/zaproxy/zaproxy/pull/9411">zaproxy/zaproxy</a><span style="color:#888;font-size:8.5pt"> 1.6万星</span> #9411 - HashUtils 资源泄漏修复</li>
-  <li><span class="pr-tag">已合并</span><a href="https://github.com/bytedance/g3/pull/1103">bytedance/g3</a><span style="color:#888;font-size:8.5pt"> 888星</span> #1103 - 修复 openssl 证书对中不安全的 unwrap() 调用</li>
+  <li><span class="pr-tag">已合并</span><a href="https://github.com/pipecat-ai/pipecat">pipecat-ai/pipecat</a><span style="color:#888;font-size:8.5pt"> 语音 Agent · 15 条（核心 11）</span>：详见上方项目经历（#6575/#6621/#6690 等 11 条核心修复）</li>
+  <li><span class="pr-tag">已合并</span><a href="https://github.com/intel/auto-round">intel/auto-round</a><span style="color:#888;font-size:8.5pt"> 量化 · 16 条（核心 8）</span>：详见上方项目经历（#2807/#2664 等 8 条核心修复）</li>
+  <li><span class="pr-tag">已合并</span><a href="https://github.com/GH05TCREW/pentestagent">GH05TCREW/pentestagent</a><span style="color:#888;font-size:8.5pt"> 渗透 Agent · 8 条（核心 7）</span>：<a href="https://github.com/GH05TCREW/pentestagent/pull/123">#123</a> 终端命令内嵌 host 作用域、#120/#117 摘要增量、#119 reasoning_content、#118 工作区 fail-closed、#86 tarfile 上下文、#82 timeout 校验</li>
+  <li><span class="pr-tag">已合并</span><a href="https://github.com/vllm-project/llm-compressor">vllm-project/llm-compressor</a><span style="color:#888;font-size:8.5pt"> 量化压缩 · 13 条（核心 5）</span>：<a href="https://github.com/vllm-project/llm-compressor/pull/3557">#3557</a> GLM MoE router score、#3575 initialize 幂等、#3558 config 回写、#3572 recipe UTF-8、#3486 __all__</li>
+  <li><span class="pr-tag">已合并</span><b>其余 27 个仓库 · 33 条</b>：TransformerEngine (#3891)、peft (#3396/#3462)、neural-compressor (#2652/#2526)、trivy (#11013)、zaproxy (#9411)、DefectDojo (#15391/#15430)、crewAI (#9297)、deer-flow (#7963/#8017) 等；逐条见 <a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/blob/main/PR/README.md">PR/README</a></li>
 </ul>
 
 
 <!-- 自我介绍 -->
 <div class="sec-title">自我介绍</div>
-<div class="intro">我主要做 AI 安全与 AI 应用的工程落地：带队做过 AI+ 信息安全攻防实训平台（Qwen-14B 微调 + Neo4j 知识图谱 + PPO 路径推荐），获中美青年创客大赛总决赛分赛道优胜奖、上海分赛区特等奖；在绿盟做过一年安全产品交付与等保，并搭建本地化 RAG 告警分析 PoC；自研并开源 HOS-LS / HOS-ARES，累计 50+ 条第三方上游核心代码 PR；在兑观产研组独立交付校友档案管理平台与文档撰写智能体方案。习惯用 AI 辅助把原型快速做成可上线系统，关注 AI 安全与 AI 应用落地。</div>
+<div class="intro">我主要做 AI 安全与 AI 应用的工程落地：带队做过 AI+ 信息安全攻防实训平台（Qwen-14B 微调 + Neo4j 知识图谱 + PPO 路径推荐），获中美青年创客大赛总决赛分赛道优胜奖、上海分赛区特等奖；在绿盟做过一年安全产品交付与等保，并搭建本地化 RAG 告警分析 PoC；自研并开源 HOS-LS / HOS-ARES，累计 64 条第三方上游核心代码 PR（31 个仓库）；向 intel/auto-round 提交并合并 16 条 PR（核心代码 8 条）、向 pipecat 提交并合并 15 条 PR（核心代码 11 条）。习惯用 AI 辅助把原型快速做成可上线系统。</div>
 
-<div class="footer">最后更新：2026年12月16日</div>
+<div class="footer">最后更新：2026年12月24日</div>
 
 </body>
 </html>

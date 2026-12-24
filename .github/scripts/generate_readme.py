@@ -285,6 +285,8 @@ def generate_readme():
 
 | 项目 | 在做什么 | 状态 |
 | --- | --- | :---: |
+| **[intel/auto-round](https://github.com/intel/auto-round)** | LLM 量化 / 推理优化工具链上游贡献：16 条合并 PR（核心 8），Triton 融合算子、量化参数与跨平台读写修复 | 上游贡献 |
+| **[pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)** | 实时语音 / 多模态 Agent 框架上游贡献：15 条合并 PR（核心 11），ASR 后处理、flow await 语义、百分比/货币解析与 UTF-8 读写 | 上游贡献 |
 | **[HOS-LS](https://github.com/{GITHUB_USERNAME}/HOS-LS)** | AI 驱动的代码安全分析与攻击链推理：规则先筛 → 多 Agent 语义复核 → AST 证据固定 | 已提交公司交付平台 |
 | **[HOS_SKILL_WORKFLOW](https://github.com/{GITHUB_USERNAME}/HOS_SKILL_WORKFLOW)** | HOS 工作流提示词工厂：任务编排、Prompt 资产化、可复跑模板 | 持续维护 |
 | **[HOS-MATCH-PROJECT](https://github.com/{GITHUB_USERNAME}/HOS-MATCH-PROJECT)** | Intel AI 竞赛：Qwen2.5 + 知识图谱的威胁检测与可视化 | 获奖项目 |
