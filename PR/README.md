@@ -4,9 +4,9 @@
 
 ## Summary
 
-- **核心代码 PR（第三方上游，已合并）**: 62
+- **核心代码 PR（第三方上游，已合并）**: 64
 - **仓库**: 31
-- **统计截止**: 2026-12-23 17:47 UTC
+- **统计截止**: 2026-12-24 04:47 UTC
 
 **口径**：作者本人提交、已在第三方仓库（非 lxcxjxhx/*）合并、且改动了可观察运行行为的 PR；
 计入 fix / feat / perf / 行为修复型 refactor；不计文档、docstring、注释、拼写、anchor、i18n、typing 注解、
@@ -47,6 +47,8 @@
 | [higress-group/higress](https://github.com/higress-group/higress) | [#5283](https://github.com/higress-group/higress/pull/5283) | fix(frontend-gray): check skippedByHeaders before rewrite.host | 2026-11-07 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2664](https://github.com/intel/auto-round/pull/2664) | fix: clamp the generic 5/6/7-bit packer levels into [0, maxq] | 2026-12-24 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2807](https://github.com/intel/auto-round/pull/2807) | fix: keep the model bias dtype for MX quantized layers and cast bias in forward | 2026-12-24 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2776](https://github.com/intel/auto-round/pull/2776) | fix: apply Gemma4 replay handling to text-only configs | 2026-12-22 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2639](https://github.com/intel/auto-round/pull/2639) | fix: keep the triton autotuner from raising when two configs tie | 2026-12-21 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2641](https://github.com/intel/auto-round/pull/2641) | fix: wrap GPTQ's -1 group marker in the fused triton matmul | 2026-12-21 |
@@ -87,7 +89,7 @@
 
 Updated daily via GitHub Actions at UTC 00:00.
 
-Last updated: 2026-12-23 17:47:57 UTC
+Last updated: 2026-12-24 04:47:21 UTC
 
 ---
 

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 17:47:57 UTC",
-  "count": 62,
+  "generated_at": "2026-12-24 04:47:21 UTC",
+  "count": 64,
   "repos": 31,
   "prs": [
     {
@@ -219,6 +219,20 @@
       "title": "fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency",
       "url": "https://github.com/huggingface/peft/pull/3396",
       "merged_at": "2026-07-08T10:56:26Z"
+    },
+    {
+      "repo": "intel/auto-round",
+      "number": 2664,
+      "title": "fix: clamp the generic 5/6/7-bit packer levels into [0, maxq]",
+      "url": "https://github.com/intel/auto-round/pull/2664",
+      "merged_at": "2026-12-24T02:18:35Z"
+    },
+    {
+      "repo": "intel/auto-round",
+      "number": 2807,
+      "title": "fix: keep the model bias dtype for MX quantized layers and cast bias in forward",
+      "url": "https://github.com/intel/auto-round/pull/2807",
+      "merged_at": "2026-12-24T01:35:51Z"
     },
     {
       "repo": "intel/auto-round",
