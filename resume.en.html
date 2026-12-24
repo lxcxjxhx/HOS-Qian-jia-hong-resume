@@ -76,8 +76,8 @@
   .intro { font-size: 9pt; color: #333; text-indent: 2em; line-height: 1.38; }
 
   /* ===== PR list ===== */
-  .pr-list { font-size: 9pt; color: #333; margin-top: 2px; margin-bottom: 0; list-style: none; padding: 0; }
-  .pr-list li { margin-bottom: 3px; line-height: 1.5; padding-left: 1.4em; position: relative; }
+  .pr-list { font-size: 8.6pt; color: #333; margin-top: 2px; margin-bottom: 0; list-style: none; padding: 0; }
+  .pr-list li { margin-bottom: 2px; line-height: 1.45; padding-left: 1.4em; position: relative; }
   .pr-list li:before { content: "▸"; position: absolute; left: 0; color: #3498db; font-weight: bold; }
   .pr-list a { color: #3498db; text-decoration: none; font-weight: 500; }
   .pr-list a:hover { text-decoration: underline; }
@@ -92,7 +92,7 @@
 
   @media print { body { padding: 10mm 15mm 4.5mm 15mm; } }
 </style>
-<!-- translation-cache: 7a09905eaa9c4972861cc28931870788f5b71eb1910b39768bfcac3fcedb99cc -->
+<!-- translation-cache: 3b6d2bfd83fc721c5e077b8b3cb42379bd85657d23b0def023f5610ddfc82055 -->
 </head> 
 <body>
 <!-- Header -->
@@ -129,33 +129,33 @@
 <li><b>Self-built and open-sourced</b>: <a href="https://github.com/lxcxjxhx/HOS-LS" style="color:#3498db">HOS-LS</a> is a security scanner for AI-generated code (AGPL-3.0, 86 commits / 32 tests): a Semgrep/bandit → CodeQL → LLM cascade with LangGraph orchestrating 7 agents, where the static stage screens a file in 5.3s so LLM analysis only runs on the shortlisted candidates. On 50 RepoPairBench pairs: 42% confirmed findings, 28% false positives on patched code, versus roughly 90% for a bare LLM. Also open-sourced <a href="https://github.com/lxcxjxhx/BOS-NI" style="color:#3498db">BOS-NI</a>, which distills AI security operations write-ups into reusable Skill / Agent / Workflow designs.</li>
 </ul>
 </div>
-</div> 
+</div>
 <!-- 项目经历 -->
 <div class="sec-title">Project experience</div> 
 <div class="entry">
 <div class="entry-top">
-<span class="entry-name"><a href="https://github.com/intel/auto-round" style="color:#2c3e50;text-decoration:none">intel/auto-round</a> – LLM quantization / inference optimization toolkit</span> 
-<span class="entry-date">2026.11 – Present</span>
+<span class="entry-name"><a href="https://github.com/intel/auto-round" style="color:#2c3e50;text-decoration:none">intel/auto-round</a>– LLM quantification/inference optimization tool chain</span> 
+<span class="entry-date">2026.11 – present</span>
 </div> 
-<div class="entry-role">Upstream contributor | 16 merged PRs (8 core-code fixes)</div> 
+<div class="entry-role">Upstream contributors | A total of 16 PRs have been merged (8 for core code)</div> 
 <div class="entry-text">
 <ul>
-<li><b>Practice &amp; core fixes</b>: low-bit quantization and inference acceleration for LLMs (AutoRound / GPTQ / MX quantization, fused Triton kernels); fixed fused Triton matmul tail masking (<a href="https://github.com/intel/auto-round/pull/2644">#2644</a>) and the GPTQ -1 group marker (<a href="https://github.com/intel/auto-round/pull/2641">#2641</a>), Triton autotuner crashes on tied configs (<a href="https://github.com/intel/auto-round/pull/2639">#2639</a>), 5/6/7-bit packer level clamping (<a href="https://github.com/intel/auto-round/pull/2664">#2664</a>), MX bias dtype preservation and forward cast (<a href="https://github.com/intel/auto-round/pull/2807">#2807</a>), Gemma4 text-only replay (<a href="https://github.com/intel/auto-round/pull/2776">#2776</a>), HF config UTF-8 I/O (<a href="https://github.com/intel/auto-round/pull/2695">#2695</a>), and Windows re-save (<a href="https://github.com/intel/auto-round/pull/2666">#2666</a>).</li>
+<li><b>Project Practice and Core Repair</b>: Low-bit quantization and inference acceleration tools for LLM (AutoRound / GPTQ / MX quantization, Triton fusion operator); repair fused triton matmul tail block mask (<a href="https://github.com/intel/auto-round/pull/2644">#2644</a>) and GPTQ -1 group marker (<a href="https://github.com/intel/auto-round/pull/2641">#2641</a>), triton autotuner parallel configuration crashes (<a href="https://github.com/intel/auto-round/pull/2639">#2639</a>), 5/6/7-bit packer grade clamp (<a href="https://github.com/intel/auto-round/pull/2664">#2664</a>), MX quantization layer bias dtype retention and forward cast (<a href="https://github.com/intel/auto-round/pull/2807">#2807</a>）、Gemma4 text-only replay（<a href="https://github.com/intel/auto-round/pull/2776">#2776</a>), HF config UTF-8 read and write (<a href="https://github.com/intel/auto-round/pull/2695">#2695</a>) and Windows resave (<a href="https://github.com/intel/auto-round/pull/2666">#2666</a>）。</li>
 </ul>
 </div>
 </div>
 <div class="entry">
 <div class="entry-top">
-<span class="entry-name"><a href="https://github.com/pipecat-ai/pipecat" style="color:#2c3e50;text-decoration:none">pipecat-ai/pipecat</a> – Open-source real-time voice / multimodal Agent framework</span> 
-<span class="entry-date">2026.9 – Present</span>
+<span class="entry-name"><a href="https://github.com/pipecat-ai/pipecat" style="color:#2c3e50;text-decoration:none">pipecat-ai/pipecat</a>– Open source real-time speech/multimodal Agent framework</span> 
+<span class="entry-date">2026.9 – present</span>
 </div> 
-<div class="entry-role">Upstream contributor | 15 merged PRs (11 core-code fixes)</div> 
+<div class="entry-role">Upstream contributors | A total of 15 PRs have been merged (11 for core code)</div> 
 <div class="entry-text">
 <ul>
-<li><b>Practice &amp; core fixes</b>: built a local ASR→LLM→TTS voice pipeline on the framework (WebRTC, VAD/interruption, context management) and fed link-level defects back upstream: MLX Whisper streaming dedup by compression ratio (<a href="https://github.com/pipecat-ai/pipecat/pull/6575">#6575</a>), awaiting an awaitable handler in flows (<a href="https://github.com/pipecat-ai/pipecat/pull/6621">#6621</a>), reading <code>SUMMARY_TOKEN_BUFFER</code> for the summary budget (<a href="https://github.com/pipecat-ai/pipecat/pull/6690">#6690</a>), percentage/currency parsing (#6619/#6618), and UTF-8 config and artifact I/O (#6604–#6612, #6759).</li>
+<li><b>Project Practice and Core Repair</b>: Based on this framework, build a local ASR→LLM→TTS voice pipeline (WebRTC, VAD/interruption, context management), and feed link defects back to the upstream one by one: MLX Whisper streaming decoding filters repeated segments according to the compression ratio (<a href="https://github.com/pipecat-ai/pipecat/pull/6575">#6575</a>), handler returns awaitable correctly when await(<a href="https://github.com/pipecat-ai/pipecat/pull/6621">#6621</a>), revised summary budget <code>SUMMARY_TOKEN_BUFFER</code>（<a href="https://github.com/pipecat-ai/pipecat/pull/6690">#6690</a>), percentage/currency parsing (#6619/#6618), configuration and product UTF-8 reading and writing (#6604~#6612, #6759).</li>
 </ul>
 </div>
-</div>
+</div> 
 <div class="entry">
 <div class="entry-top">
 <span class="entry-name">Security Hyacinth – AI+ information security attack and defense training platform</span> 
@@ -166,7 +166,7 @@
 <ul>
 <li>Led a team of 6 people to build an integrated training platform for "attack simulation-log audit-intelligent response" and was responsible for the overall architecture design and technology selection.</li> 
 <li><b>Core technology attack</b>: based on <b>Qwen-14B</b> Command fine-tuning (LoRA), combined with <b>Neo4j knowledge graph</b> and <b>PPO reinforcement learning</b> Optimize vulnerability exploitation path recommendations; implement command-line assistance modules connecting the platform CLI.</li> 
-<li><b>Project implementation</b>: Design attack log classification and visual response modules to achieve rapid source tracing of abnormal behaviors. Achievements: Sino-US Maker National Award; patent preparation in progress.</li>
+<li><b>Project implementation</b>: Design attack log classification and visual response modules to achieve rapid traceability of abnormal behaviors. Achievements: Sino-US Maker National Award; patent preparation in progress.</li>
 </ul>
 </div>
 </div> 
@@ -191,15 +191,15 @@
 <!-- 开源贡献 -->
 <div class="sec-title">Open source contribution (third-party upstream core code, merged)</div> 
 <ul class="pr-list">
-  <li><span class="pr-tag">Merged</span> <a href="https://github.com/pipecat-ai/pipecat">pipecat-ai/pipecat</a> <span style="color:#888;font-size:8.5pt">voice Agent · 15 PRs (11 core)</span>: see Project experience above (#6575/#6621/#6690 and 8 more core fixes)</li>
-  <li><span class="pr-tag">Merged</span> <a href="https://github.com/intel/auto-round">intel/auto-round</a> <span style="color:#888;font-size:8.5pt">quantization · 16 PRs (8 core)</span>: see Project experience above (#2807/#2664 and 6 more core fixes)</li>
-  <li><span class="pr-tag">Merged</span> <a href="https://github.com/GH05TCREW/pentestagent">GH05TCREW/pentestagent</a> <span style="color:#888;font-size:8.5pt">pentest Agent · 8 PRs (7 core)</span>: <a href="https://github.com/GH05TCREW/pentestagent/pull/123">#123</a> hosts embedded in terminal commands, #120/#117 incremental summaries, #119 reasoning_content, #118 workspace fail-closed, #86 tarfile context, #82 timeout validation</li>
-  <li><span class="pr-tag">Merged</span> <a href="https://github.com/vllm-project/llm-compressor">vllm-project/llm-compressor</a> <span style="color:#888;font-size:8.5pt">quantization · 13 PRs (5 core)</span>: <a href="https://github.com/vllm-project/llm-compressor/pull/3557">#3557</a> GLM MoE router score, #3575 idempotent initialize, #3558 config write-back, #3572 recipe UTF-8, #3486 __all__</li>
-  <li><span class="pr-tag">Merged</span> <b>27 other repos · 33 PRs</b>: TransformerEngine (#3891), peft (#3396/#3462), neural-compressor (#2652/#2526), trivy (#11013), zaproxy (#9411), DefectDojo (#15391/#15430), crewAI (#9297), deer-flow (#7963/#8017), etc.; full list in <a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/blob/main/PR/README.md">PR/README</a></li>
+<li><span class="pr-tag">Merged</span> <a href="https://github.com/pipecat-ai/pipecat">pipecat-ai/pipecat</a> <span style="color:#888;font-size:8.5pt">Voice Agent · 15 items (Core 11)</span>: See the project experience above for details (11 core fixes including #6575/#6621/#6690)</li> 
+<li><span class="pr-tag">Merged</span> <a href="https://github.com/intel/auto-round">intel/auto-round</a> <span style="color:#888;font-size:8.5pt">Quantification · 16 items (Core 8)</span>: See project experience above for details (8 core fixes including #2807/#2664)</li> 
+<li><span class="pr-tag">Merged</span> <a href="https://github.com/GH05TCREW/pentestagent">GH05TCREW/pentestagent</a> <span style="color:#888;font-size:8.5pt">Infiltrate Agent · 8 items (Core 7)</span>：<a href="https://github.com/GH05TCREW/pentestagent/pull/123">#123</a> Terminal command embedded host scope, #120/#117 summary increment, #119 reasoning_content, #118 workspace fail-closed, #86 tarfile context, #82 timeout verification</li> 
+<li><span class="pr-tag">Merged</span> <a href="https://github.com/vllm-project/llm-compressor">vllm-project/llm-compressor</a> <span style="color:#888;font-size:8.5pt">Quantization Compression · 13 items (Core 5)</span>：<a href="https://github.com/vllm-project/llm-compressor/pull/3557">#3557</a> GLM MoE router score, #3575 initialize idempotent, #3558 config writeback, #3572 recipe UTF-8, #3486 __all__</li>
+<li><span class="pr-tag">Merged</span> <b>The remaining 27 warehouses · 33 items</b>: TransformerEngine (#3891), peft (#3396/#3462), neural-compressor (#2652/#2526), trivy (#11013), zaproxy (#9411), DefectDojo (#15391/#15430), crewAI (#9297), deer-flow (#7963/#8017) 等;逐条见<a href="https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/blob/main/PR/README.md">PR/README</a></li>
 </ul>
 <!-- 自我介绍 -->
 <div class="sec-title">introduce yourself</div> 
-<div class="intro">I mainly work on engineering delivery for AI security and AI applications: led a team to build an AI+ information security attack and defense training platform (Qwen-14B fine-tuning + Neo4j knowledge graph + PPO path recommendation), winning the China-US Youth Maker Competition Finals Track Award and Shanghai Division Special Award; spent a year at NSFOCUS on security product delivery and classified-protection compliance, and built a localized RAG alert-analysis PoC; self-developed and open-sourced HOS-LS / HOS-ARES, with 64 merged core-code PRs in third-party upstream repos (31 repositories); submitted and merged 16 PRs (8 core) to intel/auto-round and 15 PRs (11 core) to pipecat. I use AI to turn prototypes into shippable systems quickly.</div> 
+<div class="intro">I mainly work on engineering implementation of AI security and AI applications: I led a team to build an AI+ information security attack and defense training platform (Qwen-14B fine-tuning + Neo4j knowledge graph + PPO path recommendation), and won the China-US Youth Maker Competition Finals Track Winner Award and the Shanghai Sub-division Special Award; I worked in NSFOCUS for one year in security product delivery and grade assurance, and built a localized RAG alarm analysis PoC; I self-developed and open-sourced HOS-LS/HOS-ARES, accumulating 64 third-party upstream core code PRs (31 repositories); submitted and merged 16 PRs (8 core code) to intel/auto-round, submitted and merged 15 PRs (11 core code) to pipecat. Get used to using AI assistance to quickly turn prototypes into systems that can be launched online.</div> 
 <div class="footer">Last updated: December 24, 2026</div>
 </body>
 </html>
