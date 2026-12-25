@@ -2,8 +2,8 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：642
-- 第三方上游核心代码 PR：64
+- 全部已合并 PR：644
+- 第三方上游核心代码 PR：65
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
@@ -55,6 +55,7 @@
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3396](https://github.com/huggingface/peft/pull/3396) | fix: remove dead code in LoRA get_delta_weight and fix unsafe merge dtype inconsistency | 2026-07-08 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3392](https://github.com/huggingface/peft/pull/3392) | docs: fix missing torch import and variable name in README examples | 2026-07-06 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2646](https://github.com/intel/auto-round/pull/2646) | fix: apply the stored zero-point offset in the zp fused kernels | 2026-12-25 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2664](https://github.com/intel/auto-round/pull/2664) | fix: clamp the generic 5/6/7-bit packer levels into [0, maxq] | 2026-12-24 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2807](https://github.com/intel/auto-round/pull/2807) | fix: keep the model bias dtype for MX quantized layers and cast bias in forward | 2026-12-24 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2643](https://github.com/intel/auto-round/pull/2643) | test: check the fused triton matmul against a plain-torch reference | 2026-12-22 |
@@ -489,6 +490,7 @@
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#3](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/3) | chore: 清理残留的旧 MIT 许可证文件与 README 引用 | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#2](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/2) | chore: 切换许可证为 AGPLv3 并引入 DCO | 2026-08-02 |
 | [lxcxjxhx/HOS-Model-Optimizer](https://github.com/lxcxjxhx/HOS-Model-Optimizer) | [#1](https://github.com/lxcxjxhx/HOS-Model-Optimizer/pull/1) | 代码质量优化与 Bug 修复（第 1 轮） | 2026-07-21 |
+| [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#33](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/33) | docs(resume): refresh to 64 PRs; replace Duiguan with auto-round & pipecat projects | 2026-12-24 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#32](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/32) | docs(resume): add Shanghai Duiguan product-R&D experience and expand self-intro | 2026-12-17 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#31](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/31) | docs(resume): drop stale HOS-LS commit/test counts and qualify benchmark wording | 2026-12-16 |
 | [lxcxjxhx/HOS-Qian-jia-hong-resume](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume) | [#30](https://github.com/lxcxjxhx/HOS-Qian-jia-hong-resume/pull/30) | feat(resume): 收掉智医项目重复表述, 充实代码实现描述 | 2026-10-22 |
@@ -650,4 +652,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-24 04:47:21 UTC
+Last updated: 2026-12-25 04:32:09 UTC
