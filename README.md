@@ -27,7 +27,7 @@
 
 信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
 
-> **65** 条第三方上游核心代码已合并 PR · **31** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
+> **66** 条第三方上游核心代码已合并 PR · **31** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
 
 <a id="s-tracks"></a>
 
@@ -68,7 +68,7 @@
 
 | 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
-| [intel/auto-round](https://github.com/intel/auto-round) | [#2646](https://github.com/intel/auto-round/pull/2646) | fix: apply the stored zero-point offset in the zp fused kernels | 12/25 |
+| [intel/auto-round](https://github.com/intel/auto-round) | [#2806](https://github.com/intel/auto-round/pull/2806) | fix: resolve Hugging Face repo IDs in diffusion_load_model | 12/25 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#123](https://github.com/GH05TCREW/pentestagent/pull/123) | fix(scope): check hosts embedded in terminal command strings | 12/23 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3575](https://github.com/vllm-project/llm-compressor/pull/3575) | fix(core): make a repeat initialize() a no-op that returns [] | 12/18 |
 | [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 12/15 |
@@ -144,6 +144,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-25 04:32 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-26 04:30 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
