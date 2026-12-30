@@ -2,13 +2,14 @@
 
 仅存档，不计入对外数字。核心代码口径见 [README.md](./README.md)。
 
-- 全部已合并 PR：645
-- 第三方上游核心代码 PR：66
+- 全部已合并 PR：648
+- 第三方上游核心代码 PR：67
 
 | Repository | PR | Title | Merged |
 |------------|-----|-------|--------|
 | [AgibotTech/genie_sim](https://github.com/AgibotTech/genie_sim) | [#212](https://github.com/AgibotTech/genie_sim/pull/212) | docs(benchmark): align get_quaternion_wxyz_from_rotation_matrix docstring with its signature | 2026-12-11 |
 | [Bearer/bearer](https://github.com/Bearer/bearer) | [#2007](https://github.com/Bearer/bearer/pull/2007) | fix: use %w for error wrapping in scan command | 2026-07-29 |
+| [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17309](https://github.com/DefectDojo/django-DefectDojo/pull/17309) | fix(csaf): apply remediation group_ids to every product in the group | 2026-12-29 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#16966](https://github.com/DefectDojo/django-DefectDojo/pull/16966) | docs: name the two arguments these docstrings actually take | 2026-12-17 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15430](https://github.com/DefectDojo/django-DefectDojo/pull/15430) | fix: replace bare except with specific exception types | 2026-07-30 |
 | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#15391](https://github.com/DefectDojo/django-DefectDojo/pull/15391) | fix: add missing return after exception in GitHub issue handlers | 2026-07-29 |
@@ -50,6 +51,8 @@
 | [cocotb/cocotb](https://github.com/cocotb/cocotb) | [#5814](https://github.com/cocotb/cocotb/pull/5814) | docs: document when plain pdb works (terminal-based simulators) | 2026-10-14 |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | [#9297](https://github.com/crewAIInc/crewAI/pull/9297) | fix(experimental): read the experiment baseline as UTF-8 | 2026-11-16 |
 | [dolfinus/setuptools-git-versioning](https://github.com/dolfinus/setuptools-git-versioning) | [#162](https://github.com/dolfinus/setuptools-git-versioning/pull/162) | Add prefer_tag option to use the latest tag over the version file | 2026-10-05 |
+| [elastic/docs-content](https://github.com/elastic/docs-content) | [#9974](https://github.com/elastic/docs-content/pull/9974) | Fix ECK stack monitoring YAML examples | 2026-12-29 |
+| [elastic/docs-content](https://github.com/elastic/docs-content) | [#9976](https://github.com/elastic/docs-content/pull/9976) | Put the Kibana Fleet config under spec in ECK APM examples | 2026-12-29 |
 | [higress-group/higress](https://github.com/higress-group/higress) | [#5283](https://github.com/higress-group/higress/pull/5283) | fix(frontend-gray): check skippedByHeaders before rewrite.host | 2026-11-07 |
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | [#10626](https://github.com/hiyouga/LlamaFactory/pull/10626) | docs: improve getting started guide with comprehensive content | 2026-07-08 |
 | [huggingface/peft](https://github.com/huggingface/peft) | [#3462](https://github.com/huggingface/peft/pull/3462) | fix: replace bare except with except Exception | 2026-07-22 |
@@ -653,4 +656,4 @@
 | [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) | [#2869](https://github.com/vstorm-co/agenticos/pull/2869) | chore(channels): drop the unused JSON access policy literal | 2026-11-10 |
 | [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | [#9411](https://github.com/zaproxy/zaproxy/pull/9411) | Use try-with-resources in HashUtils | 2026-07-30 |
 
-Last updated: 2026-12-29 05:49:42 UTC
+Last updated: 2026-12-30 04:50:56 UTC

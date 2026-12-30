@@ -27,7 +27,7 @@
 
 信息安全起手，这两年把重心压在 AI 系统的工程侧：**在真实上游仓库里定位缺陷并提交修复**，而不是只在自己项目里跑通。下面每条都带可点开的 PR 链接——能不能改、改到了哪一层，点进去就能核对。
 
-> **66** 条第三方上游核心代码已合并 PR · **31** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
+> **67** 条第三方上游核心代码已合并 PR · **31** 个仓库 · 每条可点开（[口径与全量清单](./PR/README.md)；仅计改变运行行为的代码，不含文档、docstring、i18n、CI 与自有仓库）
 
 <a id="s-tracks"></a>
 
@@ -68,12 +68,12 @@
 
 | 仓库 | PR | 标题 | 合并 |
 | --- | :---: | --- | :---: |
+| [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | [#17309](https://github.com/DefectDojo/django-DefectDojo/pull/17309) | fix(csaf): apply remediation group_ids to every product in the group | 12/29 |
 | [intel/auto-round](https://github.com/intel/auto-round) | [#2806](https://github.com/intel/auto-round/pull/2806) | fix: resolve Hugging Face repo IDs in diffusion_load_model | 12/25 |
 | [GH05TCREW/pentestagent](https://github.com/GH05TCREW/pentestagent) | [#123](https://github.com/GH05TCREW/pentestagent/pull/123) | fix(scope): check hosts embedded in terminal command strings | 12/23 |
 | [vllm-project/llm-compressor](https://github.com/vllm-project/llm-compressor) | [#3575](https://github.com/vllm-project/llm-compressor/pull/3575) | fix(core): make a repeat initialize() a no-op that returns [] | 12/18 |
 | [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | [#16702](https://github.com/ROCm/rocm-libraries/pull/16702) | fix(rpp): drop the profiling API that was never defined | 12/15 |
 | [NaiboWang/FoldMobileGym](https://github.com/NaiboWang/FoldMobileGym) | [#1](https://github.com/NaiboWang/FoldMobileGym/pull/1) | fix(tools): 回归脚本先创建 artifacts 父目录再分配输出 | 11/28 |
-| [vllm-project/compressed-tensors](https://github.com/vllm-project/compressed-tensors) | [#1038](https://github.com/vllm-project/compressed-tensors/pull/1038) | fix(config): read and write model config JSON as UTF-8 | 11/27 |
 
 <p align="center">
   <a href="./PR/README.md"><img src="https://img.shields.io/badge/📊_逐条_PR_记录-全部可点开-10B981?style=for-the-badge&logo=github&logoColor=white" alt="PR records"></a>
@@ -144,6 +144,6 @@
 ---
 
 <p align="center">
-  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-29 05:50 UTC</sub><br>
+  <sub>README / 横幅 / 图表均由 GitHub Actions 从 GitHub API 自动生成 · 最后更新 2026-12-30 04:51 UTC</sub><br>
   <img src="https://komarev.com/ghpvc/?username=lxcxjxhx&style=flat-square&color=0A84FF" alt="Profile Views">
 </p>
